@@ -1,0 +1,85 @@
+{
+  "calls": 18,
+  "complete": true,
+  "expected_case_method_pairs": 12,
+  "n_errors": 0,
+  "quality_metrics": "Constructed fictional reference decisions, no independent legal adjudication",
+  "recorded_case_method_pairs": 12,
+  "requested_model": "qwen3.8-flash",
+  "returned_models": [
+    "qwen3.8-flash"
+  ],
+  "completed_answers": 10,
+  "input_tokens": 5968,
+  "output_tokens": 20421,
+  "reported_reasoning_tokens": 19220,
+  "freeze_sha256": "b9b67963ea6a860957255d1005f34c3ebfea3fb385d0481040753b9d08efc524",
+  "http_status_by_attempt": [
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200
+  ],
+  "status_by_attempt": [
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok"
+  ],
+  "output_tokens_range": [
+    258,
+    4357
+  ],
+  "by_method": {
+    "B2": {
+      "turns": 6,
+      "answers": 6,
+      "abstentions": 0,
+      "decision_agreement": 5,
+      "correct_value_with_controlling_source": 5,
+      "correct_value_with_only_controlling_source": 4,
+      "calls": 6,
+      "input_tokens": 1716,
+      "output_tokens": 7286
+    },
+    "P_open": {
+      "turns": 6,
+      "answers": 4,
+      "abstentions": 2,
+      "decision_agreement": 3,
+      "correct_value_with_controlling_source": 3,
+      "correct_value_with_only_controlling_source": 2,
+      "calls": 12,
+      "input_tokens": 4252,
+      "output_tokens": 13135
+    }
+  }
+}

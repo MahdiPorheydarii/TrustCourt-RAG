@@ -1,0 +1,30 @@
+[
+  {
+    "case_id": "p19-1",
+    "method": "B2",
+    "expected_days": 30,
+    "expected_document": "p19-a",
+    "status": "ERROR",
+    "reason": "truncated_completion",
+    "answer_days": null,
+    "day_count_matches": null,
+    "cited_documents": [],
+    "controlling_citation": null
+  },
+  {
+    "case_id": "p19-2",
+    "method": "B2",
+    "expected_days": 14,
+    "expected_document": "p19-b",
+    "status": "ANSWER",
+    "reason": "accepted",
+    "answer_days": 14,
+    "day_count_matches": true,
+    "cited_documents": [
+      "p19-b"
+    ],
+    "controlling_citation": true,
+    "answer": "در طرح «نسرین» برای گروه «مهمان»، مهلت ثبت درخواست ۱۴ روز است.",
+    "review_required": false
+  }
+]

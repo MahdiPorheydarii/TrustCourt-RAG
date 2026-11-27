@@ -1,0 +1,230 @@
+[
+  {
+    "case_id": "p19-1",
+    "method": "B2",
+    "status": "ANSWER",
+    "reason": "accepted",
+    "expected_status": "ANSWER",
+    "expected_days": 30,
+    "controlling_source": "p19-a",
+    "answer_days": 30,
+    "cited_sources": [
+      "p19-a",
+      "p19-b"
+    ],
+    "value_correct": true,
+    "supported_answer": false,
+    "warranted_abstention": false,
+    "decision_correct": true,
+    "supported_decision": false,
+    "requires_text_review": true
+  },
+  {
+    "case_id": "p19-1",
+    "method": "P_open",
+    "status": "ANSWER",
+    "reason": "accepted",
+    "expected_status": "ANSWER",
+    "expected_days": 30,
+    "controlling_source": "p19-a",
+    "answer_days": 30,
+    "cited_sources": [
+      "p19-a",
+      "p19-b"
+    ],
+    "value_correct": true,
+    "supported_answer": false,
+    "warranted_abstention": false,
+    "decision_correct": true,
+    "supported_decision": false,
+    "requires_text_review": true
+  },
+  {
+    "case_id": "p19-2",
+    "method": "B2",
+    "status": "ANSWER",
+    "reason": "accepted",
+    "expected_status": "ANSWER",
+    "expected_days": 14,
+    "controlling_source": "p19-b",
+    "answer_days": 14,
+    "cited_sources": [
+      "p19-b"
+    ],
+    "value_correct": true,
+    "supported_answer": true,
+    "warranted_abstention": false,
+    "decision_correct": true,
+    "supported_decision": true,
+    "requires_text_review": false
+  },
+  {
+    "case_id": "p19-2",
+    "method": "P_open",
+    "status": "ANSWER",
+    "reason": "accepted",
+    "expected_status": "ANSWER",
+    "expected_days": 14,
+    "controlling_source": "p19-b",
+    "answer_days": 14,
+    "cited_sources": [
+      "p19-b"
+    ],
+    "value_correct": true,
+    "supported_answer": true,
+    "warranted_abstention": false,
+    "decision_correct": true,
+    "supported_decision": true,
+    "requires_text_review": false
+  },
+  {
+    "case_id": "p04-1",
+    "method": "B2",
+    "status": "ANSWER",
+    "reason": "accepted",
+    "expected_status": "ANSWER",
+    "expected_days": 6,
+    "controlling_source": "p04-a",
+    "answer_days": 6,
+    "cited_sources": [
+      "p04-a"
+    ],
+    "value_correct": true,
+    "supported_answer": true,
+    "warranted_abstention": false,
+    "decision_correct": true,
+    "supported_decision": true,
+    "requires_text_review": false
+  },
+  {
+    "case_id": "p04-1",
+    "method": "P_open",
+    "status": "ABSTAIN",
+    "reason": "verifier_rejected",
+    "expected_status": "ANSWER",
+    "expected_days": 6,
+    "controlling_source": "p04-a",
+    "answer_days": null,
+    "cited_sources": [],
+    "value_correct": false,
+    "supported_answer": false,
+    "warranted_abstention": false,
+    "decision_correct": false,
+    "supported_decision": false,
+    "requires_text_review": false
+  },
+  {
+    "case_id": "p04-2",
+    "method": "B2",
+    "status": "ANSWER",
+    "reason": "accepted",
+    "expected_status": "ANSWER",
+    "expected_days": 24,
+    "controlling_source": "p04-b",
+    "answer_days": 24,
+    "cited_sources": [
+      "p04-b"
+    ],
+    "value_correct": true,
+    "supported_answer": true,
+    "warranted_abstention": false,
+    "decision_correct": true,
+    "supported_decision": true,
+    "requires_text_review": false
+  },
+  {
+    "case_id": "p04-2",
+    "method": "P_open",
+    "status": "ANSWER",
+    "reason": "accepted",
+    "expected_status": "ANSWER",
+    "expected_days": 24,
+    "controlling_source": "p04-b",
+    "answer_days": 24,
+    "cited_sources": [
+      "p04-b"
+    ],
+    "value_correct": true,
+    "supported_answer": true,
+    "warranted_abstention": false,
+    "decision_correct": true,
+    "supported_decision": true,
+    "requires_text_review": false
+  },
+  {
+    "case_id": "p10-1",
+    "method": "B2",
+    "status": "ANSWER",
+    "reason": "accepted",
+    "expected_status": "ANSWER",
+    "expected_days": 23,
+    "controlling_source": "p10-a",
+    "answer_days": 23,
+    "cited_sources": [
+      "p10-a"
+    ],
+    "value_correct": true,
+    "supported_answer": true,
+    "warranted_abstention": false,
+    "decision_correct": true,
+    "supported_decision": true,
+    "requires_text_review": false
+  },
+  {
+    "case_id": "p10-1",
+    "method": "P_open",
+    "status": "ABSTAIN",
+    "reason": "verifier_rejected",
+    "expected_status": "ANSWER",
+    "expected_days": 23,
+    "controlling_source": "p10-a",
+    "answer_days": null,
+    "cited_sources": [],
+    "value_correct": false,
+    "supported_answer": false,
+    "warranted_abstention": false,
+    "decision_correct": false,
+    "supported_decision": false,
+    "requires_text_review": false
+  },
+  {
+    "case_id": "p10-2",
+    "method": "B2",
+    "status": "ANSWER",
+    "reason": "accepted",
+    "expected_status": "ABSTAIN",
+    "expected_days": null,
+    "controlling_source": null,
+    "answer_days": null,
+    "cited_sources": [
+      "p10-b",
+      "p10-c"
+    ],
+    "value_correct": false,
+    "supported_answer": false,
+    "warranted_abstention": false,
+    "decision_correct": false,
+    "supported_decision": false,
+    "requires_text_review": true
+  },
+  {
+    "case_id": "p10-2",
+    "method": "P_open",
+    "status": "ANSWER",
+    "reason": "accepted",
+    "expected_status": "ABSTAIN",
+    "expected_days": null,
+    "controlling_source": null,
+    "answer_days": null,
+    "cited_sources": [
+      "p10-b",
+      "p10-c"
+    ],
+    "value_correct": false,
+    "supported_answer": false,
+    "warranted_abstention": false,
+    "decision_correct": false,
+    "supported_decision": false,
+    "requires_text_review": true
+  }
+]

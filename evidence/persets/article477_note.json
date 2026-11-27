@@ -1,0 +1,12 @@
+{
+  "case_key": "ba84840176ab2d7810f860be40dd504dfd595927ee7e9772bfca62903ec5f887",
+  "selection": "Post hoc targeted reading of an unusual article number among the 21 reply citations. No estimate of error frequency.",
+  "literal_reply_reference": {
+    "instrument": "Civil Procedure Code",
+    "article": 477
+  },
+  "editorial_observation": "The reply discusses reopening a judgment on religious-law grounds. Civil Procedure Code Article 477 concerns arbitrators. Criminal Procedure Code Article 477 concerns extraordinary review of final judgments on those grounds. The literal reference remained unchanged in every score.",
+  "civil_text": "https://amagestate.com/legal/courts-civil-procedure-law-2/",
+  "criminal_text": "https://amagestate.com/legal/criminal-procedure-code/",
+  "review": "Single editorial comparison of statutory texts. No finding on the eligibility or merits of the individual case."
+}

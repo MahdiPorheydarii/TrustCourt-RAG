@@ -1,0 +1,5 @@
+method,n,correct,answered,wrong_answers,index_searches,requested_hits,distinct_hits_across_turns
+repeat_two,48,40,28,3,96,240,192
+target_two,48,45,33,3,96,240,198
+repeat_three,48,45,33,3,144,432,311
+target_three,48,45,33,3,144,432,306

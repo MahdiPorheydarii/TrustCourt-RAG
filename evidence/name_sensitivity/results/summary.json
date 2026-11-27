@@ -1,0 +1,244 @@
+{
+  "conditions": {
+    "keys_only": {
+      "assignments": 42,
+      "delta_histogram": {
+        "4": 8,
+        "5": 33,
+        "6": 1
+      },
+      "delta_range": [
+        4,
+        6
+      ],
+      "ranges": {
+        "repeat_answered": [
+          27,
+          29
+        ],
+        "repeat_changes": [
+          0,
+          2
+        ],
+        "repeat_correct": [
+          39,
+          41
+        ],
+        "repeat_errors": [
+          0,
+          0
+        ],
+        "repeat_first_boundary_ties": [
+          4,
+          8
+        ],
+        "repeat_second_boundary_ties": [
+          0,
+          11
+        ],
+        "repeat_wrong_answers": [
+          3,
+          3
+        ],
+        "target_answered": [
+          33,
+          33
+        ],
+        "target_changes": [
+          0,
+          0
+        ],
+        "target_correct": [
+          45,
+          45
+        ],
+        "target_errors": [
+          0,
+          0
+        ],
+        "target_first_boundary_ties": [
+          4,
+          8
+        ],
+        "target_second_boundary_ties": [
+          2,
+          7
+        ],
+        "target_wrong_answers": [
+          3,
+          3
+        ]
+      }
+    },
+    "names_fixed_keys": {
+      "assignments": 24,
+      "delta_histogram": {
+        "4": 10,
+        "5": 12,
+        "6": 2
+      },
+      "delta_range": [
+        4,
+        6
+      ],
+      "ranges": {
+        "repeat_answered": [
+          26,
+          29
+        ],
+        "repeat_changes": [
+          0,
+          4
+        ],
+        "repeat_correct": [
+          39,
+          41
+        ],
+        "repeat_errors": [
+          0,
+          0
+        ],
+        "repeat_first_boundary_ties": [
+          4,
+          7
+        ],
+        "repeat_second_boundary_ties": [
+          0,
+          13
+        ],
+        "repeat_wrong_answers": [
+          2,
+          3
+        ],
+        "target_answered": [
+          33,
+          33
+        ],
+        "target_changes": [
+          0,
+          0
+        ],
+        "target_correct": [
+          45,
+          45
+        ],
+        "target_errors": [
+          0,
+          0
+        ],
+        "target_first_boundary_ties": [
+          4,
+          7
+        ],
+        "target_second_boundary_ties": [
+          0,
+          12
+        ],
+        "target_wrong_answers": [
+          3,
+          3
+        ]
+      }
+    },
+    "names_native_keys": {
+      "assignments": 24,
+      "delta_histogram": {
+        "4": 11,
+        "5": 12,
+        "6": 1
+      },
+      "delta_range": [
+        4,
+        6
+      ],
+      "ranges": {
+        "repeat_answered": [
+          27,
+          29
+        ],
+        "repeat_changes": [
+          0,
+          4
+        ],
+        "repeat_correct": [
+          39,
+          41
+        ],
+        "repeat_errors": [
+          0,
+          0
+        ],
+        "repeat_first_boundary_ties": [
+          4,
+          9
+        ],
+        "repeat_second_boundary_ties": [
+          0,
+          10
+        ],
+        "repeat_wrong_answers": [
+          2,
+          3
+        ],
+        "target_answered": [
+          33,
+          33
+        ],
+        "target_changes": [
+          0,
+          0
+        ],
+        "target_correct": [
+          45,
+          45
+        ],
+        "target_errors": [
+          0,
+          0
+        ],
+        "target_first_boundary_ties": [
+          4,
+          9
+        ],
+        "target_second_boundary_ties": [
+          0,
+          13
+        ],
+        "target_wrong_answers": [
+          3,
+          3
+        ]
+      }
+    }
+  },
+  "identity_matches_archived_case_methods_per_condition": 96,
+  "input_freeze_sha256": "6b16aa1acd5976c4f3b1151fd88bcdb865b07bdac6fb932c53146c62bc927709",
+  "original_name_order": [
+    "بید",
+    "بلوط",
+    "اقاقیا",
+    "نارون",
+    "لاله",
+    "گلپر",
+    "شمشاد",
+    "نسترن",
+    "رازقی",
+    "سنبل",
+    "کاج",
+    "مینا",
+    "اطلسی",
+    "پونه",
+    "زرشک",
+    "نرگس",
+    "سوسن",
+    "یاس",
+    "خرزهره",
+    "آویشن",
+    "نسرین",
+    "ارغوان",
+    "صنوبر",
+    "ختمی"
+  ],
+  "runner_sha256": "1ca1ebac1a831b49926b4912b5080bba5a98d705a71bb0716d942a473e8a67e7",
+  "scope": "finite, balanced sensitivity check on constructed turns"
+}

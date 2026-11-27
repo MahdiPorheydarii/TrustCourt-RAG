@@ -1,0 +1,183 @@
+{
+  "arms": {
+    "topic1_none": {
+      "aligned_citation_diff_identity": {
+        "range": [
+          0,
+          0
+        ],
+        "total_over_assignments": 0
+      },
+      "answered": {
+        "range": [
+          33,
+          33
+        ],
+        "total_over_assignments": 792
+      },
+      "citation_set_diff_target": {
+        "range": [
+          0,
+          0
+        ],
+        "total_over_assignments": 0
+      },
+      "correct": {
+        "range": [
+          45,
+          45
+        ],
+        "total_over_assignments": 1080
+      },
+      "decision_diff_target": {
+        "range": [
+          0,
+          0
+        ],
+        "total_over_assignments": 0
+      },
+      "moved_offsets_only_vs_identity": {
+        "range": [
+          0,
+          31
+        ],
+        "total_over_assignments": 559
+      },
+      "ranking_diff_target": {
+        "range": [
+          17,
+          48
+        ],
+        "total_over_assignments": 962
+      },
+      "wrong_answer": {
+        "range": [
+          3,
+          3
+        ],
+        "total_over_assignments": 72
+      }
+    },
+    "topic2_exception": {
+      "aligned_citation_diff_identity": {
+        "range": [
+          0,
+          0
+        ],
+        "total_over_assignments": 0
+      },
+      "answered": {
+        "range": [
+          33,
+          33
+        ],
+        "total_over_assignments": 792
+      },
+      "citation_set_diff_target": {
+        "range": [
+          0,
+          0
+        ],
+        "total_over_assignments": 0
+      },
+      "correct": {
+        "range": [
+          45,
+          45
+        ],
+        "total_over_assignments": 1080
+      },
+      "decision_diff_target": {
+        "range": [
+          0,
+          0
+        ],
+        "total_over_assignments": 0
+      },
+      "moved_offsets_only_vs_identity": {
+        "range": [
+          0,
+          31
+        ],
+        "total_over_assignments": 559
+      },
+      "ranking_diff_target": {
+        "range": [
+          0,
+          0
+        ],
+        "total_over_assignments": 0
+      },
+      "wrong_answer": {
+        "range": [
+          3,
+          3
+        ],
+        "total_over_assignments": 72
+      }
+    },
+    "topic2_none": {
+      "aligned_citation_diff_identity": {
+        "range": [
+          0,
+          0
+        ],
+        "total_over_assignments": 0
+      },
+      "answered": {
+        "range": [
+          33,
+          33
+        ],
+        "total_over_assignments": 792
+      },
+      "citation_set_diff_target": {
+        "range": [
+          0,
+          0
+        ],
+        "total_over_assignments": 0
+      },
+      "correct": {
+        "range": [
+          45,
+          45
+        ],
+        "total_over_assignments": 1080
+      },
+      "decision_diff_target": {
+        "range": [
+          0,
+          0
+        ],
+        "total_over_assignments": 0
+      },
+      "moved_offsets_only_vs_identity": {
+        "range": [
+          0,
+          31
+        ],
+        "total_over_assignments": 559
+      },
+      "ranking_diff_target": {
+        "range": [
+          25,
+          48
+        ],
+        "total_over_assignments": 1029
+      },
+      "wrong_answer": {
+        "range": [
+          3,
+          3
+        ],
+        "total_over_assignments": 72
+      }
+    }
+  },
+  "attribution_runner_sha256": "8d22f9ae6087fb03cda7743d78ab127e7b6b2013a6709a1b6d1014152c5688bc",
+  "case_arms_per_assignment": 144,
+  "freeze_sha256": "8763c1b593dfad2371e7f736233e91d559d456a34fae5c2e290955bb159ba89e",
+  "name_assignments": 24,
+  "scope": "post hoc native-name crossover on the same 48 turns"
+}

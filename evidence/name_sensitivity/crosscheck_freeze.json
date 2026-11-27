@@ -1,0 +1,11 @@
+{
+  "previous_per_assignment_sha256": "fc7a9155c41f917c0e0e5b03091585d2c209b89c07ddbd715ef37a557bf6705a",
+  "previous_per_case_sha256": "5b24d3e35ad3b709e95dcb61888de04ea8923766311ac7da3c72f7690f8b7fef",
+  "scope": "exploratory analysis fixed after the original assignment and query experiments",
+  "sha256": {
+    "evidence/name_sensitivity/crosscheck.md": "6b081f0f181878afe885cc2f80f6c7c3dede1b443c3ef6f2575bd30da73cd031",
+    "evidence/name_sensitivity/freeze.json": "6b16aa1acd5976c4f3b1151fd88bcdb865b07bdac6fb932c53146c62bc927709",
+    "evidence/query_attribution/design.json": "08332710376d01b3e265a24be146d6d366c10c37c2cce3bbf26cb2a05ec34fdf",
+    "evidence/query_attribution/freeze.json": "c8751671b0ba2437ef9af345aa2318605aa5c0a55f6ea2f44b69f09163784bcb"
+  }
+}

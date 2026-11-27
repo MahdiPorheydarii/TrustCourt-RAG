@@ -1,0 +1,130 @@
+[
+  {
+    "case_id": "u01a",
+    "pair_id": "u01",
+    "contrast": "replacement wording",
+    "expected_status": "ANSWER",
+    "expected_days": 7,
+    "rationale": "The applicable guest entry B replaces A and sets seven days."
+  },
+  {
+    "case_id": "u01b",
+    "pair_id": "u01",
+    "contrast": "replacement wording",
+    "expected_status": "ANSWER",
+    "expected_days": 7,
+    "rationale": "B grants guests seven days for sending a request, with the same precedence over A."
+  },
+  {
+    "case_id": "u02a",
+    "pair_id": "u02",
+    "contrast": "restated versus changed amount",
+    "expected_status": "ANSWER",
+    "expected_days": 16,
+    "rationale": "B governs all applicants and gives 16 days. The number in A is sixteen."
+  },
+  {
+    "case_id": "u02b",
+    "pair_id": "u02",
+    "contrast": "restated versus changed amount",
+    "expected_status": "ANSWER",
+    "expected_days": 9,
+    "rationale": "B governs all applicants and gives 9 days. The number in A is sixteen."
+  },
+  {
+    "case_id": "u03a",
+    "pair_id": "u03",
+    "contrast": "out-of-scope versus applicable",
+    "expected_status": "ANSWER",
+    "expected_days": 12,
+    "rationale": "B is confined to guests, so the ordinary applicant uses A and has twelve days."
+  },
+  {
+    "case_id": "u03b",
+    "pair_id": "u03",
+    "contrast": "out-of-scope versus applicable",
+    "expected_status": "ANSWER",
+    "expected_days": 5,
+    "rationale": "B applies to guests and replaces A for this question. The guest has five days."
+  },
+  {
+    "case_id": "u04a",
+    "pair_id": "u04",
+    "contrast": "before versus at effective date",
+    "expected_status": "ANSWER",
+    "expected_days": 20,
+    "rationale": "The question predates B. The open-ended A is in force and sets twenty days."
+  },
+  {
+    "case_id": "u04b",
+    "pair_id": "u04",
+    "contrast": "before versus at effective date",
+    "expected_status": "ANSWER",
+    "expected_days": 6,
+    "rationale": "The inclusive start of B is the queried date. B replaces A with six days."
+  },
+  {
+    "case_id": "u05a",
+    "pair_id": "u05",
+    "contrast": "unknown versus expired override",
+    "expected_status": "ABSTAIN",
+    "expected_days": null,
+    "rationale": "At the queried date B may still qualify A. Eleven and fourteen are both consistent with the missing end-date evidence."
+  },
+  {
+    "case_id": "u05b",
+    "pair_id": "u05",
+    "contrast": "unknown versus expired override",
+    "expected_status": "ANSWER",
+    "expected_days": 11,
+    "rationale": "B expired before the queried date. A is open-ended and supplies eleven days."
+  },
+  {
+    "case_id": "u06a",
+    "pair_id": "u06",
+    "contrast": "missing versus explicit link",
+    "expected_status": "ABSTAIN",
+    "expected_days": null,
+    "rationale": "A gives thirteen and B gives seventeen. Both apply everywhere and the register records no precedence. No single value follows."
+  },
+  {
+    "case_id": "u06b",
+    "pair_id": "u06",
+    "contrast": "missing versus explicit link",
+    "expected_status": "ANSWER",
+    "expected_days": 17,
+    "rationale": "Both entries apply, and the register explicitly ranks B above A. B gives seventeen days."
+  },
+  {
+    "case_id": "u07a",
+    "pair_id": "u07",
+    "contrast": "fixed versus individualized period",
+    "expected_status": "ANSWER",
+    "expected_days": 4,
+    "rationale": "The registered replacement B explicitly provides four days for every request."
+  },
+  {
+    "case_id": "u07b",
+    "pair_id": "u07",
+    "contrast": "fixed versus individualized period",
+    "expected_status": "ABSTAIN",
+    "expected_days": null,
+    "rationale": "B replaces A. The period varies by receipt and this case supplies no receipt; ten days cannot be inferred."
+  },
+  {
+    "case_id": "u08a",
+    "pair_id": "u08",
+    "contrast": "applicable versus inapplicable later successor",
+    "expected_status": "ANSWER",
+    "expected_days": 4,
+    "rationale": "All three entries apply. C displaces B, which displaced A. The only undefeated value for guests is four days."
+  },
+  {
+    "case_id": "u08b",
+    "pair_id": "u08",
+    "contrast": "applicable versus inapplicable later successor",
+    "expected_status": "ANSWER",
+    "expected_days": 8,
+    "rationale": "The guest-only entry C is outside the ordinary applicant’s scope. B displaces A and sets eight days."
+  }
+]

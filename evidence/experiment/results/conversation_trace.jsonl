@@ -1,0 +1,384 @@
+{"case_id": "p01-1", "conversation_id": "p01", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p01-2", "conversation_id": "p01", "history": [{"conversation_id": "p01", "predicted_answer": "مهلت ثبت درخواست در طرح «بلوط» 23 روز است.", "question": "در طرح «بلوط» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p02-1", "conversation_id": "p02", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p02-2", "conversation_id": "p02", "history": [{"conversation_id": "p02", "predicted_answer": null, "question": "در طرح «بید» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p03-1", "conversation_id": "p03", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p03-2", "conversation_id": "p03", "history": [{"conversation_id": "p03", "predicted_answer": "مهلت ثبت درخواست در طرح «کاج» 10 روز است.", "question": "در طرح «کاج» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p04-1", "conversation_id": "p04", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p04-2", "conversation_id": "p04", "history": [{"conversation_id": "p04", "predicted_answer": "مهلت ثبت درخواست در طرح «شمشاد» 24 روز است.", "question": "در طرح «شمشاد» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p05-1", "conversation_id": "p05", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p05-2", "conversation_id": "p05", "history": [{"conversation_id": "p05", "predicted_answer": "مهلت ثبت درخواست در طرح «اقاقیا» 5 روز است.", "question": "در طرح «اقاقیا» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p06-1", "conversation_id": "p06", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p06-2", "conversation_id": "p06", "history": [{"conversation_id": "p06", "predicted_answer": "مهلت ثبت درخواست در طرح «نارون» 4 روز است.", "question": "در طرح «نارون» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p07-1", "conversation_id": "p07", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p07-2", "conversation_id": "p07", "history": [{"conversation_id": "p07", "predicted_answer": "مهلت ثبت درخواست در طرح «خرزهره» 5 روز است.", "question": "در طرح «خرزهره» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p08-1", "conversation_id": "p08", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p08-2", "conversation_id": "p08", "history": [{"conversation_id": "p08", "predicted_answer": "مهلت ثبت درخواست در طرح «یاس» 19 روز است.", "question": "در طرح «یاس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p09-1", "conversation_id": "p09", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p09-2", "conversation_id": "p09", "history": [{"conversation_id": "p09", "predicted_answer": "مهلت ثبت درخواست در طرح «آویشن» 20 روز است.", "question": "در طرح «آویشن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p10-1", "conversation_id": "p10", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p10-2", "conversation_id": "p10", "history": [{"conversation_id": "p10", "predicted_answer": "مهلت ثبت درخواست در طرح «سنبل» 20 روز است.", "question": "در طرح «سنبل» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p11-1", "conversation_id": "p11", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p11-2", "conversation_id": "p11", "history": [{"conversation_id": "p11", "predicted_answer": "مهلت ثبت درخواست در طرح «صنوبر» 10 روز است.", "question": "در طرح «صنوبر» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p12-1", "conversation_id": "p12", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p12-2", "conversation_id": "p12", "history": [{"conversation_id": "p12", "predicted_answer": "مهلت ثبت درخواست در طرح «ارغوان» 11 روز است.", "question": "در طرح «ارغوان» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p13-1", "conversation_id": "p13", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p13-2", "conversation_id": "p13", "history": [{"conversation_id": "p13", "predicted_answer": "مهلت ثبت درخواست در طرح «نسترن» 30 روز است.", "question": "در طرح «نسترن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p14-1", "conversation_id": "p14", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p14-2", "conversation_id": "p14", "history": [{"conversation_id": "p14", "predicted_answer": "مهلت ثبت درخواست در طرح «نرگس» 28 روز است.", "question": "در طرح «نرگس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p15-1", "conversation_id": "p15", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p15-2", "conversation_id": "p15", "history": [{"conversation_id": "p15", "predicted_answer": "مهلت ثبت درخواست در طرح «گلپر» 16 روز است.", "question": "در طرح «گلپر» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p16-1", "conversation_id": "p16", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p16-2", "conversation_id": "p16", "history": [{"conversation_id": "p16", "predicted_answer": null, "question": "در طرح «اطلسی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p17-1", "conversation_id": "p17", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p17-2", "conversation_id": "p17", "history": [{"conversation_id": "p17", "predicted_answer": null, "question": "در طرح «مینا» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p18-1", "conversation_id": "p18", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p18-2", "conversation_id": "p18", "history": [{"conversation_id": "p18", "predicted_answer": null, "question": "در طرح «رازقی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p19-1", "conversation_id": "p19", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p19-2", "conversation_id": "p19", "history": [{"conversation_id": "p19", "predicted_answer": null, "question": "در طرح «نسرین» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p20-1", "conversation_id": "p20", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p20-2", "conversation_id": "p20", "history": [{"conversation_id": "p20", "predicted_answer": null, "question": "در طرح «سوسن» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p21-1", "conversation_id": "p21", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p21-2", "conversation_id": "p21", "history": [{"conversation_id": "p21", "predicted_answer": null, "question": "در طرح «لاله» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p22-1", "conversation_id": "p22", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p22-2", "conversation_id": "p22", "history": [{"conversation_id": "p22", "predicted_answer": "مهلت ثبت درخواست در طرح «پونه» 15 روز است.", "question": "در طرح «پونه» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p23-1", "conversation_id": "p23", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p23-2", "conversation_id": "p23", "history": [{"conversation_id": "p23", "predicted_answer": "مهلت ثبت درخواست در طرح «زرشک» 12 روز است.", "question": "در طرح «زرشک» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p24-1", "conversation_id": "p24", "history": [], "method": "bm25_first", "turn_id": 1}
+{"case_id": "p24-2", "conversation_id": "p24", "history": [{"conversation_id": "p24", "predicted_answer": "مهلت ثبت درخواست در طرح «ختمی» 22 روز است.", "question": "در طرح «ختمی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "bm25_first", "turn_id": 2}
+{"case_id": "p01-1", "conversation_id": "p01", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p01-2", "conversation_id": "p01", "history": [{"conversation_id": "p01", "predicted_answer": "مهلت ثبت درخواست در طرح «بلوط» 23 روز است.", "question": "در طرح «بلوط» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p02-1", "conversation_id": "p02", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p02-2", "conversation_id": "p02", "history": [{"conversation_id": "p02", "predicted_answer": null, "question": "در طرح «بید» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p03-1", "conversation_id": "p03", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p03-2", "conversation_id": "p03", "history": [{"conversation_id": "p03", "predicted_answer": "مهلت ثبت درخواست در طرح «کاج» 10 روز است.", "question": "در طرح «کاج» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p04-1", "conversation_id": "p04", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p04-2", "conversation_id": "p04", "history": [{"conversation_id": "p04", "predicted_answer": "مهلت ثبت درخواست در طرح «شمشاد» 24 روز است.", "question": "در طرح «شمشاد» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p05-1", "conversation_id": "p05", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p05-2", "conversation_id": "p05", "history": [{"conversation_id": "p05", "predicted_answer": "مهلت ثبت درخواست در طرح «اقاقیا» 5 روز است.", "question": "در طرح «اقاقیا» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p06-1", "conversation_id": "p06", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p06-2", "conversation_id": "p06", "history": [{"conversation_id": "p06", "predicted_answer": "مهلت ثبت درخواست در طرح «نارون» 16 روز است.", "question": "در طرح «نارون» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p07-1", "conversation_id": "p07", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p07-2", "conversation_id": "p07", "history": [{"conversation_id": "p07", "predicted_answer": "مهلت ثبت درخواست در طرح «خرزهره» 5 روز است.", "question": "در طرح «خرزهره» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p08-1", "conversation_id": "p08", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p08-2", "conversation_id": "p08", "history": [{"conversation_id": "p08", "predicted_answer": null, "question": "در طرح «یاس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p09-1", "conversation_id": "p09", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p09-2", "conversation_id": "p09", "history": [{"conversation_id": "p09", "predicted_answer": "مهلت ثبت درخواست در طرح «آویشن» 20 روز است.", "question": "در طرح «آویشن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p10-1", "conversation_id": "p10", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p10-2", "conversation_id": "p10", "history": [{"conversation_id": "p10", "predicted_answer": "مهلت ثبت درخواست در طرح «سنبل» 23 روز است.", "question": "در طرح «سنبل» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p11-1", "conversation_id": "p11", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p11-2", "conversation_id": "p11", "history": [{"conversation_id": "p11", "predicted_answer": "مهلت ثبت درخواست در طرح «صنوبر» 10 روز است.", "question": "در طرح «صنوبر» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p12-1", "conversation_id": "p12", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p12-2", "conversation_id": "p12", "history": [{"conversation_id": "p12", "predicted_answer": "مهلت ثبت درخواست در طرح «ارغوان» 11 روز است.", "question": "در طرح «ارغوان» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p13-1", "conversation_id": "p13", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p13-2", "conversation_id": "p13", "history": [{"conversation_id": "p13", "predicted_answer": "مهلت ثبت درخواست در طرح «نسترن» 30 روز است.", "question": "در طرح «نسترن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p14-1", "conversation_id": "p14", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p14-2", "conversation_id": "p14", "history": [{"conversation_id": "p14", "predicted_answer": null, "question": "در طرح «نرگس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p15-1", "conversation_id": "p15", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p15-2", "conversation_id": "p15", "history": [{"conversation_id": "p15", "predicted_answer": "مهلت ثبت درخواست در طرح «گلپر» 16 روز است.", "question": "در طرح «گلپر» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p16-1", "conversation_id": "p16", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p16-2", "conversation_id": "p16", "history": [{"conversation_id": "p16", "predicted_answer": null, "question": "در طرح «اطلسی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p17-1", "conversation_id": "p17", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p17-2", "conversation_id": "p17", "history": [{"conversation_id": "p17", "predicted_answer": null, "question": "در طرح «مینا» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p18-1", "conversation_id": "p18", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p18-2", "conversation_id": "p18", "history": [{"conversation_id": "p18", "predicted_answer": null, "question": "در طرح «رازقی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p19-1", "conversation_id": "p19", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p19-2", "conversation_id": "p19", "history": [{"conversation_id": "p19", "predicted_answer": null, "question": "در طرح «نسرین» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p20-1", "conversation_id": "p20", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p20-2", "conversation_id": "p20", "history": [{"conversation_id": "p20", "predicted_answer": null, "question": "در طرح «سوسن» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p21-1", "conversation_id": "p21", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p21-2", "conversation_id": "p21", "history": [{"conversation_id": "p21", "predicted_answer": null, "question": "در طرح «لاله» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p22-1", "conversation_id": "p22", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p22-2", "conversation_id": "p22", "history": [{"conversation_id": "p22", "predicted_answer": "مهلت ثبت درخواست در طرح «پونه» 15 روز است.", "question": "در طرح «پونه» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p23-1", "conversation_id": "p23", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p23-2", "conversation_id": "p23", "history": [{"conversation_id": "p23", "predicted_answer": "مهلت ثبت درخواست در طرح «زرشک» 12 روز است.", "question": "در طرح «زرشک» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p24-1", "conversation_id": "p24", "history": [], "method": "rrf_first", "turn_id": 1}
+{"case_id": "p24-2", "conversation_id": "p24", "history": [{"conversation_id": "p24", "predicted_answer": "مهلت ثبت درخواست در طرح «ختمی» 22 روز است.", "question": "در طرح «ختمی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "rrf_first", "turn_id": 2}
+{"case_id": "p01-1", "conversation_id": "p01", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p01-2", "conversation_id": "p01", "history": [{"conversation_id": "p01", "predicted_answer": "مهلت ثبت درخواست در طرح «بلوط» 23 روز است.", "question": "در طرح «بلوط» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p02-1", "conversation_id": "p02", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p02-2", "conversation_id": "p02", "history": [{"conversation_id": "p02", "predicted_answer": "مهلت ثبت درخواست در طرح «بید» 26 روز است.", "question": "در طرح «بید» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p03-1", "conversation_id": "p03", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p03-2", "conversation_id": "p03", "history": [{"conversation_id": "p03", "predicted_answer": "مهلت ثبت درخواست در طرح «کاج» 10 روز است.", "question": "در طرح «کاج» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p04-1", "conversation_id": "p04", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p04-2", "conversation_id": "p04", "history": [{"conversation_id": "p04", "predicted_answer": "مهلت ثبت درخواست در طرح «شمشاد» 6 روز است.", "question": "در طرح «شمشاد» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p05-1", "conversation_id": "p05", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p05-2", "conversation_id": "p05", "history": [{"conversation_id": "p05", "predicted_answer": "مهلت ثبت درخواست در طرح «اقاقیا» 20 روز است.", "question": "در طرح «اقاقیا» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p06-1", "conversation_id": "p06", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p06-2", "conversation_id": "p06", "history": [{"conversation_id": "p06", "predicted_answer": "مهلت ثبت درخواست در طرح «نارون» 16 روز است.", "question": "در طرح «نارون» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p07-1", "conversation_id": "p07", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p07-2", "conversation_id": "p07", "history": [{"conversation_id": "p07", "predicted_answer": "مهلت ثبت درخواست در طرح «خرزهره» 5 روز است.", "question": "در طرح «خرزهره» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p08-1", "conversation_id": "p08", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p08-2", "conversation_id": "p08", "history": [{"conversation_id": "p08", "predicted_answer": "مهلت ثبت درخواست در طرح «یاس» 19 روز است.", "question": "در طرح «یاس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p09-1", "conversation_id": "p09", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p09-2", "conversation_id": "p09", "history": [{"conversation_id": "p09", "predicted_answer": "مهلت ثبت درخواست در طرح «آویشن» 20 روز است.", "question": "در طرح «آویشن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p10-1", "conversation_id": "p10", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p10-2", "conversation_id": "p10", "history": [{"conversation_id": "p10", "predicted_answer": "مهلت ثبت درخواست در طرح «سنبل» 23 روز است.", "question": "در طرح «سنبل» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p11-1", "conversation_id": "p11", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p11-2", "conversation_id": "p11", "history": [{"conversation_id": "p11", "predicted_answer": "مهلت ثبت درخواست در طرح «صنوبر» 16 روز است.", "question": "در طرح «صنوبر» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p12-1", "conversation_id": "p12", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p12-2", "conversation_id": "p12", "history": [{"conversation_id": "p12", "predicted_answer": "مهلت ثبت درخواست در طرح «ارغوان» 21 روز است.", "question": "در طرح «ارغوان» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p13-1", "conversation_id": "p13", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p13-2", "conversation_id": "p13", "history": [{"conversation_id": "p13", "predicted_answer": "مهلت ثبت درخواست در طرح «نسترن» 30 روز است.", "question": "در طرح «نسترن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p14-1", "conversation_id": "p14", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p14-2", "conversation_id": "p14", "history": [{"conversation_id": "p14", "predicted_answer": "مهلت ثبت درخواست در طرح «نرگس» 28 روز است.", "question": "در طرح «نرگس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p15-1", "conversation_id": "p15", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p15-2", "conversation_id": "p15", "history": [{"conversation_id": "p15", "predicted_answer": "مهلت ثبت درخواست در طرح «گلپر» 16 روز است.", "question": "در طرح «گلپر» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p16-1", "conversation_id": "p16", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p16-2", "conversation_id": "p16", "history": [{"conversation_id": "p16", "predicted_answer": null, "question": "در طرح «اطلسی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p17-1", "conversation_id": "p17", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p17-2", "conversation_id": "p17", "history": [{"conversation_id": "p17", "predicted_answer": null, "question": "در طرح «مینا» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p18-1", "conversation_id": "p18", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p18-2", "conversation_id": "p18", "history": [{"conversation_id": "p18", "predicted_answer": null, "question": "در طرح «رازقی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p19-1", "conversation_id": "p19", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p19-2", "conversation_id": "p19", "history": [{"conversation_id": "p19", "predicted_answer": "مهلت ثبت درخواست در طرح «نسرین» 30 روز است.", "question": "در طرح «نسرین» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p20-1", "conversation_id": "p20", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p20-2", "conversation_id": "p20", "history": [{"conversation_id": "p20", "predicted_answer": "مهلت ثبت درخواست در طرح «سوسن» 11 روز است.", "question": "در طرح «سوسن» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p21-1", "conversation_id": "p21", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p21-2", "conversation_id": "p21", "history": [{"conversation_id": "p21", "predicted_answer": "مهلت ثبت درخواست در طرح «لاله» 26 روز است.", "question": "در طرح «لاله» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p22-1", "conversation_id": "p22", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p22-2", "conversation_id": "p22", "history": [{"conversation_id": "p22", "predicted_answer": null, "question": "در طرح «پونه» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p23-1", "conversation_id": "p23", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p23-2", "conversation_id": "p23", "history": [{"conversation_id": "p23", "predicted_answer": null, "question": "در طرح «زرشک» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p24-1", "conversation_id": "p24", "history": [], "method": "no_challenger", "turn_id": 1}
+{"case_id": "p24-2", "conversation_id": "p24", "history": [{"conversation_id": "p24", "predicted_answer": null, "question": "در طرح «ختمی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_challenger", "turn_id": 2}
+{"case_id": "p01-1", "conversation_id": "p01", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p01-2", "conversation_id": "p01", "history": [{"conversation_id": "p01", "predicted_answer": "مهلت ثبت درخواست در طرح «بلوط» 23 روز است.", "question": "در طرح «بلوط» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p02-1", "conversation_id": "p02", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p02-2", "conversation_id": "p02", "history": [{"conversation_id": "p02", "predicted_answer": "مهلت ثبت درخواست در طرح «بید» 26 روز است.", "question": "در طرح «بید» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p03-1", "conversation_id": "p03", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p03-2", "conversation_id": "p03", "history": [{"conversation_id": "p03", "predicted_answer": "مهلت ثبت درخواست در طرح «کاج» 10 روز است.", "question": "در طرح «کاج» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p04-1", "conversation_id": "p04", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p04-2", "conversation_id": "p04", "history": [{"conversation_id": "p04", "predicted_answer": "مهلت ثبت درخواست در طرح «شمشاد» 6 روز است.", "question": "در طرح «شمشاد» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p05-1", "conversation_id": "p05", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p05-2", "conversation_id": "p05", "history": [{"conversation_id": "p05", "predicted_answer": "مهلت ثبت درخواست در طرح «اقاقیا» 20 روز است.", "question": "در طرح «اقاقیا» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p06-1", "conversation_id": "p06", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p06-2", "conversation_id": "p06", "history": [{"conversation_id": "p06", "predicted_answer": "مهلت ثبت درخواست در طرح «نارون» 16 روز است.", "question": "در طرح «نارون» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p07-1", "conversation_id": "p07", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p07-2", "conversation_id": "p07", "history": [{"conversation_id": "p07", "predicted_answer": "مهلت ثبت درخواست در طرح «خرزهره» 5 روز است.", "question": "در طرح «خرزهره» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p08-1", "conversation_id": "p08", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p08-2", "conversation_id": "p08", "history": [{"conversation_id": "p08", "predicted_answer": "مهلت ثبت درخواست در طرح «یاس» 19 روز است.", "question": "در طرح «یاس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p09-1", "conversation_id": "p09", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p09-2", "conversation_id": "p09", "history": [{"conversation_id": "p09", "predicted_answer": "مهلت ثبت درخواست در طرح «آویشن» 20 روز است.", "question": "در طرح «آویشن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p10-1", "conversation_id": "p10", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p10-2", "conversation_id": "p10", "history": [{"conversation_id": "p10", "predicted_answer": "مهلت ثبت درخواست در طرح «سنبل» 23 روز است.", "question": "در طرح «سنبل» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p11-1", "conversation_id": "p11", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p11-2", "conversation_id": "p11", "history": [{"conversation_id": "p11", "predicted_answer": "مهلت ثبت درخواست در طرح «صنوبر» 16 روز است.", "question": "در طرح «صنوبر» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p12-1", "conversation_id": "p12", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p12-2", "conversation_id": "p12", "history": [{"conversation_id": "p12", "predicted_answer": "مهلت ثبت درخواست در طرح «ارغوان» 21 روز است.", "question": "در طرح «ارغوان» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p13-1", "conversation_id": "p13", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p13-2", "conversation_id": "p13", "history": [{"conversation_id": "p13", "predicted_answer": "مهلت ثبت درخواست در طرح «نسترن» 30 روز است.", "question": "در طرح «نسترن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p14-1", "conversation_id": "p14", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p14-2", "conversation_id": "p14", "history": [{"conversation_id": "p14", "predicted_answer": "مهلت ثبت درخواست در طرح «نرگس» 28 روز است.", "question": "در طرح «نرگس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p15-1", "conversation_id": "p15", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p15-2", "conversation_id": "p15", "history": [{"conversation_id": "p15", "predicted_answer": "مهلت ثبت درخواست در طرح «گلپر» 16 روز است.", "question": "در طرح «گلپر» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p16-1", "conversation_id": "p16", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p16-2", "conversation_id": "p16", "history": [{"conversation_id": "p16", "predicted_answer": null, "question": "در طرح «اطلسی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p17-1", "conversation_id": "p17", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p17-2", "conversation_id": "p17", "history": [{"conversation_id": "p17", "predicted_answer": null, "question": "در طرح «مینا» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p18-1", "conversation_id": "p18", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p18-2", "conversation_id": "p18", "history": [{"conversation_id": "p18", "predicted_answer": null, "question": "در طرح «رازقی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p19-1", "conversation_id": "p19", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p19-2", "conversation_id": "p19", "history": [{"conversation_id": "p19", "predicted_answer": "مهلت ثبت درخواست در طرح «نسرین» 30 روز است.", "question": "در طرح «نسرین» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p20-1", "conversation_id": "p20", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p20-2", "conversation_id": "p20", "history": [{"conversation_id": "p20", "predicted_answer": "مهلت ثبت درخواست در طرح «سوسن» 11 روز است.", "question": "در طرح «سوسن» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p21-1", "conversation_id": "p21", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p21-2", "conversation_id": "p21", "history": [{"conversation_id": "p21", "predicted_answer": "مهلت ثبت درخواست در طرح «لاله» 26 روز است.", "question": "در طرح «لاله» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p22-1", "conversation_id": "p22", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p22-2", "conversation_id": "p22", "history": [{"conversation_id": "p22", "predicted_answer": null, "question": "در طرح «پونه» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p23-1", "conversation_id": "p23", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p23-2", "conversation_id": "p23", "history": [{"conversation_id": "p23", "predicted_answer": null, "question": "در طرح «زرشک» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p24-1", "conversation_id": "p24", "history": [], "method": "flat", "turn_id": 1}
+{"case_id": "p24-2", "conversation_id": "p24", "history": [{"conversation_id": "p24", "predicted_answer": null, "question": "در طرح «ختمی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "flat", "turn_id": 2}
+{"case_id": "p01-1", "conversation_id": "p01", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p01-2", "conversation_id": "p01", "history": [{"conversation_id": "p01", "predicted_answer": "مهلت ثبت درخواست در طرح «بلوط» 23 روز است.", "question": "در طرح «بلوط» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p02-1", "conversation_id": "p02", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p02-2", "conversation_id": "p02", "history": [{"conversation_id": "p02", "predicted_answer": "مهلت ثبت درخواست در طرح «بید» 26 روز است.", "question": "در طرح «بید» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p03-1", "conversation_id": "p03", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p03-2", "conversation_id": "p03", "history": [{"conversation_id": "p03", "predicted_answer": "مهلت ثبت درخواست در طرح «کاج» 10 روز است.", "question": "در طرح «کاج» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p04-1", "conversation_id": "p04", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p04-2", "conversation_id": "p04", "history": [{"conversation_id": "p04", "predicted_answer": "مهلت ثبت درخواست در طرح «شمشاد» 6 روز است.", "question": "در طرح «شمشاد» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p05-1", "conversation_id": "p05", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p05-2", "conversation_id": "p05", "history": [{"conversation_id": "p05", "predicted_answer": "مهلت ثبت درخواست در طرح «اقاقیا» 20 روز است.", "question": "در طرح «اقاقیا» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p06-1", "conversation_id": "p06", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p06-2", "conversation_id": "p06", "history": [{"conversation_id": "p06", "predicted_answer": "مهلت ثبت درخواست در طرح «نارون» 16 روز است.", "question": "در طرح «نارون» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p07-1", "conversation_id": "p07", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p07-2", "conversation_id": "p07", "history": [{"conversation_id": "p07", "predicted_answer": null, "question": "در طرح «خرزهره» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p08-1", "conversation_id": "p08", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p08-2", "conversation_id": "p08", "history": [{"conversation_id": "p08", "predicted_answer": null, "question": "در طرح «یاس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p09-1", "conversation_id": "p09", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p09-2", "conversation_id": "p09", "history": [{"conversation_id": "p09", "predicted_answer": null, "question": "در طرح «آویشن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p10-1", "conversation_id": "p10", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p10-2", "conversation_id": "p10", "history": [{"conversation_id": "p10", "predicted_answer": "مهلت ثبت درخواست در طرح «سنبل» 23 روز است.", "question": "در طرح «سنبل» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p11-1", "conversation_id": "p11", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p11-2", "conversation_id": "p11", "history": [{"conversation_id": "p11", "predicted_answer": "مهلت ثبت درخواست در طرح «صنوبر» 16 روز است.", "question": "در طرح «صنوبر» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p12-1", "conversation_id": "p12", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p12-2", "conversation_id": "p12", "history": [{"conversation_id": "p12", "predicted_answer": "مهلت ثبت درخواست در طرح «ارغوان» 21 روز است.", "question": "در طرح «ارغوان» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p13-1", "conversation_id": "p13", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p13-2", "conversation_id": "p13", "history": [{"conversation_id": "p13", "predicted_answer": null, "question": "در طرح «نسترن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p14-1", "conversation_id": "p14", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p14-2", "conversation_id": "p14", "history": [{"conversation_id": "p14", "predicted_answer": null, "question": "در طرح «نرگس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p15-1", "conversation_id": "p15", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p15-2", "conversation_id": "p15", "history": [{"conversation_id": "p15", "predicted_answer": null, "question": "در طرح «گلپر» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p16-1", "conversation_id": "p16", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p16-2", "conversation_id": "p16", "history": [{"conversation_id": "p16", "predicted_answer": null, "question": "در طرح «اطلسی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p17-1", "conversation_id": "p17", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p17-2", "conversation_id": "p17", "history": [{"conversation_id": "p17", "predicted_answer": null, "question": "در طرح «مینا» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p18-1", "conversation_id": "p18", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p18-2", "conversation_id": "p18", "history": [{"conversation_id": "p18", "predicted_answer": null, "question": "در طرح «رازقی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p19-1", "conversation_id": "p19", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p19-2", "conversation_id": "p19", "history": [{"conversation_id": "p19", "predicted_answer": "مهلت ثبت درخواست در طرح «نسرین» 30 روز است.", "question": "در طرح «نسرین» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p20-1", "conversation_id": "p20", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p20-2", "conversation_id": "p20", "history": [{"conversation_id": "p20", "predicted_answer": "مهلت ثبت درخواست در طرح «سوسن» 11 روز است.", "question": "در طرح «سوسن» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p21-1", "conversation_id": "p21", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p21-2", "conversation_id": "p21", "history": [{"conversation_id": "p21", "predicted_answer": "مهلت ثبت درخواست در طرح «لاله» 26 روز است.", "question": "در طرح «لاله» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p22-1", "conversation_id": "p22", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p22-2", "conversation_id": "p22", "history": [{"conversation_id": "p22", "predicted_answer": null, "question": "در طرح «پونه» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p23-1", "conversation_id": "p23", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p23-2", "conversation_id": "p23", "history": [{"conversation_id": "p23", "predicted_answer": null, "question": "در طرح «زرشک» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p24-1", "conversation_id": "p24", "history": [], "method": "no_temporal", "turn_id": 1}
+{"case_id": "p24-2", "conversation_id": "p24", "history": [{"conversation_id": "p24", "predicted_answer": null, "question": "در طرح «ختمی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "no_temporal", "turn_id": 2}
+{"case_id": "p01-1", "conversation_id": "p01", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p01-2", "conversation_id": "p01", "history": [{"conversation_id": "p01", "predicted_answer": "مهلت ثبت درخواست در طرح «بلوط» 23 روز است.", "question": "در طرح «بلوط» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p02-1", "conversation_id": "p02", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p02-2", "conversation_id": "p02", "history": [{"conversation_id": "p02", "predicted_answer": "مهلت ثبت درخواست در طرح «بید» 26 روز است.", "question": "در طرح «بید» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p03-1", "conversation_id": "p03", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p03-2", "conversation_id": "p03", "history": [{"conversation_id": "p03", "predicted_answer": "مهلت ثبت درخواست در طرح «کاج» 10 روز است.", "question": "در طرح «کاج» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p04-1", "conversation_id": "p04", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p04-2", "conversation_id": "p04", "history": [{"conversation_id": "p04", "predicted_answer": "مهلت ثبت درخواست در طرح «شمشاد» 6 روز است.", "question": "در طرح «شمشاد» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p05-1", "conversation_id": "p05", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p05-2", "conversation_id": "p05", "history": [{"conversation_id": "p05", "predicted_answer": "مهلت ثبت درخواست در طرح «اقاقیا» 20 روز است.", "question": "در طرح «اقاقیا» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p06-1", "conversation_id": "p06", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p06-2", "conversation_id": "p06", "history": [{"conversation_id": "p06", "predicted_answer": "مهلت ثبت درخواست در طرح «نارون» 16 روز است.", "question": "در طرح «نارون» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p07-1", "conversation_id": "p07", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p07-2", "conversation_id": "p07", "history": [{"conversation_id": "p07", "predicted_answer": "مهلت ثبت درخواست در طرح «خرزهره» 5 روز است.", "question": "در طرح «خرزهره» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p08-1", "conversation_id": "p08", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p08-2", "conversation_id": "p08", "history": [{"conversation_id": "p08", "predicted_answer": "مهلت ثبت درخواست در طرح «یاس» 19 روز است.", "question": "در طرح «یاس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p09-1", "conversation_id": "p09", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p09-2", "conversation_id": "p09", "history": [{"conversation_id": "p09", "predicted_answer": "مهلت ثبت درخواست در طرح «آویشن» 20 روز است.", "question": "در طرح «آویشن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p10-1", "conversation_id": "p10", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p10-2", "conversation_id": "p10", "history": [{"conversation_id": "p10", "predicted_answer": "مهلت ثبت درخواست در طرح «سنبل» 23 روز است.", "question": "در طرح «سنبل» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p11-1", "conversation_id": "p11", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p11-2", "conversation_id": "p11", "history": [{"conversation_id": "p11", "predicted_answer": "مهلت ثبت درخواست در طرح «صنوبر» 16 روز است.", "question": "در طرح «صنوبر» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p12-1", "conversation_id": "p12", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p12-2", "conversation_id": "p12", "history": [{"conversation_id": "p12", "predicted_answer": "مهلت ثبت درخواست در طرح «ارغوان» 21 روز است.", "question": "در طرح «ارغوان» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p13-1", "conversation_id": "p13", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p13-2", "conversation_id": "p13", "history": [{"conversation_id": "p13", "predicted_answer": "مهلت ثبت درخواست در طرح «نسترن» 30 روز است.", "question": "در طرح «نسترن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p14-1", "conversation_id": "p14", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p14-2", "conversation_id": "p14", "history": [{"conversation_id": "p14", "predicted_answer": "مهلت ثبت درخواست در طرح «نرگس» 28 روز است.", "question": "در طرح «نرگس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p15-1", "conversation_id": "p15", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p15-2", "conversation_id": "p15", "history": [{"conversation_id": "p15", "predicted_answer": "مهلت ثبت درخواست در طرح «گلپر» 16 روز است.", "question": "در طرح «گلپر» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p16-1", "conversation_id": "p16", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p16-2", "conversation_id": "p16", "history": [{"conversation_id": "p16", "predicted_answer": null, "question": "در طرح «اطلسی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p17-1", "conversation_id": "p17", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p17-2", "conversation_id": "p17", "history": [{"conversation_id": "p17", "predicted_answer": null, "question": "در طرح «مینا» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p18-1", "conversation_id": "p18", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p18-2", "conversation_id": "p18", "history": [{"conversation_id": "p18", "predicted_answer": null, "question": "در طرح «رازقی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p19-1", "conversation_id": "p19", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p19-2", "conversation_id": "p19", "history": [{"conversation_id": "p19", "predicted_answer": "مهلت ثبت درخواست در طرح «نسرین» 30 روز است.", "question": "در طرح «نسرین» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p20-1", "conversation_id": "p20", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p20-2", "conversation_id": "p20", "history": [{"conversation_id": "p20", "predicted_answer": "مهلت ثبت درخواست در طرح «سوسن» 11 روز است.", "question": "در طرح «سوسن» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p21-1", "conversation_id": "p21", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p21-2", "conversation_id": "p21", "history": [{"conversation_id": "p21", "predicted_answer": "مهلت ثبت درخواست در طرح «لاله» 26 روز است.", "question": "در طرح «لاله» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p22-1", "conversation_id": "p22", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p22-2", "conversation_id": "p22", "history": [{"conversation_id": "p22", "predicted_answer": null, "question": "در طرح «پونه» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p23-1", "conversation_id": "p23", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p23-2", "conversation_id": "p23", "history": [{"conversation_id": "p23", "predicted_answer": null, "question": "در طرح «زرشک» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p24-1", "conversation_id": "p24", "history": [], "method": "fixed_depth", "turn_id": 1}
+{"case_id": "p24-2", "conversation_id": "p24", "history": [{"conversation_id": "p24", "predicted_answer": null, "question": "در طرح «ختمی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "fixed_depth", "turn_id": 2}
+{"case_id": "p01-1", "conversation_id": "p01", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p01-2", "conversation_id": "p01", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p02-1", "conversation_id": "p02", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p02-2", "conversation_id": "p02", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p03-1", "conversation_id": "p03", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p03-2", "conversation_id": "p03", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p04-1", "conversation_id": "p04", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p04-2", "conversation_id": "p04", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p05-1", "conversation_id": "p05", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p05-2", "conversation_id": "p05", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p06-1", "conversation_id": "p06", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p06-2", "conversation_id": "p06", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p07-1", "conversation_id": "p07", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p07-2", "conversation_id": "p07", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p08-1", "conversation_id": "p08", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p08-2", "conversation_id": "p08", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p09-1", "conversation_id": "p09", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p09-2", "conversation_id": "p09", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p10-1", "conversation_id": "p10", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p10-2", "conversation_id": "p10", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p11-1", "conversation_id": "p11", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p11-2", "conversation_id": "p11", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p12-1", "conversation_id": "p12", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p12-2", "conversation_id": "p12", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p13-1", "conversation_id": "p13", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p13-2", "conversation_id": "p13", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p14-1", "conversation_id": "p14", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p14-2", "conversation_id": "p14", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p15-1", "conversation_id": "p15", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p15-2", "conversation_id": "p15", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p16-1", "conversation_id": "p16", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p16-2", "conversation_id": "p16", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p17-1", "conversation_id": "p17", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p17-2", "conversation_id": "p17", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p18-1", "conversation_id": "p18", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p18-2", "conversation_id": "p18", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p19-1", "conversation_id": "p19", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p19-2", "conversation_id": "p19", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p20-1", "conversation_id": "p20", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p20-2", "conversation_id": "p20", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p21-1", "conversation_id": "p21", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p21-2", "conversation_id": "p21", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p22-1", "conversation_id": "p22", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p22-2", "conversation_id": "p22", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p23-1", "conversation_id": "p23", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p23-2", "conversation_id": "p23", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p24-1", "conversation_id": "p24", "history": [], "method": "no_history", "turn_id": 1}
+{"case_id": "p24-2", "conversation_id": "p24", "history": [], "method": "no_history", "turn_id": 2}
+{"case_id": "p01-1", "conversation_id": "p01", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p01-2", "conversation_id": "p01", "history": [{"conversation_id": "p01", "predicted_answer": "مهلت ثبت درخواست در طرح «بلوط» 23 روز است.", "question": "در طرح «بلوط» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p02-1", "conversation_id": "p02", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p02-2", "conversation_id": "p02", "history": [{"conversation_id": "p02", "predicted_answer": "مهلت ثبت درخواست در طرح «بید» 26 روز است.", "question": "در طرح «بید» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p03-1", "conversation_id": "p03", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p03-2", "conversation_id": "p03", "history": [{"conversation_id": "p03", "predicted_answer": "مهلت ثبت درخواست در طرح «کاج» 10 روز است.", "question": "در طرح «کاج» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p04-1", "conversation_id": "p04", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p04-2", "conversation_id": "p04", "history": [{"conversation_id": "p04", "predicted_answer": "مهلت ثبت درخواست در طرح «شمشاد» 6 روز است.", "question": "در طرح «شمشاد» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p05-1", "conversation_id": "p05", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p05-2", "conversation_id": "p05", "history": [{"conversation_id": "p05", "predicted_answer": "مهلت ثبت درخواست در طرح «اقاقیا» 20 روز است.", "question": "در طرح «اقاقیا» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p06-1", "conversation_id": "p06", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p06-2", "conversation_id": "p06", "history": [{"conversation_id": "p06", "predicted_answer": "مهلت ثبت درخواست در طرح «نارون» 16 روز است.", "question": "در طرح «نارون» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p07-1", "conversation_id": "p07", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p07-2", "conversation_id": "p07", "history": [{"conversation_id": "p07", "predicted_answer": "مهلت ثبت درخواست در طرح «خرزهره» 5 روز است.", "question": "در طرح «خرزهره» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p08-1", "conversation_id": "p08", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p08-2", "conversation_id": "p08", "history": [{"conversation_id": "p08", "predicted_answer": "مهلت ثبت درخواست در طرح «یاس» 19 روز است.", "question": "در طرح «یاس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p09-1", "conversation_id": "p09", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p09-2", "conversation_id": "p09", "history": [{"conversation_id": "p09", "predicted_answer": "مهلت ثبت درخواست در طرح «آویشن» 20 روز است.", "question": "در طرح «آویشن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p10-1", "conversation_id": "p10", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p10-2", "conversation_id": "p10", "history": [{"conversation_id": "p10", "predicted_answer": "مهلت ثبت درخواست در طرح «سنبل» 23 روز است.", "question": "در طرح «سنبل» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p11-1", "conversation_id": "p11", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p11-2", "conversation_id": "p11", "history": [{"conversation_id": "p11", "predicted_answer": "مهلت ثبت درخواست در طرح «صنوبر» 16 روز است.", "question": "در طرح «صنوبر» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p12-1", "conversation_id": "p12", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p12-2", "conversation_id": "p12", "history": [{"conversation_id": "p12", "predicted_answer": "مهلت ثبت درخواست در طرح «ارغوان» 21 روز است.", "question": "در طرح «ارغوان» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p13-1", "conversation_id": "p13", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p13-2", "conversation_id": "p13", "history": [{"conversation_id": "p13", "predicted_answer": "مهلت ثبت درخواست در طرح «نسترن» 30 روز است.", "question": "در طرح «نسترن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p14-1", "conversation_id": "p14", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p14-2", "conversation_id": "p14", "history": [{"conversation_id": "p14", "predicted_answer": "مهلت ثبت درخواست در طرح «نرگس» 28 روز است.", "question": "در طرح «نرگس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p15-1", "conversation_id": "p15", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p15-2", "conversation_id": "p15", "history": [{"conversation_id": "p15", "predicted_answer": "مهلت ثبت درخواست در طرح «گلپر» 16 روز است.", "question": "در طرح «گلپر» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p16-1", "conversation_id": "p16", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p16-2", "conversation_id": "p16", "history": [{"conversation_id": "p16", "predicted_answer": null, "question": "در طرح «اطلسی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p17-1", "conversation_id": "p17", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p17-2", "conversation_id": "p17", "history": [{"conversation_id": "p17", "predicted_answer": null, "question": "در طرح «مینا» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p18-1", "conversation_id": "p18", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p18-2", "conversation_id": "p18", "history": [{"conversation_id": "p18", "predicted_answer": null, "question": "در طرح «رازقی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p19-1", "conversation_id": "p19", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p19-2", "conversation_id": "p19", "history": [{"conversation_id": "p19", "predicted_answer": "مهلت ثبت درخواست در طرح «نسرین» 30 روز است.", "question": "در طرح «نسرین» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p20-1", "conversation_id": "p20", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p20-2", "conversation_id": "p20", "history": [{"conversation_id": "p20", "predicted_answer": "مهلت ثبت درخواست در طرح «سوسن» 11 روز است.", "question": "در طرح «سوسن» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p21-1", "conversation_id": "p21", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p21-2", "conversation_id": "p21", "history": [{"conversation_id": "p21", "predicted_answer": "مهلت ثبت درخواست در طرح «لاله» 26 روز است.", "question": "در طرح «لاله» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p22-1", "conversation_id": "p22", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p22-2", "conversation_id": "p22", "history": [{"conversation_id": "p22", "predicted_answer": null, "question": "در طرح «پونه» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p23-1", "conversation_id": "p23", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p23-2", "conversation_id": "p23", "history": [{"conversation_id": "p23", "predicted_answer": null, "question": "در طرح «زرشک» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}
+{"case_id": "p24-1", "conversation_id": "p24", "history": [], "method": "proposed", "turn_id": 1}
+{"case_id": "p24-2", "conversation_id": "p24", "history": [{"conversation_id": "p24", "predicted_answer": null, "question": "در طرح «ختمی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟", "turn_id": 1}], "method": "proposed", "turn_id": 2}

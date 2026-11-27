@@ -1,0 +1,43 @@
+{
+  "calls": 2,
+  "complete": false,
+  "expected_case_method_pairs": 4,
+  "n_errors": 2,
+  "quality_metrics": "requires independent adjudication",
+  "recorded_case_method_pairs": 2,
+  "cases": [
+    "p19-1",
+    "p19-2"
+  ],
+  "data_scope": "Two turns of one preselected fictional Persian conversation",
+  "completed_answers": 0,
+  "requested_model": "qwen3.8-flash",
+  "returned_models": [
+    "qwen3.8-flash"
+  ],
+  "input_tokens": 982,
+  "output_tokens": 768,
+  "halted_reason": "consecutive_failures",
+  "endpoint": "https://api.gapgpt.app/v1/chat/completions",
+  "transport": "TLS via physical macOS Wi-Fi interface en0, bound and checked per socket; default route used utun6",
+  "status_by_attempt": [
+    "truncated_completion",
+    "truncated_completion"
+  ],
+  "http_status_by_attempt": [
+    200,
+    200
+  ],
+  "model_catalog": {
+    "http_status": 200,
+    "model_count": 115,
+    "qwen3.8_matches": [
+      "qwen3.8-flash"
+    ]
+  },
+  "quality_scores": null,
+  "study_scope": "Technical feasibility only",
+  "thinking_request": false,
+  "thinking_setting_verified_by_gateway": false,
+  "freeze_sha256": "e01d7402612c98186240ec94c6b06fb4fba6265969efeafc9d535b8d59fd805e"
+}

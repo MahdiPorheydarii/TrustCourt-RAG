@@ -1,0 +1,23 @@
+{
+  "evaluated_method": "unreadable_override_guard",
+  "fixtures_sha256": "67f71e2d824c443c5be3be2cfb74ba5fff69a270a89f4f211cf5f1050d48ebfc",
+  "guard_sha256": "fe2024542ca4c87ac7b5acc1bd3dea0ada614d8cec9101db8a11ddaadcd4bdc1",
+  "language_freeze_sha256": "553bfa211dc9cee25caa12e19bdb08db8ba20e8c8de4e1a599138d64b03270d5",
+  "outputs": {
+    "fixture_guard_traces.jsonl": "c671027bb8d5c7ae9b9a94d9ade04589590abd8d8d64ff6b9336481af6ec8533",
+    "fixture_per_case.csv": "d33d475926a57c6656268c7694e6e2926e84fb6db4723ef0a6a29ec98b8fe7ba",
+    "language_guard_traces.jsonl": "71214deeef7ad2bcb1bd6682824a554cb495d2700611ac9842601b0def877119",
+    "language_per_case.csv": "1b4c8725a0ff19eff1ea035b5e45354fbd903f86d7571d7fa6127a95ea5ba5db",
+    "summary.csv": "c42cfc2ffe9e3b369d3f2969ffd48ca154d5e0c3dcf34152635dda3f874e9878"
+  },
+  "provider_calls": 0,
+  "same_per_case_search_traces": true,
+  "script_sha256": "112d8adb4679700811d1c339866cd0c89b7b240ae73a21b30ec0546f1b657802",
+  "status": "post hoc error-driven intervention",
+  "unmodified_sources": {
+    "data.py": "4d9f6732fdc480db45d0128672704e0fb98335ff9f26134a92fec834718e84ee",
+    "pipeline.py": "e314f8449ee42b52dc7c3429c91c62d61c69368087c795ae0804b7b96e204524",
+    "retrieval.py": "5c5739f37cd010dc8dd64e31def4b211983bffbeb850eb971dab6603f61081ca",
+    "run_fixture.py": "747557abe11cbfd1cef68c3045d490d7022632d3f4cc06bfbd7f2c25a6aa037c"
+  }
+}

@@ -1,0 +1,3 @@
+arm,cases,determinate,answered,correct_value,exact_value_in_retrieved_spans,supported_answer,warranted_abstention,supported_decision
+original,16,13,15,6,15,5,0,5
+guarded,16,13,6,5,6,5,2,7

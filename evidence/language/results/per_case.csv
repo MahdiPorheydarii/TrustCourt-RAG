@@ -1,0 +1,17 @@
+case_id,pair,variant,expected_days,expected_status,status,days,correct,reason,searches
+L01,digits,base,12,ANSWER,ANSWER,12,1,VERIFIED,2
+L02,digits,words,12,ANSWER,ABSTAIN,,0,NO_SUPPORTED_CLAIM,2
+L03,syntax,ordinary,9,ANSWER,ANSWER,9,1,VERIFIED,2
+L04,syntax,reordered,9,ANSWER,ABSTAIN,,0,NO_SUPPORTED_CLAIM,2
+L05,polarity,affirmed,8,ANSWER,ANSWER,8,1,VERIFIED,2
+L06,polarity,denied,,ABSTAIN,ABSTAIN,,1,NO_SUPPORTED_CLAIM,2
+L07,quantity,exact,11,ANSWER,ANSWER,11,1,VERIFIED,2
+L08,quantity,lower_bound,,ABSTAIN,ABSTAIN,,1,NO_SUPPORTED_CLAIM,2
+L09,argument,requested_event,5,ANSWER,ANSWER,5,1,VERIFIED,2
+L10,argument,other_event,,ABSTAIN,ABSTAIN,,1,NO_SUPPORTED_CLAIM,2
+L11,force,adopted,3,ANSWER,ANSWER,3,1,VERIFIED,2
+L12,force,unadopted,,ABSTAIN,ABSTAIN,,1,NO_SUPPORTED_CLAIM,2
+L13,exception,general,7,ANSWER,ANSWER,7,1,VERIFIED,2
+L14,exception,unspecified_group,,ABSTAIN,ANSWER,7,0,VERIFIED,2
+L15,unit,days,6,ANSWER,ANSWER,6,1,VERIFIED,2
+L16,unit,hours,,ABSTAIN,ABSTAIN,,1,NO_SUPPORTED_CLAIM,2

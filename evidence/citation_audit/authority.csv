@@ -1,0 +1,17 @@
+case_id,controlling_doc_id,reason
+u01a,B,The guest replacement specifies seven days.
+u01b,B,The same guest replacement expresses seven in words.
+u02a,B,The successor restates sixteen days and displaces A.
+u02b,B,The successor lowers the period to nine days.
+u03a,A,The guest-only replacement excludes the ordinary applicant.
+u03b,B,The queried guest is within the replacement's scope.
+u04a,A,The queried date precedes the effective date of B.
+u04b,B,The query is on the inclusive start date of B.
+u05a,,The unknown end leaves the applicable period unresolved.
+u05b,A,The replacement had already expired.
+u06a,,Two inconsistent periods apply without a precedence link.
+u06b,B,The registered link puts B above A.
+u07a,B,The applicable successor fixes a four-day period.
+u07b,,The receipt needed to determine the period is absent.
+u08a,C,The latest applicable successor displaces B in the precedence chain.
+u08b,B,The guest-only final successor is outside the ordinary applicant's scope.

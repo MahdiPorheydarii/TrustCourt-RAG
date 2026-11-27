@@ -1,0 +1,452 @@
+[
+  {
+    "doc_id": "p01-a",
+    "metadata": {
+      "provenance": "synthetic-authored:p01-a",
+      "scope": "*",
+      "temporal": false
+    },
+    "raw_text": "طرح «بلوط». مهلت ثبت درخواست ۲۳ روز است."
+  },
+  {
+    "doc_id": "p02-a",
+    "metadata": {
+      "provenance": "synthetic-authored:p02-a",
+      "scope": "*",
+      "temporal": false
+    },
+    "raw_text": "طرح «بید». فرصت تسلیم تقاضا ۲۶ روز تعیین می‌شود."
+  },
+  {
+    "doc_id": "p03-a",
+    "metadata": {
+      "provenance": "synthetic-authored:p03-a",
+      "scope": "*",
+      "temporal": false
+    },
+    "raw_text": "طرح «کاج». مهلت ثبت درخواست ۱۰ روز است."
+  },
+  {
+    "doc_id": "p04-a",
+    "metadata": {
+      "provenance": "synthetic-authored:p04-a",
+      "scope": "*",
+      "temporal": false
+    },
+    "raw_text": "طرح «شمشاد». مهلت ثبت درخواست ۶ روز است."
+  },
+  {
+    "doc_id": "p04-b",
+    "metadata": {
+      "provenance": "synthetic-authored:p04-b",
+      "scope": "مهمان",
+      "supersedes": [
+        "p04-a"
+      ],
+      "temporal": false
+    },
+    "raw_text": "طرح «شمشاد». تبصره استثنا برای گروه مهمان؛ مهلت ثبت درخواست ۲۴ روز است."
+  },
+  {
+    "doc_id": "p05-a",
+    "metadata": {
+      "provenance": "synthetic-authored:p05-a",
+      "scope": "*",
+      "temporal": false
+    },
+    "raw_text": "طرح «اقاقیا». فرصت تسلیم تقاضا ۲۰ روز تعیین می‌شود."
+  },
+  {
+    "doc_id": "p05-b",
+    "metadata": {
+      "provenance": "synthetic-authored:p05-b",
+      "scope": "مهمان",
+      "supersedes": [
+        "p05-a"
+      ],
+      "temporal": false
+    },
+    "raw_text": "طرح «اقاقیا». تبصره استثنا برای گروه مهمان؛ فرصت تسلیم تقاضا ۵ روز تعیین می‌شود."
+  },
+  {
+    "doc_id": "p06-a",
+    "metadata": {
+      "provenance": "synthetic-authored:p06-a",
+      "scope": "*",
+      "temporal": false
+    },
+    "raw_text": "طرح «نارون». مهلت ثبت درخواست ۱۶ روز است."
+  },
+  {
+    "doc_id": "p06-b",
+    "metadata": {
+      "provenance": "synthetic-authored:p06-b",
+      "scope": "مهمان",
+      "supersedes": [
+        "p06-a"
+      ],
+      "temporal": false
+    },
+    "raw_text": "طرح «نارون». تبصره استثنا برای گروه مهمان؛ مهلت ثبت درخواست ۴ روز است."
+  },
+  {
+    "doc_id": "p07-a",
+    "metadata": {
+      "effective_from": "1400/01/01",
+      "effective_to": "1401/12/29",
+      "end_kind": "closed",
+      "provenance": "synthetic-authored:p07-a",
+      "scope": "*",
+      "temporal": true
+    },
+    "raw_text": "طرح «خرزهره». مهلت ثبت درخواست ۵ روز است."
+  },
+  {
+    "doc_id": "p07-b",
+    "metadata": {
+      "effective_from": "1402/01/01",
+      "effective_to": null,
+      "end_kind": "open",
+      "provenance": "synthetic-authored:p07-b",
+      "scope": "*",
+      "temporal": true
+    },
+    "raw_text": "طرح «خرزهره». اصلاحیه؛ مهلت ثبت درخواست ۹ روز است."
+  },
+  {
+    "doc_id": "p08-a",
+    "metadata": {
+      "effective_from": "1400/01/01",
+      "effective_to": "1401/12/29",
+      "end_kind": "closed",
+      "provenance": "synthetic-authored:p08-a",
+      "scope": "*",
+      "temporal": true
+    },
+    "raw_text": "طرح «یاس». فرصت تسلیم تقاضا ۱۹ روز تعیین می‌شود."
+  },
+  {
+    "doc_id": "p08-b",
+    "metadata": {
+      "effective_from": "1402/01/01",
+      "effective_to": null,
+      "end_kind": "open",
+      "provenance": "synthetic-authored:p08-b",
+      "scope": "*",
+      "temporal": true
+    },
+    "raw_text": "طرح «یاس». اصلاحیه؛ فرصت تسلیم تقاضا ۲۲ روز تعیین می‌شود."
+  },
+  {
+    "doc_id": "p09-a",
+    "metadata": {
+      "effective_from": "1400/01/01",
+      "effective_to": "1401/12/29",
+      "end_kind": "closed",
+      "provenance": "synthetic-authored:p09-a",
+      "scope": "*",
+      "temporal": true
+    },
+    "raw_text": "طرح «آویشن». مهلت ثبت درخواست ۲۰ روز است."
+  },
+  {
+    "doc_id": "p09-b",
+    "metadata": {
+      "effective_from": "1402/01/01",
+      "effective_to": null,
+      "end_kind": "open",
+      "provenance": "synthetic-authored:p09-b",
+      "scope": "*",
+      "temporal": true
+    },
+    "raw_text": "طرح «آویشن». اصلاحیه؛ مهلت ثبت درخواست ۹ روز است."
+  },
+  {
+    "doc_id": "p10-a",
+    "metadata": {
+      "provenance": "synthetic-authored:p10-a",
+      "scope": "*",
+      "temporal": false
+    },
+    "raw_text": "طرح «سنبل». مهلت ثبت درخواست ۲۳ روز است."
+  },
+  {
+    "doc_id": "p10-b",
+    "metadata": {
+      "provenance": "synthetic-authored:p10-b",
+      "scope": "مهمان",
+      "supersedes": [
+        "p10-a"
+      ],
+      "temporal": false
+    },
+    "raw_text": "طرح «سنبل». تبصره استثنا برای گروه مهمان؛ مهلت ثبت درخواست ۲۵ روز است."
+  },
+  {
+    "doc_id": "p10-c",
+    "metadata": {
+      "provenance": "synthetic-authored:p10-c",
+      "scope": "مهمان",
+      "supersedes": [
+        "p10-a"
+      ],
+      "temporal": false
+    },
+    "raw_text": "طرح «سنبل». تبصره موازی برای گروه مهمان؛ مهلت ثبت درخواست ۲۰ روز است."
+  },
+  {
+    "doc_id": "p11-a",
+    "metadata": {
+      "provenance": "synthetic-authored:p11-a",
+      "scope": "*",
+      "temporal": false
+    },
+    "raw_text": "طرح «صنوبر». فرصت تسلیم تقاضا ۱۶ روز تعیین می‌شود."
+  },
+  {
+    "doc_id": "p11-b",
+    "metadata": {
+      "provenance": "synthetic-authored:p11-b",
+      "scope": "مهمان",
+      "supersedes": [
+        "p11-a"
+      ],
+      "temporal": false
+    },
+    "raw_text": "طرح «صنوبر». تبصره استثنا برای گروه مهمان؛ فرصت تسلیم تقاضا ۱۰ روز تعیین می‌شود."
+  },
+  {
+    "doc_id": "p11-c",
+    "metadata": {
+      "provenance": "synthetic-authored:p11-c",
+      "scope": "مهمان",
+      "supersedes": [
+        "p11-a"
+      ],
+      "temporal": false
+    },
+    "raw_text": "طرح «صنوبر». تبصره موازی برای گروه مهمان؛ فرصت تسلیم تقاضا ۱۷ روز تعیین می‌شود."
+  },
+  {
+    "doc_id": "p12-a",
+    "metadata": {
+      "provenance": "synthetic-authored:p12-a",
+      "scope": "*",
+      "temporal": false
+    },
+    "raw_text": "طرح «ارغوان». مهلت ثبت درخواست ۲۱ روز است."
+  },
+  {
+    "doc_id": "p12-b",
+    "metadata": {
+      "provenance": "synthetic-authored:p12-b",
+      "scope": "مهمان",
+      "supersedes": [
+        "p12-a"
+      ],
+      "temporal": false
+    },
+    "raw_text": "طرح «ارغوان». تبصره استثنا برای گروه مهمان؛ مهلت ثبت درخواست ۱۱ روز است."
+  },
+  {
+    "doc_id": "p12-c",
+    "metadata": {
+      "provenance": "synthetic-authored:p12-c",
+      "scope": "مهمان",
+      "supersedes": [
+        "p12-a"
+      ],
+      "temporal": false
+    },
+    "raw_text": "طرح «ارغوان». تبصره موازی برای گروه مهمان؛ مهلت ثبت درخواست ۲۸ روز است."
+  },
+  {
+    "doc_id": "p13-a",
+    "metadata": {
+      "effective_from": "1400/01/01",
+      "effective_to": "1401/12/29",
+      "end_kind": "closed",
+      "provenance": "synthetic-authored:p13-a",
+      "scope": "*",
+      "temporal": true
+    },
+    "raw_text": "طرح «نسترن». مهلت ثبت درخواست ۳۰ روز است."
+  },
+  {
+    "doc_id": "p13-b",
+    "metadata": {
+      "effective_from": "1402/01/01",
+      "effective_to": null,
+      "end_kind": "unknown",
+      "provenance": "synthetic-authored:p13-b",
+      "scope": "*",
+      "temporal": true
+    },
+    "raw_text": "طرح «نسترن». اصلاحیه؛ مهلت ثبت درخواست ۳ روز است."
+  },
+  {
+    "doc_id": "p14-a",
+    "metadata": {
+      "effective_from": "1400/01/01",
+      "effective_to": "1401/12/29",
+      "end_kind": "closed",
+      "provenance": "synthetic-authored:p14-a",
+      "scope": "*",
+      "temporal": true
+    },
+    "raw_text": "طرح «نرگس». فرصت تسلیم تقاضا ۲۸ روز تعیین می‌شود."
+  },
+  {
+    "doc_id": "p14-b",
+    "metadata": {
+      "effective_from": "1402/01/01",
+      "effective_to": null,
+      "end_kind": "unknown",
+      "provenance": "synthetic-authored:p14-b",
+      "scope": "*",
+      "temporal": true
+    },
+    "raw_text": "طرح «نرگس». اصلاحیه؛ فرصت تسلیم تقاضا ۸ روز تعیین می‌شود."
+  },
+  {
+    "doc_id": "p15-a",
+    "metadata": {
+      "effective_from": "1400/01/01",
+      "effective_to": "1401/12/29",
+      "end_kind": "closed",
+      "provenance": "synthetic-authored:p15-a",
+      "scope": "*",
+      "temporal": true
+    },
+    "raw_text": "طرح «گلپر». مهلت ثبت درخواست ۱۶ روز است."
+  },
+  {
+    "doc_id": "p15-b",
+    "metadata": {
+      "effective_from": "1402/01/01",
+      "effective_to": null,
+      "end_kind": "unknown",
+      "provenance": "synthetic-authored:p15-b",
+      "scope": "*",
+      "temporal": true
+    },
+    "raw_text": "طرح «گلپر». اصلاحیه؛ مهلت ثبت درخواست ۱۳ روز است."
+  },
+  {
+    "doc_id": "p16-a",
+    "metadata": {
+      "provenance": "synthetic-authored:p16-a",
+      "scope": "*",
+      "temporal": false
+    },
+    "raw_text": "طرح «اطلسی». زمان بررسی پرونده ۷ روز است."
+  },
+  {
+    "doc_id": "p17-a",
+    "metadata": {
+      "provenance": "synthetic-authored:p17-a",
+      "scope": "*",
+      "temporal": false
+    },
+    "raw_text": "طرح «مینا». زمان بررسی پرونده ۱۳ روز است."
+  },
+  {
+    "doc_id": "p18-a",
+    "metadata": {
+      "provenance": "synthetic-authored:p18-a",
+      "scope": "*",
+      "temporal": false
+    },
+    "raw_text": "طرح «رازقی». زمان بررسی پرونده ۱۵ روز است."
+  },
+  {
+    "doc_id": "p19-a",
+    "metadata": {
+      "provenance": "synthetic-authored:p19-a",
+      "scope": "*",
+      "temporal": false
+    },
+    "raw_text": "طرح «نسرین». مهلت ثبت درخواست ۳۰ روز است."
+  },
+  {
+    "doc_id": "p19-b",
+    "metadata": {
+      "provenance": "synthetic-authored:p19-b",
+      "scope": "مهمان",
+      "supersedes": [
+        "p19-a"
+      ],
+      "temporal": false
+    },
+    "raw_text": "طرح «نسرین». تبصره استثنا برای گروه مهمان؛ برای ثبت درخواست تا ۱۴ روز فرصت دارید."
+  },
+  {
+    "doc_id": "p20-a",
+    "metadata": {
+      "provenance": "synthetic-authored:p20-a",
+      "scope": "*",
+      "temporal": false
+    },
+    "raw_text": "طرح «سوسن». فرصت تسلیم تقاضا ۱۱ روز تعیین می‌شود."
+  },
+  {
+    "doc_id": "p20-b",
+    "metadata": {
+      "provenance": "synthetic-authored:p20-b",
+      "scope": "مهمان",
+      "supersedes": [
+        "p20-a"
+      ],
+      "temporal": false
+    },
+    "raw_text": "طرح «سوسن». تبصره استثنا برای گروه مهمان؛ برای ثبت درخواست تا ۲۸ روز فرصت دارید."
+  },
+  {
+    "doc_id": "p21-a",
+    "metadata": {
+      "provenance": "synthetic-authored:p21-a",
+      "scope": "*",
+      "temporal": false
+    },
+    "raw_text": "طرح «لاله». مهلت ثبت درخواست ۲۶ روز است."
+  },
+  {
+    "doc_id": "p21-b",
+    "metadata": {
+      "provenance": "synthetic-authored:p21-b",
+      "scope": "مهمان",
+      "supersedes": [
+        "p21-a"
+      ],
+      "temporal": false
+    },
+    "raw_text": "طرح «لاله». تبصره استثنا برای گروه مهمان؛ برای ثبت درخواست تا ۱۷ روز فرصت دارید."
+  },
+  {
+    "doc_id": "p22-a",
+    "metadata": {
+      "provenance": "synthetic-authored:p22-a",
+      "scope": "مهمان",
+      "temporal": false
+    },
+    "raw_text": "طرح «پونه». دستور ویژه برای گروه مهمان؛ مهلت ثبت درخواست ۱۵ روز است."
+  },
+  {
+    "doc_id": "p23-a",
+    "metadata": {
+      "provenance": "synthetic-authored:p23-a",
+      "scope": "مهمان",
+      "temporal": false
+    },
+    "raw_text": "طرح «زرشک». دستور ویژه برای گروه مهمان؛ فرصت تسلیم تقاضا ۱۲ روز تعیین می‌شود."
+  },
+  {
+    "doc_id": "p24-a",
+    "metadata": {
+      "provenance": "synthetic-authored:p24-a",
+      "scope": "مهمان",
+      "temporal": false
+    },
+    "raw_text": "طرح «ختمی». دستور ویژه برای گروه مهمان؛ مهلت ثبت درخواست ۲۲ روز است."
+  }
+]

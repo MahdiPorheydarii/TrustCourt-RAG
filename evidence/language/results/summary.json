@@ -1,0 +1,10 @@
+{
+  "n": 16,
+  "correct_decisions": 13,
+  "answered": 9,
+  "correct_answers": 8,
+  "correct_abstentions": 5,
+  "target_answers": 10,
+  "errors": 0,
+  "provider_calls": 0
+}

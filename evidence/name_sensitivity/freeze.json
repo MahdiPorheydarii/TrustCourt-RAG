@@ -1,0 +1,14 @@
+{
+  "rotations_names": 24,
+  "rotations_tie_keys": 42,
+  "scope": "post hoc sensitivity design frozen before first execution",
+  "sha256": {
+    "evidence/experiment/frozen/freeze.json": "67f71e2d824c443c5be3be2cfb74ba5fff69a270a89f4f211cf5f1050d48ebfc",
+    "evidence/matched/per_case.csv": "35d5acb5a9d42524b57128c481d0b1e9369dd3fb319cef3b8ebbcc5e465ff232",
+    "evidence/name_sensitivity/protocol.md": "82598696b25d66a0e2d5b9326b8516cbd4a3fd803c55afd23fda0a86f9bea1ec",
+    "experiments/equal_budget.py": "28e1f8fbe8ccf9e21a1cadeff4241b8aa70969a4bcc76ce23eb906c0868e3bcf",
+    "trustcourt/data.py": "4d9f6732fdc480db45d0128672704e0fb98335ff9f26134a92fec834718e84ee",
+    "trustcourt/pipeline.py": "e314f8449ee42b52dc7c3429c91c62d61c69368087c795ae0804b7b96e204524",
+    "trustcourt/retrieval.py": "5c5739f37cd010dc8dd64e31def4b211983bffbeb850eb971dab6603f61081ca"
+  }
+}

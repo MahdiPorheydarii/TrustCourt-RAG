@@ -1,0 +1,17 @@
+case_id,pair,determinate,old_action,new_action,old_correct,new_correct,old_days,new_days,veto
+u01a,u01,True,ANSWER,ANSWER,1,1,7,7,False
+u01b,u01,True,ANSWER,ABSTAIN,0,0,18,,True
+u02a,u02,True,ANSWER,ABSTAIN,1,0,16,,True
+u02b,u02,True,ANSWER,ABSTAIN,0,0,16,,True
+u03a,u03,True,ANSWER,ANSWER,1,1,12,12,False
+u03b,u03,True,ANSWER,ABSTAIN,0,0,12,,True
+u04a,u04,True,ANSWER,ANSWER,1,1,20,20,False
+u04b,u04,True,ANSWER,ABSTAIN,0,0,20,,True
+u05a,u05,False,ANSWER,ABSTAIN,0,1,11,,True
+u05b,u05,True,ANSWER,ANSWER,1,1,11,11,False
+u06a,u06,False,ANSWER,ANSWER,0,0,13,13,False
+u06b,u06,True,ANSWER,ABSTAIN,0,0,13,,True
+u07a,u07,True,ANSWER,ANSWER,1,1,4,4,False
+u07b,u07,False,ANSWER,ABSTAIN,0,1,10,,True
+u08a,u08,True,ABSTAIN,ABSTAIN,0,0,,,False
+u08b,u08,True,ANSWER,ABSTAIN,0,0,14,,True

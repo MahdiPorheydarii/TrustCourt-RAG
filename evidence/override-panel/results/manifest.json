@@ -1,0 +1,10 @@
+{
+  "case_files": {
+    "inputs.json": "90f56ea1ff6abac147355190d4a70a9ac90f34b0e584dc6608f5e1cc172e85d0",
+    "labels.json": "6104f90e61a2696ad384904c73b9e60dcb0bcfa68246663cedb959859361c588",
+    "protocol.md": "b639085acb32762b184aed0543f0cf74914d2a769fb47eac92a8a940cdbefce7"
+  },
+  "equal_per_case_search_traces": true,
+  "guard_sha256": "fe2024542ca4c87ac7b5acc1bd3dea0ada614d8cec9101db8a11ddaadcd4bdc1",
+  "provider_calls": 0
+}

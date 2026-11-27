@@ -1,0 +1,15 @@
+left,right,different_decisions,gains,losses,net_agreement,different_case_ids
+repeat,topic2_exception,5,5,0,5,p02-1 p05-1 p08-1 p11-1 p20-1
+repeat,topic1_none,5,5,0,5,p02-1 p05-1 p08-1 p11-1 p20-1
+repeat,single_k5,0,0,0,0,
+single_k5,topic2_exception,5,5,0,5,p02-1 p05-1 p08-1 p11-1 p20-1
+topic2_exception,full_corpus,0,0,0,0,
+topic1_none,topic2_none,0,0,0,0,
+topic1_filing,topic2_filing,4,3,0,3,p02-2 p08-1 p08-2 p20-2
+topic1_exception,topic2_exception,13,10,0,10,p02-1 p02-2 p04-1 p08-1 p11-1 p12-1 p14-1 p19-1 p19-2 p20-1 p20-2 p21-1 p21-2
+topic1_none,topic1_filing,4,0,3,-3,p02-2 p08-1 p08-2 p20-2
+topic1_none,topic1_exception,13,0,10,-10,p02-1 p02-2 p04-1 p08-1 p11-1 p12-1 p14-1 p19-1 p19-2 p20-1 p20-2 p21-1 p21-2
+topic1_filing,topic1_exception,11,1,8,-7,p02-1 p04-1 p08-2 p11-1 p12-1 p14-1 p19-1 p19-2 p20-1 p21-1 p21-2
+topic2_none,topic2_filing,0,0,0,0,
+topic2_none,topic2_exception,0,0,0,0,
+topic2_filing,topic2_exception,0,0,0,0,

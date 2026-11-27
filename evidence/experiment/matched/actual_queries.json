@@ -1,0 +1,3602 @@
+[
+  {
+    "case_id": "p01-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «بلوط» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0720691fbf95f34d771b81b033e0dd9fae0b1547c2cd6d52664afde111df3a09"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «بلوط» بلوط تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0720691fbf95f34d771b81b033e0dd9fae0b1547c2cd6d52664afde111df3a09",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9",
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "بلوط بلوط مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0720691fbf95f34d771b81b033e0dd9fae0b1547c2cd6d52664afde111df3a09",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p01-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «بلوط» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0720691fbf95f34d771b81b033e0dd9fae0b1547c2cd6d52664afde111df3a09"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "در طرح «بلوط» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0720691fbf95f34d771b81b033e0dd9fae0b1547c2cd6d52664afde111df3a09",
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "بلوط بلوط مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0720691fbf95f34d771b81b033e0dd9fae0b1547c2cd6d52664afde111df3a09",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p01-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «بلوط» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0720691fbf95f34d771b81b033e0dd9fae0b1547c2cd6d52664afde111df3a09"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «بلوط» بلوط تبصره استثنا اصلاحیه تعارض گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0720691fbf95f34d771b81b033e0dd9fae0b1547c2cd6d52664afde111df3a09",
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8",
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "بلوط بلوط مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0720691fbf95f34d771b81b033e0dd9fae0b1547c2cd6d52664afde111df3a09",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p01-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «بلوط» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0720691fbf95f34d771b81b033e0dd9fae0b1547c2cd6d52664afde111df3a09"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «بلوط» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0720691fbf95f34d771b81b033e0dd9fae0b1547c2cd6d52664afde111df3a09",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9",
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60",
+          "2563b10705d7ecfdb8ec8197a97ddd168c2ced5c52f2a2bfb453b771d8471a9d"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "بلوط بلوط مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0720691fbf95f34d771b81b033e0dd9fae0b1547c2cd6d52664afde111df3a09",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p02-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «بید» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "بید بید مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      },
+      {
+        "actual_text": "طرح «بید» بید تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579",
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      }
+    ]
+  },
+  {
+    "case_id": "p02-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «بید» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "بید بید مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      },
+      {
+        "actual_text": "در طرح «بید» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9",
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      }
+    ]
+  },
+  {
+    "case_id": "p02-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «بید» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "بید بید مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      },
+      {
+        "actual_text": "طرح «بید» بید تبصره استثنا اصلاحیه تعارض گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579",
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      }
+    ]
+  },
+  {
+    "case_id": "p02-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «بید» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "بید بید مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      },
+      {
+        "actual_text": "طرح «بید» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60",
+          "2563b10705d7ecfdb8ec8197a97ddd168c2ced5c52f2a2bfb453b771d8471a9d",
+          "c8629d1b295456dd592d4974c3626005ef54f9ccf5134af4372912eba6738683",
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      }
+    ]
+  },
+  {
+    "case_id": "p03-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «کاج» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5e1e54336e29a90ee156be4fca845f201daee17964ec1a2a88adcce557370b44"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «کاج» کاج تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5e1e54336e29a90ee156be4fca845f201daee17964ec1a2a88adcce557370b44",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9",
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "کاج کاج مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5e1e54336e29a90ee156be4fca845f201daee17964ec1a2a88adcce557370b44",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p03-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «کاج» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5e1e54336e29a90ee156be4fca845f201daee17964ec1a2a88adcce557370b44"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "در طرح «کاج» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5e1e54336e29a90ee156be4fca845f201daee17964ec1a2a88adcce557370b44",
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "کاج کاج مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5e1e54336e29a90ee156be4fca845f201daee17964ec1a2a88adcce557370b44",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p03-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «کاج» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5e1e54336e29a90ee156be4fca845f201daee17964ec1a2a88adcce557370b44"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «کاج» کاج تبصره استثنا اصلاحیه تعارض گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5e1e54336e29a90ee156be4fca845f201daee17964ec1a2a88adcce557370b44",
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8",
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "کاج کاج مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5e1e54336e29a90ee156be4fca845f201daee17964ec1a2a88adcce557370b44",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p03-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «کاج» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5e1e54336e29a90ee156be4fca845f201daee17964ec1a2a88adcce557370b44"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «کاج» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5e1e54336e29a90ee156be4fca845f201daee17964ec1a2a88adcce557370b44",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9",
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60",
+          "2563b10705d7ecfdb8ec8197a97ddd168c2ced5c52f2a2bfb453b771d8471a9d"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "کاج کاج مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5e1e54336e29a90ee156be4fca845f201daee17964ec1a2a88adcce557370b44",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p04-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «شمشاد» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «شمشاد» شمشاد تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f",
+          "ea6ce2204dc3e62fb3abf00274ebeffcaec336f9a26ccc4af84048b4ecde4c39",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "شمشاد شمشاد مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "ea6ce2204dc3e62fb3abf00274ebeffcaec336f9a26ccc4af84048b4ecde4c39",
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p04-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «شمشاد» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "در طرح «شمشاد» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f",
+          "ea6ce2204dc3e62fb3abf00274ebeffcaec336f9a26ccc4af84048b4ecde4c39",
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "شمشاد شمشاد مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "ea6ce2204dc3e62fb3abf00274ebeffcaec336f9a26ccc4af84048b4ecde4c39",
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p04-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «شمشاد» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «شمشاد» شمشاد تبصره استثنا اصلاحیه تعارض گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f",
+          "ea6ce2204dc3e62fb3abf00274ebeffcaec336f9a26ccc4af84048b4ecde4c39",
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "شمشاد شمشاد مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f",
+          "ea6ce2204dc3e62fb3abf00274ebeffcaec336f9a26ccc4af84048b4ecde4c39",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p04-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «شمشاد» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «شمشاد» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f",
+          "ea6ce2204dc3e62fb3abf00274ebeffcaec336f9a26ccc4af84048b4ecde4c39",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9",
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "شمشاد شمشاد مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f",
+          "ea6ce2204dc3e62fb3abf00274ebeffcaec336f9a26ccc4af84048b4ecde4c39",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p05-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «اقاقیا» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «اقاقیا» اقاقیا تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "444863f8f990db3564434e4aee21a9ea859fa3f76c18184a0c5571cad8444130",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "اقاقیا اقاقیا مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "444863f8f990db3564434e4aee21a9ea859fa3f76c18184a0c5571cad8444130",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p05-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «اقاقیا» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "در طرح «اقاقیا» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "اقاقیا اقاقیا مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "444863f8f990db3564434e4aee21a9ea859fa3f76c18184a0c5571cad8444130",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p05-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «اقاقیا» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «اقاقیا» اقاقیا تبصره استثنا اصلاحیه تعارض گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "444863f8f990db3564434e4aee21a9ea859fa3f76c18184a0c5571cad8444130",
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8",
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "اقاقیا اقاقیا مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "444863f8f990db3564434e4aee21a9ea859fa3f76c18184a0c5571cad8444130",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p05-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «اقاقیا» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «اقاقیا» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "444863f8f990db3564434e4aee21a9ea859fa3f76c18184a0c5571cad8444130",
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "اقاقیا اقاقیا مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "444863f8f990db3564434e4aee21a9ea859fa3f76c18184a0c5571cad8444130",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p06-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «نارون» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "73e82797b088f5f1065187b198828ddb34193d7c4565e5471481edd7c05bad1c"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «نارون» نارون تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9",
+          "73e82797b088f5f1065187b198828ddb34193d7c4565e5471481edd7c05bad1c",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "نارون نارون مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "73e82797b088f5f1065187b198828ddb34193d7c4565e5471481edd7c05bad1c",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p06-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «نارون» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "73e82797b088f5f1065187b198828ddb34193d7c4565e5471481edd7c05bad1c"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "در طرح «نارون» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "73e82797b088f5f1065187b198828ddb34193d7c4565e5471481edd7c05bad1c",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9",
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "نارون نارون مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "73e82797b088f5f1065187b198828ddb34193d7c4565e5471481edd7c05bad1c",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p06-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «نارون» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «نارون» نارون تبصره استثنا اصلاحیه تعارض گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9",
+          "73e82797b088f5f1065187b198828ddb34193d7c4565e5471481edd7c05bad1c",
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8",
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "نارون نارون مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "73e82797b088f5f1065187b198828ddb34193d7c4565e5471481edd7c05bad1c",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p06-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «نارون» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «نارون» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9",
+          "73e82797b088f5f1065187b198828ddb34193d7c4565e5471481edd7c05bad1c",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9",
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "نارون نارون مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "73e82797b088f5f1065187b198828ddb34193d7c4565e5471481edd7c05bad1c",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p07-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «خرزهره» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "45da110076452b49e576acc83b1877019674f0b25966fc050f1b8ccbabc447c3"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «خرزهره» خرزهره تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "16790e818b6df44d28a728c968e7b98977f85c6277c86a9bd14cc7a041a82f6e",
+          "45da110076452b49e576acc83b1877019674f0b25966fc050f1b8ccbabc447c3",
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "خرزهره خرزهره مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "45da110076452b49e576acc83b1877019674f0b25966fc050f1b8ccbabc447c3",
+          "16790e818b6df44d28a728c968e7b98977f85c6277c86a9bd14cc7a041a82f6e",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p07-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «خرزهره» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "45da110076452b49e576acc83b1877019674f0b25966fc050f1b8ccbabc447c3"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "در طرح «خرزهره» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "45da110076452b49e576acc83b1877019674f0b25966fc050f1b8ccbabc447c3",
+          "16790e818b6df44d28a728c968e7b98977f85c6277c86a9bd14cc7a041a82f6e",
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a",
+          "5fbd9b9e1fc7b920e4e8f085f88f9629e2055b236f1195f8cba1bd2cc7e3eb75"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "خرزهره خرزهره مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "45da110076452b49e576acc83b1877019674f0b25966fc050f1b8ccbabc447c3",
+          "16790e818b6df44d28a728c968e7b98977f85c6277c86a9bd14cc7a041a82f6e",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p07-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «خرزهره» در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "45da110076452b49e576acc83b1877019674f0b25966fc050f1b8ccbabc447c3"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «خرزهره» خرزهره تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "16790e818b6df44d28a728c968e7b98977f85c6277c86a9bd14cc7a041a82f6e",
+          "45da110076452b49e576acc83b1877019674f0b25966fc050f1b8ccbabc447c3",
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "خرزهره خرزهره مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "45da110076452b49e576acc83b1877019674f0b25966fc050f1b8ccbabc447c3",
+          "16790e818b6df44d28a728c968e7b98977f85c6277c86a9bd14cc7a041a82f6e",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p07-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «خرزهره» در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "45da110076452b49e576acc83b1877019674f0b25966fc050f1b8ccbabc447c3"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «خرزهره» در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "45da110076452b49e576acc83b1877019674f0b25966fc050f1b8ccbabc447c3",
+          "16790e818b6df44d28a728c968e7b98977f85c6277c86a9bd14cc7a041a82f6e",
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a",
+          "5e1e54336e29a90ee156be4fca845f201daee17964ec1a2a88adcce557370b44"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "خرزهره خرزهره مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "45da110076452b49e576acc83b1877019674f0b25966fc050f1b8ccbabc447c3",
+          "16790e818b6df44d28a728c968e7b98977f85c6277c86a9bd14cc7a041a82f6e",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p08-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «یاس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "یاس یاس مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "99a1c159c115d589696f58db329fd43271e28375eea6c1de839e23ac187580b1",
+          "0c3736e8578b290c85392fb94513f6ecc84fe482db11df44f3c49c747480020e",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      },
+      {
+        "actual_text": "طرح «یاس» یاس تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0c3736e8578b290c85392fb94513f6ecc84fe482db11df44f3c49c747480020e",
+          "99a1c159c115d589696f58db329fd43271e28375eea6c1de839e23ac187580b1",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      }
+    ]
+  },
+  {
+    "case_id": "p08-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «یاس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "یاس یاس مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "99a1c159c115d589696f58db329fd43271e28375eea6c1de839e23ac187580b1",
+          "0c3736e8578b290c85392fb94513f6ecc84fe482db11df44f3c49c747480020e",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      },
+      {
+        "actual_text": "در طرح «یاس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a",
+          "5fbd9b9e1fc7b920e4e8f085f88f9629e2055b236f1195f8cba1bd2cc7e3eb75",
+          "5e1e54336e29a90ee156be4fca845f201daee17964ec1a2a88adcce557370b44",
+          "45da110076452b49e576acc83b1877019674f0b25966fc050f1b8ccbabc447c3"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      }
+    ]
+  },
+  {
+    "case_id": "p08-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «یاس» در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "99a1c159c115d589696f58db329fd43271e28375eea6c1de839e23ac187580b1"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «یاس» یاس تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0c3736e8578b290c85392fb94513f6ecc84fe482db11df44f3c49c747480020e",
+          "99a1c159c115d589696f58db329fd43271e28375eea6c1de839e23ac187580b1",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "یاس یاس مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "99a1c159c115d589696f58db329fd43271e28375eea6c1de839e23ac187580b1",
+          "0c3736e8578b290c85392fb94513f6ecc84fe482db11df44f3c49c747480020e",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p08-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «یاس» در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "99a1c159c115d589696f58db329fd43271e28375eea6c1de839e23ac187580b1"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «یاس» در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "99a1c159c115d589696f58db329fd43271e28375eea6c1de839e23ac187580b1",
+          "0c3736e8578b290c85392fb94513f6ecc84fe482db11df44f3c49c747480020e",
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a",
+          "5e1e54336e29a90ee156be4fca845f201daee17964ec1a2a88adcce557370b44"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "یاس یاس مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "99a1c159c115d589696f58db329fd43271e28375eea6c1de839e23ac187580b1",
+          "0c3736e8578b290c85392fb94513f6ecc84fe482db11df44f3c49c747480020e",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p09-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «آویشن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "868e5e25238fbf2f50e9e36b3cc461269dd9b7c7724ac87d177a206c3d35cb1a"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «آویشن» آویشن تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6c239ba54f7ccdbd227f65d02082af6a382b4029c792a063f90bf19c68e05d18",
+          "868e5e25238fbf2f50e9e36b3cc461269dd9b7c7724ac87d177a206c3d35cb1a",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "آویشن آویشن مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "868e5e25238fbf2f50e9e36b3cc461269dd9b7c7724ac87d177a206c3d35cb1a",
+          "6c239ba54f7ccdbd227f65d02082af6a382b4029c792a063f90bf19c68e05d18",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p09-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «آویشن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "868e5e25238fbf2f50e9e36b3cc461269dd9b7c7724ac87d177a206c3d35cb1a"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "در طرح «آویشن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "868e5e25238fbf2f50e9e36b3cc461269dd9b7c7724ac87d177a206c3d35cb1a",
+          "6c239ba54f7ccdbd227f65d02082af6a382b4029c792a063f90bf19c68e05d18",
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a",
+          "5fbd9b9e1fc7b920e4e8f085f88f9629e2055b236f1195f8cba1bd2cc7e3eb75"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "آویشن آویشن مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "868e5e25238fbf2f50e9e36b3cc461269dd9b7c7724ac87d177a206c3d35cb1a",
+          "6c239ba54f7ccdbd227f65d02082af6a382b4029c792a063f90bf19c68e05d18",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p09-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «آویشن» در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "868e5e25238fbf2f50e9e36b3cc461269dd9b7c7724ac87d177a206c3d35cb1a"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «آویشن» آویشن تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6c239ba54f7ccdbd227f65d02082af6a382b4029c792a063f90bf19c68e05d18",
+          "868e5e25238fbf2f50e9e36b3cc461269dd9b7c7724ac87d177a206c3d35cb1a",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "آویشن آویشن مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "868e5e25238fbf2f50e9e36b3cc461269dd9b7c7724ac87d177a206c3d35cb1a",
+          "6c239ba54f7ccdbd227f65d02082af6a382b4029c792a063f90bf19c68e05d18",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p09-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «آویشن» در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "868e5e25238fbf2f50e9e36b3cc461269dd9b7c7724ac87d177a206c3d35cb1a"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «آویشن» در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "868e5e25238fbf2f50e9e36b3cc461269dd9b7c7724ac87d177a206c3d35cb1a",
+          "6c239ba54f7ccdbd227f65d02082af6a382b4029c792a063f90bf19c68e05d18",
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a",
+          "5e1e54336e29a90ee156be4fca845f201daee17964ec1a2a88adcce557370b44"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "آویشن آویشن مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "868e5e25238fbf2f50e9e36b3cc461269dd9b7c7724ac87d177a206c3d35cb1a",
+          "6c239ba54f7ccdbd227f65d02082af6a382b4029c792a063f90bf19c68e05d18",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p10-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «سنبل» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «سنبل» سنبل تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a",
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "سنبل سنبل مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a",
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p10-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «سنبل» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "در طرح «سنبل» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a",
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "سنبل سنبل مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a",
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p10-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «سنبل» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «سنبل» سنبل تبصره استثنا اصلاحیه تعارض گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a",
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a",
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "سنبل سنبل مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a",
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p10-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «سنبل» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «سنبل» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "سنبل سنبل مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a",
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p11-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «صنوبر» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «صنوبر» صنوبر تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "a587368296b6a2eb3e94372119e9fa610d5d385984e256cff96309ef4e98f07f",
+          "8879f88941f9bc74f4c1e0afca8ee55a83fa8180bc5687b0cc9f971a0efadd4b",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "صنوبر صنوبر مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "8879f88941f9bc74f4c1e0afca8ee55a83fa8180bc5687b0cc9f971a0efadd4b",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "a587368296b6a2eb3e94372119e9fa610d5d385984e256cff96309ef4e98f07f",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p11-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «صنوبر» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "در طرح «صنوبر» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "a587368296b6a2eb3e94372119e9fa610d5d385984e256cff96309ef4e98f07f",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "صنوبر صنوبر مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "8879f88941f9bc74f4c1e0afca8ee55a83fa8180bc5687b0cc9f971a0efadd4b",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "a587368296b6a2eb3e94372119e9fa610d5d385984e256cff96309ef4e98f07f",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p11-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «صنوبر» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «صنوبر» صنوبر تبصره استثنا اصلاحیه تعارض گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "a587368296b6a2eb3e94372119e9fa610d5d385984e256cff96309ef4e98f07f",
+          "8879f88941f9bc74f4c1e0afca8ee55a83fa8180bc5687b0cc9f971a0efadd4b",
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "صنوبر صنوبر مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "8879f88941f9bc74f4c1e0afca8ee55a83fa8180bc5687b0cc9f971a0efadd4b",
+          "a587368296b6a2eb3e94372119e9fa610d5d385984e256cff96309ef4e98f07f",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p11-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «صنوبر» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «صنوبر» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "a587368296b6a2eb3e94372119e9fa610d5d385984e256cff96309ef4e98f07f",
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "صنوبر صنوبر مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "8879f88941f9bc74f4c1e0afca8ee55a83fa8180bc5687b0cc9f971a0efadd4b",
+          "a587368296b6a2eb3e94372119e9fa610d5d385984e256cff96309ef4e98f07f",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p12-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «ارغوان» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «ارغوان» ارغوان تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8",
+          "3b4fbe742dc56cfeab0ad17b1a878a2d0b61df86a0afbdfb2a656fff20ce30c0",
+          "d5169be04579901b09811f776c80a842cb2368d628c3cf630a9406e217835164",
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "ارغوان ارغوان مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "3b4fbe742dc56cfeab0ad17b1a878a2d0b61df86a0afbdfb2a656fff20ce30c0",
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8",
+          "d5169be04579901b09811f776c80a842cb2368d628c3cf630a9406e217835164",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p12-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «ارغوان» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "در طرح «ارغوان» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8",
+          "3b4fbe742dc56cfeab0ad17b1a878a2d0b61df86a0afbdfb2a656fff20ce30c0",
+          "d5169be04579901b09811f776c80a842cb2368d628c3cf630a9406e217835164",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "ارغوان ارغوان مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "3b4fbe742dc56cfeab0ad17b1a878a2d0b61df86a0afbdfb2a656fff20ce30c0",
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8",
+          "d5169be04579901b09811f776c80a842cb2368d628c3cf630a9406e217835164",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p12-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «ارغوان» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «ارغوان» ارغوان تبصره استثنا اصلاحیه تعارض گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8",
+          "d5169be04579901b09811f776c80a842cb2368d628c3cf630a9406e217835164",
+          "3b4fbe742dc56cfeab0ad17b1a878a2d0b61df86a0afbdfb2a656fff20ce30c0",
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "ارغوان ارغوان مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8",
+          "3b4fbe742dc56cfeab0ad17b1a878a2d0b61df86a0afbdfb2a656fff20ce30c0",
+          "d5169be04579901b09811f776c80a842cb2368d628c3cf630a9406e217835164",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p12-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «ارغوان» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «ارغوان» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8",
+          "d5169be04579901b09811f776c80a842cb2368d628c3cf630a9406e217835164",
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "ارغوان ارغوان مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8",
+          "3b4fbe742dc56cfeab0ad17b1a878a2d0b61df86a0afbdfb2a656fff20ce30c0",
+          "d5169be04579901b09811f776c80a842cb2368d628c3cf630a9406e217835164",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p13-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «نسترن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "d4fa38436ed0037d1d3d571ecf78c72ee8c873ab5111967f0b5eb1799e757b99"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «نسترن» نسترن تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "05caf9f8fc38adefe632921510e98335b73f66747e93649813a4717bd6b73cb4",
+          "d4fa38436ed0037d1d3d571ecf78c72ee8c873ab5111967f0b5eb1799e757b99",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "نسترن نسترن مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "d4fa38436ed0037d1d3d571ecf78c72ee8c873ab5111967f0b5eb1799e757b99",
+          "05caf9f8fc38adefe632921510e98335b73f66747e93649813a4717bd6b73cb4",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p13-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «نسترن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "d4fa38436ed0037d1d3d571ecf78c72ee8c873ab5111967f0b5eb1799e757b99"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "در طرح «نسترن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "d4fa38436ed0037d1d3d571ecf78c72ee8c873ab5111967f0b5eb1799e757b99",
+          "05caf9f8fc38adefe632921510e98335b73f66747e93649813a4717bd6b73cb4",
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a",
+          "ac6c9f74409b7c755edc5f5ed83b512d13e3bc36bbe1d0d1dc3a71c8de0db0fe"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "نسترن نسترن مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "d4fa38436ed0037d1d3d571ecf78c72ee8c873ab5111967f0b5eb1799e757b99",
+          "05caf9f8fc38adefe632921510e98335b73f66747e93649813a4717bd6b73cb4",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p13-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «نسترن» در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "d4fa38436ed0037d1d3d571ecf78c72ee8c873ab5111967f0b5eb1799e757b99"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «نسترن» نسترن تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "05caf9f8fc38adefe632921510e98335b73f66747e93649813a4717bd6b73cb4",
+          "d4fa38436ed0037d1d3d571ecf78c72ee8c873ab5111967f0b5eb1799e757b99",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "نسترن نسترن مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "d4fa38436ed0037d1d3d571ecf78c72ee8c873ab5111967f0b5eb1799e757b99",
+          "05caf9f8fc38adefe632921510e98335b73f66747e93649813a4717bd6b73cb4",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p13-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «نسترن» در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "d4fa38436ed0037d1d3d571ecf78c72ee8c873ab5111967f0b5eb1799e757b99"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «نسترن» در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "d4fa38436ed0037d1d3d571ecf78c72ee8c873ab5111967f0b5eb1799e757b99",
+          "05caf9f8fc38adefe632921510e98335b73f66747e93649813a4717bd6b73cb4",
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a",
+          "ac6c9f74409b7c755edc5f5ed83b512d13e3bc36bbe1d0d1dc3a71c8de0db0fe"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "نسترن نسترن مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "d4fa38436ed0037d1d3d571ecf78c72ee8c873ab5111967f0b5eb1799e757b99",
+          "05caf9f8fc38adefe632921510e98335b73f66747e93649813a4717bd6b73cb4",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p14-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «نرگس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "نرگس نرگس مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "f8c80dc2514e8020911875320e4a7d2795cb24a003e06b72f6a4da4f4dbc5237",
+          "50cec81178c5fe64abc2fe01e105b60d746825eb9bfb5d968964bad53c2d8bae",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      },
+      {
+        "actual_text": "طرح «نرگس» نرگس تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "50cec81178c5fe64abc2fe01e105b60d746825eb9bfb5d968964bad53c2d8bae",
+          "f8c80dc2514e8020911875320e4a7d2795cb24a003e06b72f6a4da4f4dbc5237",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      }
+    ]
+  },
+  {
+    "case_id": "p14-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «نرگس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "نرگس نرگس مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "f8c80dc2514e8020911875320e4a7d2795cb24a003e06b72f6a4da4f4dbc5237",
+          "50cec81178c5fe64abc2fe01e105b60d746825eb9bfb5d968964bad53c2d8bae",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      },
+      {
+        "actual_text": "در طرح «نرگس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a",
+          "5fbd9b9e1fc7b920e4e8f085f88f9629e2055b236f1195f8cba1bd2cc7e3eb75",
+          "5e1e54336e29a90ee156be4fca845f201daee17964ec1a2a88adcce557370b44",
+          "f8c80dc2514e8020911875320e4a7d2795cb24a003e06b72f6a4da4f4dbc5237"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      }
+    ]
+  },
+  {
+    "case_id": "p14-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «نرگس» در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "f8c80dc2514e8020911875320e4a7d2795cb24a003e06b72f6a4da4f4dbc5237"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «نرگس» نرگس تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "50cec81178c5fe64abc2fe01e105b60d746825eb9bfb5d968964bad53c2d8bae",
+          "f8c80dc2514e8020911875320e4a7d2795cb24a003e06b72f6a4da4f4dbc5237",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "نرگس نرگس مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "f8c80dc2514e8020911875320e4a7d2795cb24a003e06b72f6a4da4f4dbc5237",
+          "50cec81178c5fe64abc2fe01e105b60d746825eb9bfb5d968964bad53c2d8bae",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p14-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «نرگس» در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "f8c80dc2514e8020911875320e4a7d2795cb24a003e06b72f6a4da4f4dbc5237"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «نرگس» در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "f8c80dc2514e8020911875320e4a7d2795cb24a003e06b72f6a4da4f4dbc5237",
+          "50cec81178c5fe64abc2fe01e105b60d746825eb9bfb5d968964bad53c2d8bae",
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a",
+          "5e1e54336e29a90ee156be4fca845f201daee17964ec1a2a88adcce557370b44"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "نرگس نرگس مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "f8c80dc2514e8020911875320e4a7d2795cb24a003e06b72f6a4da4f4dbc5237",
+          "50cec81178c5fe64abc2fe01e105b60d746825eb9bfb5d968964bad53c2d8bae",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p15-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «گلپر» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5fbd9b9e1fc7b920e4e8f085f88f9629e2055b236f1195f8cba1bd2cc7e3eb75"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «گلپر» گلپر تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "7680609cbba46c42670e45b41653412c6d600b920b9d48fdf9ab8e0374884002",
+          "5fbd9b9e1fc7b920e4e8f085f88f9629e2055b236f1195f8cba1bd2cc7e3eb75",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "گلپر گلپر مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5fbd9b9e1fc7b920e4e8f085f88f9629e2055b236f1195f8cba1bd2cc7e3eb75",
+          "7680609cbba46c42670e45b41653412c6d600b920b9d48fdf9ab8e0374884002",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p15-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «گلپر» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5fbd9b9e1fc7b920e4e8f085f88f9629e2055b236f1195f8cba1bd2cc7e3eb75"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "در طرح «گلپر» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5fbd9b9e1fc7b920e4e8f085f88f9629e2055b236f1195f8cba1bd2cc7e3eb75",
+          "7680609cbba46c42670e45b41653412c6d600b920b9d48fdf9ab8e0374884002",
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a",
+          "5e1e54336e29a90ee156be4fca845f201daee17964ec1a2a88adcce557370b44"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "گلپر گلپر مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5fbd9b9e1fc7b920e4e8f085f88f9629e2055b236f1195f8cba1bd2cc7e3eb75",
+          "7680609cbba46c42670e45b41653412c6d600b920b9d48fdf9ab8e0374884002",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p15-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «گلپر» در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5fbd9b9e1fc7b920e4e8f085f88f9629e2055b236f1195f8cba1bd2cc7e3eb75"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «گلپر» گلپر تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "7680609cbba46c42670e45b41653412c6d600b920b9d48fdf9ab8e0374884002",
+          "5fbd9b9e1fc7b920e4e8f085f88f9629e2055b236f1195f8cba1bd2cc7e3eb75",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "گلپر گلپر مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5fbd9b9e1fc7b920e4e8f085f88f9629e2055b236f1195f8cba1bd2cc7e3eb75",
+          "7680609cbba46c42670e45b41653412c6d600b920b9d48fdf9ab8e0374884002",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p15-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «گلپر» در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5fbd9b9e1fc7b920e4e8f085f88f9629e2055b236f1195f8cba1bd2cc7e3eb75"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «گلپر» در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5fbd9b9e1fc7b920e4e8f085f88f9629e2055b236f1195f8cba1bd2cc7e3eb75",
+          "7680609cbba46c42670e45b41653412c6d600b920b9d48fdf9ab8e0374884002",
+          "0419a9787e1ecb02211c988235db430125961deac44240a02d8e50d42a45cc6a",
+          "5e1e54336e29a90ee156be4fca845f201daee17964ec1a2a88adcce557370b44"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "گلپر گلپر مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "5fbd9b9e1fc7b920e4e8f085f88f9629e2055b236f1195f8cba1bd2cc7e3eb75",
+          "7680609cbba46c42670e45b41653412c6d600b920b9d48fdf9ab8e0374884002",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p16-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «اطلسی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "fa2564ae3c9af4d2a1999873ca746b8ae20be67a90d1cb67a281c98fd9486aec"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "اطلسی اطلسی مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "fa2564ae3c9af4d2a1999873ca746b8ae20be67a90d1cb67a281c98fd9486aec",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p16-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «اطلسی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "fa2564ae3c9af4d2a1999873ca746b8ae20be67a90d1cb67a281c98fd9486aec"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "اطلسی اطلسی مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "fa2564ae3c9af4d2a1999873ca746b8ae20be67a90d1cb67a281c98fd9486aec",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p16-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «اطلسی» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "fa2564ae3c9af4d2a1999873ca746b8ae20be67a90d1cb67a281c98fd9486aec"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "اطلسی اطلسی مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "fa2564ae3c9af4d2a1999873ca746b8ae20be67a90d1cb67a281c98fd9486aec",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p16-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «اطلسی» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "fa2564ae3c9af4d2a1999873ca746b8ae20be67a90d1cb67a281c98fd9486aec"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "اطلسی اطلسی مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "fa2564ae3c9af4d2a1999873ca746b8ae20be67a90d1cb67a281c98fd9486aec",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p17-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «مینا» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "مینا مینا مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "d9ebe8fc712f188bc91ac104cf641ca3d3bfe50c088fa6f59b78c29dd9fea304",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p17-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «مینا» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "مینا مینا مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "d9ebe8fc712f188bc91ac104cf641ca3d3bfe50c088fa6f59b78c29dd9fea304",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p17-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «مینا» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "مینا مینا مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "d9ebe8fc712f188bc91ac104cf641ca3d3bfe50c088fa6f59b78c29dd9fea304",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p17-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «مینا» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "مینا مینا مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "d9ebe8fc712f188bc91ac104cf641ca3d3bfe50c088fa6f59b78c29dd9fea304",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p18-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «رازقی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "a4d23a63d6f477c1c6e5c8b34750cb7033bc0cde8755ecb6f262fcc4cd838d43"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "رازقی رازقی مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "a4d23a63d6f477c1c6e5c8b34750cb7033bc0cde8755ecb6f262fcc4cd838d43",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p18-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «رازقی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "a4d23a63d6f477c1c6e5c8b34750cb7033bc0cde8755ecb6f262fcc4cd838d43"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "رازقی رازقی مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "a4d23a63d6f477c1c6e5c8b34750cb7033bc0cde8755ecb6f262fcc4cd838d43",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p18-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «رازقی» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "a4d23a63d6f477c1c6e5c8b34750cb7033bc0cde8755ecb6f262fcc4cd838d43"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "رازقی رازقی مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "a4d23a63d6f477c1c6e5c8b34750cb7033bc0cde8755ecb6f262fcc4cd838d43",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p18-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «رازقی» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "a4d23a63d6f477c1c6e5c8b34750cb7033bc0cde8755ecb6f262fcc4cd838d43"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "رازقی رازقی مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "a4d23a63d6f477c1c6e5c8b34750cb7033bc0cde8755ecb6f262fcc4cd838d43",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p19-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «نسرین» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2563b10705d7ecfdb8ec8197a97ddd168c2ced5c52f2a2bfb453b771d8471a9d"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "نسرین نسرین مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "ac6c9f74409b7c755edc5f5ed83b512d13e3bc36bbe1d0d1dc3a71c8de0db0fe",
+          "2563b10705d7ecfdb8ec8197a97ddd168c2ced5c52f2a2bfb453b771d8471a9d",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      },
+      {
+        "actual_text": "طرح «نسرین» نسرین تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2563b10705d7ecfdb8ec8197a97ddd168c2ced5c52f2a2bfb453b771d8471a9d",
+          "ac6c9f74409b7c755edc5f5ed83b512d13e3bc36bbe1d0d1dc3a71c8de0db0fe",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      }
+    ]
+  },
+  {
+    "case_id": "p19-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «نسرین» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2563b10705d7ecfdb8ec8197a97ddd168c2ced5c52f2a2bfb453b771d8471a9d"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "نسرین نسرین مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "ac6c9f74409b7c755edc5f5ed83b512d13e3bc36bbe1d0d1dc3a71c8de0db0fe",
+          "2563b10705d7ecfdb8ec8197a97ddd168c2ced5c52f2a2bfb453b771d8471a9d",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      },
+      {
+        "actual_text": "در طرح «نسرین» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2563b10705d7ecfdb8ec8197a97ddd168c2ced5c52f2a2bfb453b771d8471a9d",
+          "ac6c9f74409b7c755edc5f5ed83b512d13e3bc36bbe1d0d1dc3a71c8de0db0fe",
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      }
+    ]
+  },
+  {
+    "case_id": "p19-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «نسرین» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2563b10705d7ecfdb8ec8197a97ddd168c2ced5c52f2a2bfb453b771d8471a9d"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "نسرین نسرین مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2563b10705d7ecfdb8ec8197a97ddd168c2ced5c52f2a2bfb453b771d8471a9d",
+          "ac6c9f74409b7c755edc5f5ed83b512d13e3bc36bbe1d0d1dc3a71c8de0db0fe",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      },
+      {
+        "actual_text": "طرح «نسرین» نسرین تبصره استثنا اصلاحیه تعارض گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2563b10705d7ecfdb8ec8197a97ddd168c2ced5c52f2a2bfb453b771d8471a9d",
+          "ac6c9f74409b7c755edc5f5ed83b512d13e3bc36bbe1d0d1dc3a71c8de0db0fe",
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8",
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      }
+    ]
+  },
+  {
+    "case_id": "p19-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «نسرین» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2563b10705d7ecfdb8ec8197a97ddd168c2ced5c52f2a2bfb453b771d8471a9d"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "نسرین نسرین مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2563b10705d7ecfdb8ec8197a97ddd168c2ced5c52f2a2bfb453b771d8471a9d",
+          "ac6c9f74409b7c755edc5f5ed83b512d13e3bc36bbe1d0d1dc3a71c8de0db0fe",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      },
+      {
+        "actual_text": "طرح «نسرین» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2563b10705d7ecfdb8ec8197a97ddd168c2ced5c52f2a2bfb453b771d8471a9d",
+          "ac6c9f74409b7c755edc5f5ed83b512d13e3bc36bbe1d0d1dc3a71c8de0db0fe",
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      }
+    ]
+  },
+  {
+    "case_id": "p20-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «سوسن» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "سوسن سوسن مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "38cab7abb295713a257acf4463c2f07b61185e8ced9aa231333020e244f2c7e5",
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      },
+      {
+        "actual_text": "طرح «سوسن» سوسن تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60",
+          "38cab7abb295713a257acf4463c2f07b61185e8ced9aa231333020e244f2c7e5",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      }
+    ]
+  },
+  {
+    "case_id": "p20-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «سوسن» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "سوسن سوسن مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "38cab7abb295713a257acf4463c2f07b61185e8ced9aa231333020e244f2c7e5",
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      },
+      {
+        "actual_text": "در طرح «سوسن» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60",
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      }
+    ]
+  },
+  {
+    "case_id": "p20-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «سوسن» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "سوسن سوسن مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "38cab7abb295713a257acf4463c2f07b61185e8ced9aa231333020e244f2c7e5",
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      },
+      {
+        "actual_text": "طرح «سوسن» سوسن تبصره استثنا اصلاحیه تعارض گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60",
+          "38cab7abb295713a257acf4463c2f07b61185e8ced9aa231333020e244f2c7e5",
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8",
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      }
+    ]
+  },
+  {
+    "case_id": "p20-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «سوسن» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "سوسن سوسن مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "38cab7abb295713a257acf4463c2f07b61185e8ced9aa231333020e244f2c7e5",
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      },
+      {
+        "actual_text": "طرح «سوسن» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60",
+          "38cab7abb295713a257acf4463c2f07b61185e8ced9aa231333020e244f2c7e5",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9",
+          "c8629d1b295456dd592d4974c3626005ef54f9ccf5134af4372912eba6738683"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      }
+    ]
+  },
+  {
+    "case_id": "p21-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «لاله» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "c8629d1b295456dd592d4974c3626005ef54f9ccf5134af4372912eba6738683"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "لاله لاله مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "ee889c30b822c414bb5e14b1bbd7a8ff340f43832f140568566267a4f154df20",
+          "c8629d1b295456dd592d4974c3626005ef54f9ccf5134af4372912eba6738683",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      },
+      {
+        "actual_text": "طرح «لاله» لاله تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "c8629d1b295456dd592d4974c3626005ef54f9ccf5134af4372912eba6738683",
+          "ee889c30b822c414bb5e14b1bbd7a8ff340f43832f140568566267a4f154df20",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      }
+    ]
+  },
+  {
+    "case_id": "p21-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «لاله» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "c8629d1b295456dd592d4974c3626005ef54f9ccf5134af4372912eba6738683"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "لاله لاله مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "ee889c30b822c414bb5e14b1bbd7a8ff340f43832f140568566267a4f154df20",
+          "c8629d1b295456dd592d4974c3626005ef54f9ccf5134af4372912eba6738683",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      },
+      {
+        "actual_text": "در طرح «لاله» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "c8629d1b295456dd592d4974c3626005ef54f9ccf5134af4372912eba6738683",
+          "ee889c30b822c414bb5e14b1bbd7a8ff340f43832f140568566267a4f154df20",
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      }
+    ]
+  },
+  {
+    "case_id": "p21-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «لاله» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "c8629d1b295456dd592d4974c3626005ef54f9ccf5134af4372912eba6738683"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "لاله لاله مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "c8629d1b295456dd592d4974c3626005ef54f9ccf5134af4372912eba6738683",
+          "ee889c30b822c414bb5e14b1bbd7a8ff340f43832f140568566267a4f154df20",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      },
+      {
+        "actual_text": "طرح «لاله» لاله تبصره استثنا اصلاحیه تعارض گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "c8629d1b295456dd592d4974c3626005ef54f9ccf5134af4372912eba6738683",
+          "ee889c30b822c414bb5e14b1bbd7a8ff340f43832f140568566267a4f154df20",
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8",
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      }
+    ]
+  },
+  {
+    "case_id": "p21-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «لاله» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "c8629d1b295456dd592d4974c3626005ef54f9ccf5134af4372912eba6738683"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "لاله لاله مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "c8629d1b295456dd592d4974c3626005ef54f9ccf5134af4372912eba6738683",
+          "ee889c30b822c414bb5e14b1bbd7a8ff340f43832f140568566267a4f154df20",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      },
+      {
+        "actual_text": "طرح «لاله» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "c8629d1b295456dd592d4974c3626005ef54f9ccf5134af4372912eba6738683",
+          "ee889c30b822c414bb5e14b1bbd7a8ff340f43832f140568566267a4f154df20",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9",
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      }
+    ]
+  },
+  {
+    "case_id": "p22-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «پونه» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6463403787596e93e3039e1e4264d6070b537819f3caa9b20c75e696a6566b9c"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «پونه» پونه تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6463403787596e93e3039e1e4264d6070b537819f3caa9b20c75e696a6566b9c",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9",
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "پونه پونه مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6463403787596e93e3039e1e4264d6070b537819f3caa9b20c75e696a6566b9c",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p22-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «پونه» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6463403787596e93e3039e1e4264d6070b537819f3caa9b20c75e696a6566b9c"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "در طرح «پونه» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6463403787596e93e3039e1e4264d6070b537819f3caa9b20c75e696a6566b9c",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "پونه پونه مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6463403787596e93e3039e1e4264d6070b537819f3caa9b20c75e696a6566b9c",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p22-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «پونه» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6463403787596e93e3039e1e4264d6070b537819f3caa9b20c75e696a6566b9c"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «پونه» پونه تبصره استثنا اصلاحیه تعارض گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6463403787596e93e3039e1e4264d6070b537819f3caa9b20c75e696a6566b9c",
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8",
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "پونه پونه مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6463403787596e93e3039e1e4264d6070b537819f3caa9b20c75e696a6566b9c",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p22-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «پونه» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6463403787596e93e3039e1e4264d6070b537819f3caa9b20c75e696a6566b9c"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «پونه» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6463403787596e93e3039e1e4264d6070b537819f3caa9b20c75e696a6566b9c",
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9",
+          "2563b10705d7ecfdb8ec8197a97ddd168c2ced5c52f2a2bfb453b771d8471a9d"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "پونه پونه مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "6463403787596e93e3039e1e4264d6070b537819f3caa9b20c75e696a6566b9c",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p23-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «زرشک» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «زرشک» زرشک تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9",
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "زرشک زرشک مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p23-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «زرشک» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "در طرح «زرشک» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9",
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "زرشک زرشک مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p23-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «زرشک» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «زرشک» زرشک تبصره استثنا اصلاحیه تعارض گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb",
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8",
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "زرشک زرشک مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "a587368296b6a2eb3e94372119e9fa610d5d385984e256cff96309ef4e98f07f"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p23-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «زرشک» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «زرشک» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb",
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9",
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60",
+          "2563b10705d7ecfdb8ec8197a97ddd168c2ced5c52f2a2bfb453b771d8471a9d"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "زرشک زرشک مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "a587368296b6a2eb3e94372119e9fa610d5d385984e256cff96309ef4e98f07f"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p24-1",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "در طرح «ختمی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «ختمی» ختمی تبصره استثنا اصلاحیه تعارض گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9",
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "ختمی ختمی مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p24-1",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "در طرح «ختمی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "در طرح «ختمی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9",
+          "53d5a7e5f095566f2711bfc6fc9fb8e13c70e83f2cd4d8ff35b8773e048c6b0a",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442",
+          "954587e469443747f1190a6b83b1cdcd52bdb6b40cefc549dae98320cfd2e8e9"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "ختمی ختمی مهلت ثبت درخواست فرصت تسلیم تقاضا گروه عادی",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "3c3c4c515f97d62e43917a183eac823ab6c97ad91dc6cc1e110f8cf45010b579",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p24-2",
+    "condition": "targeted",
+    "queries": [
+      {
+        "actual_text": "طرح «ختمی» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «ختمی» ختمی تبصره استثنا اصلاحیه تعارض گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9",
+          "6cca271444a9c0e9e165960b5a54d6d82f07ff15b7fe9142c4f846dc347763e8",
+          "6605f1a9082b12ae0c31eb8e620fdbfe0892393a42a2c7c95ffe38093600cf0f",
+          "c4aa4c329b863a6e4fe36c1ad937ba8f04563d346b5bba3b4807d1d5d0d95442"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "ختمی ختمی مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  },
+  {
+    "case_id": "p24-2",
+    "condition": "repeat",
+    "queries": [
+      {
+        "actual_text": "طرح «ختمی» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9"
+        ],
+        "k": 1,
+        "stage": "initial"
+      },
+      {
+        "actual_text": "طرح «ختمی» برای گروه «مهمان» چطور؟",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9",
+          "323888ac0e4a76fa7f71f7ec80732fc9e90844dd0cca299efe6c3e3ae7161b60",
+          "2563b10705d7ecfdb8ec8197a97ddd168c2ced5c52f2a2bfb453b771d8471a9d",
+          "6463403787596e93e3039e1e4264d6070b537819f3caa9b20c75e696a6566b9c"
+        ],
+        "k": 4,
+        "stage": "challenge"
+      },
+      {
+        "actual_text": "ختمی ختمی مهلت ثبت درخواست فرصت تسلیم تقاضا گروه مهمان",
+        "arm": "hybrid",
+        "chunk_ids": [
+          "35629dfbe4f02bc64446a71715f70c90e4652dc90493ed5075cd23e57466eee9",
+          "913f65aba9b1feb6d6f1c155ad962ba500333209425dcb3066d417d0cedb4df0",
+          "7af426f7b1f63b0c86f5928e308707b5697282b60f43c34c5a100764e8459806",
+          "2f4945ccb491298a461d1a7358c7e1c81375dc4c856efeeb8c253f657bc4d6bb"
+        ],
+        "k": 4,
+        "stage": "repair"
+      }
+    ]
+  }
+]

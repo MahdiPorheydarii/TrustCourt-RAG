@@ -1,0 +1,58 @@
+{
+  "wipo_record": "https://www.wipo.int/wipolex/en/legislation/details/14336",
+  "pdf_sha256": "bcfad865cdce801c1f75097ad8cdcbfeff071f72a63f866abc92c6ed6bfb775a",
+  "edition": 2000,
+  "indexed_articles": 529,
+  "persets_revision": "1ad57d1ed7d10a45f83d5ce09f9c64bd4f86dcd7",
+  "selection": "question-only timing and action, named reply article",
+  "lexical_candidates": 9237,
+  "methods": {
+    "bm25": {
+      "questions": 33,
+      "articles_mentioned": 21,
+      "hit_at_1": 2,
+      "hit_at_5": 9,
+      "mean_reciprocal_rank_at_10": 0.1367003367003367,
+      "macro_article_hit_at_5": 0.2873015873015873
+    },
+    "char": {
+      "questions": 33,
+      "articles_mentioned": 21,
+      "hit_at_1": 5,
+      "hit_at_5": 9,
+      "mean_reciprocal_rank_at_10": 0.20505050505050504,
+      "macro_article_hit_at_5": 0.2873015873015873
+    },
+    "hybrid": {
+      "questions": 33,
+      "articles_mentioned": 21,
+      "hit_at_1": 5,
+      "hit_at_5": 8,
+      "mean_reciprocal_rank_at_10": 0.21043771043771045,
+      "macro_article_hit_at_5": 0.23968253968253966
+    }
+  },
+  "article_frequency": {
+    "2": 1,
+    "11": 1,
+    "19": 2,
+    "108": 1,
+    "109": 1,
+    "116": 1,
+    "117": 1,
+    "156": 4,
+    "183": 1,
+    "306": 2,
+    "308": 1,
+    "323": 1,
+    "348": 5,
+    "356": 1,
+    "366": 1,
+    "426": 2,
+    "429": 1,
+    "443": 1,
+    "477": 1,
+    "515": 1,
+    "522": 3
+  }
+}

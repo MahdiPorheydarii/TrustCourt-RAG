@@ -1,0 +1,5 @@
+{
+  "experiments/persets_retrieval.py": "bac630d61815a29bed89ffc805cbd3cea6d805e7b3c859626349f11c96138fa9",
+  "evidence/persets/retrieval_protocol.md": "d26e2a564f225d7e3f7b94cc35192716e02cc02e18a900fa9f4283dbf4b7c163",
+  "trustcourt/retrieval.py": "5c5739f37cd010dc8dd64e31def4b211983bffbeb850eb971dab6603f61081ca"
+}

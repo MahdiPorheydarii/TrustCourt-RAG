@@ -1,0 +1,7 @@
+{
+  "experiments/persets_consolidated.py": "3c7b015b267d91ac014c7bda37f2a4454194bfa852fb78853ffc902d7286d23c",
+  "evidence/persets/consolidated_protocol.md": "6ae217334b2022a2829e325254559938ac195016cde88e684e4483f09f1a3940",
+  "evidence/persets/article_ranks.csv": "edbe5d80d101fb7f0a8a80c7f0322e437340e83d63237ec20933862efbaabd76",
+  "evidence/persets/consolidated_articles.json": "dbaa23a5d4426cf69d3acf5ed776b4013b582f752333c191a14a16167fb2149b",
+  "evidence/persets/consolidated_source.json": "1c93fe0baac826542bdc5b69a39602fdcd13182bcf57746d76c5bcfca33c47c7"
+}

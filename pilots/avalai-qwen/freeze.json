@@ -1,0 +1,48 @@
+{
+  "protocol": "One fictional p19 conversation selected from the published reading-failure example.",
+  "tokenizer": {
+    "repository": "Qwen/Qwen3.6-27B",
+    "revision": "1cda14dd71a3f47115850eb790f416f165da1cb5",
+    "sha256": {
+      "config.json": "69db4eb7196bc8190813231b3018ca05d8c2e3abc7b1af19d55c157af44a9d9c",
+      "chat_template.jinja": "1b8361565cc35d47551d342214cff341c0f1a9685ce529c7ce31de0ed3616248",
+      "tokenizer_config.json": "a39230de929388c748904265340616449f3bdeeb324d99385c6243d0577f98ed",
+      "tokenizer.json": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+    }
+  },
+  "source_files": {
+    "inputs.json": "21064ac230c4cb0f02b6a04e1c5f0c4a463b8b1cd7fb6b43921d56980b03d1f2",
+    "documents.json": "036af506014b6a568d28d3627fbad198569f4aa7e853314c4c85439e45908ab6"
+  },
+  "manifest": {
+    "schema": 1,
+    "questions_sha256": "e523affd9081b760166be0cd96064bc7d39d36b500691f022bd6c152987f52b1",
+    "index_sha256": "a5e46e04d9b8cb1099489eb08fee2727991d1b987be17a7c53403ef24babd02a",
+    "source_sha256": {
+      "benchmark.py": "7c02cae9ce2274c9195f8fb98d638c919479d19956c3541ae88bfddc94d65f44",
+      "provider.py": "4d3e804ba15e1edc0e153ec368146f9330decede7bf09641a204739ec8ed1bf3",
+      "retrieval.py": "5c5739f37cd010dc8dd64e31def4b211983bffbeb850eb971dab6603f61081ca",
+      "data.py": "4d9f6732fdc480db45d0128672704e0fb98335ff9f26134a92fec834718e84ee"
+    },
+    "case_ids": [
+      "p19-1",
+      "p19-2"
+    ],
+    "split": "fictional_pilot",
+    "selection_seed": 42,
+    "methods": [
+      "B2",
+      "P_open"
+    ],
+    "model": "qwen3.6-27b",
+    "operator_recorded_deployment_revision": "AvalAI alias qwen3.6-27b; serving weight revision undisclosed",
+    "k": 4,
+    "evidence_excerpt_chars": 400,
+    "history_turns": 2,
+    "countersearch_extra_excerpt_limit": 4,
+    "calls_upper_bound_without_retries": 6,
+    "protocol": "native-cost, identical case IDs; B2/B3/B4/P_open use word and character RRF",
+    "approved_max_calls": 8,
+    "input_policy": "external-processing-authorized"
+  }
+}

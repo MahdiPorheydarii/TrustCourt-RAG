@@ -1,0 +1,29 @@
+{
+  "arms": 9,
+  "design_hashes": {
+    "design.json": "08332710376d01b3e265a24be146d6d366c10c37c2cce3bbf26cb2a05ec34fdf",
+    "protocol.md": "ce654ea4520e94f08bd7deeb2e35b0dadf6127ffb1a98590fdef0be5dcf67cbe"
+  },
+  "experiment": "exploratory query attribution",
+  "external_calls": 0,
+  "fixture_hashes": {
+    "config.json": "090c923d345c98eedc4dd5b569c941581e6d26e11dcb4740317784740feac51d",
+    "documents.json": "036af506014b6a568d28d3627fbad198569f4aa7e853314c4c85439e45908ab6",
+    "inputs.json": "21064ac230c4cb0f02b6a04e1c5f0c4a463b8b1cd7fb6b43921d56980b03d1f2",
+    "labels.json": "8f38af2e33a410685fcecd5fdc7339e7f99e8c29ee95b03ef57258c6b7c0399c"
+  },
+  "output_hashes": {
+    "aggregate.csv": "7d1bc8fa888ab4b92620b2fe025b44e45d18675ec51071ca7a723f9a3a049d8a",
+    "paired.csv": "d491b0f9075d41643d1f9a8d4f3f11a6afc713cb8349586449a86dd3613ee3b4",
+    "per_case.csv": "7fb9080146844981adf2e92e9839ce4c2d7aa259d01dce872ea2163f4b59086b",
+    "traces.jsonl": "1a23f95c71edcb5f3acf216ea5c4086c991e46d79f99204eba977eedc7ce032f"
+  },
+  "predictions": 432,
+  "source_hashes": {
+    "experiments/query_attribution.py": "8d22f9ae6087fb03cda7743d78ab127e7b6b2013a6709a1b6d1014152c5688bc",
+    "experiments/run_fixture.py": "747557abe11cbfd1cef68c3045d490d7022632d3f4cc06bfbd7f2c25a6aa037c",
+    "trustcourt/data.py": "4d9f6732fdc480db45d0128672704e0fb98335ff9f26134a92fec834718e84ee",
+    "trustcourt/pipeline.py": "e314f8449ee42b52dc7c3429c91c62d61c69368087c795ae0804b7b96e204524",
+    "trustcourt/retrieval.py": "5c5739f37cd010dc8dd64e31def4b211983bffbeb850eb971dab6603f61081ca"
+  }
+}

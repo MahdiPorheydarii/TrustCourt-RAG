@@ -1,0 +1,10 @@
+arm,turns,agreement,correct_answers,wrong_answers,correct_abstentions,missed_answers,errors,index_queries,requested_slots,distinct_chunks_summed_over_turns,turns_with_same_topic,turns_with_readable_claim
+repeat,48,40,25,3,15,5,0,96,240,192,45,39
+single_k5,48,40,25,3,15,5,0,48,240,240,45,39
+full_corpus,48,45,30,3,15,0,0,0,0,2016,48,42
+topic1_none,48,45,30,3,15,0,0,96,240,197,48,42
+topic1_filing,48,42,27,2,15,4,0,96,240,197,45,39
+topic1_exception,48,35,20,0,15,13,0,96,240,214,44,34
+topic2_none,48,45,30,3,15,0,0,96,240,197,48,42
+topic2_filing,48,45,30,3,15,0,0,96,240,196,48,42
+topic2_exception,48,45,30,3,15,0,0,96,240,198,48,42

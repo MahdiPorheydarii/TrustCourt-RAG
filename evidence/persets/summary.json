@@ -1,0 +1,31 @@
+{
+  "repo": "PerSets/iran-legal-persian-qa",
+  "revision": "1ad57d1ed7d10a45f83d5ce09f9c64bd4f86dcd7",
+  "source_manifest_sha256": "fae195e6cffff079c387def5a545e619cebd4a1b89ece31ac0b3a1a462a73c6c",
+  "screen_script_sha256": "90a4773b203165742b5652b7a4ceb21fc84cc97004ba6f02365a75d1d349bbc9",
+  "shards_verified": 13,
+  "fields_row_counts": {
+    "answers": 600112,
+    "doc_date": 600112,
+    "id": 600112,
+    "questionBody": 600112,
+    "questionTitle": 600112,
+    "tags": 600112
+  },
+  "counts": {
+    "candidates": 9237,
+    "different_mentioned_days": 27,
+    "distinct_nonempty_ids": 600112,
+    "nonempty_question_rows": 600112,
+    "nonempty_text_replies_on_all_rows": 2062737,
+    "procedure_cue": 175207,
+    "rows": 600112,
+    "rows_without_nonempty_reply": 44,
+    "same_mentioned_day": 59,
+    "timing_cue": 20351,
+    "unique_normalized_questions": 597235,
+    "with_any_single_value_reply": 445,
+    "with_multiple_single_value_replies": 86,
+    "with_numbered_article_mention_in_reply": 297
+  }
+}

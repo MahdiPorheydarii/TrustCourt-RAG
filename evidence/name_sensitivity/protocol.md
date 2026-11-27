@@ -1,0 +1,19 @@
+# Procedure-name and tie-order sensitivity
+
+This analysis was designed after observing the five-decision advantage of the targeted second query on the original 48 fictional turns. The question is whether that difference survives semantically irrelevant changes to the procedure names and to the tie keys used by the ranker. The protocol was fixed before executing these transformations.
+
+## Materials and interventions
+
+Use the original 42 documents and 24 two-turn conversations. Keep each procedure's clauses, numbers, group, dates, authority links and reference decisions together. Substitute only the procedure name inside the marked Persian topic expression in the documents and questions. The two schedules use their own predicted histories. The repeat schedule searches the full contextual question twice, at depths one and four. The target schedule uses the same first search and the existing topic-and-exception query for its four-hit second search. Both verify the union of hits. Labels stay outside inference.
+
+1. Order the 24 names by the SHA-256 of the UTF-8 string formed by the literal prefix `trustcourt-name-crossover-v1:` followed by the original name. Apply each of the 24 cyclic shifts of this list consistently across the entire corpus and all conversations. The zero shift is the original assignment. Every procedure receives every name exactly once. Evaluate each shift with ordinary content-derived chunk identifiers determining ties.
+2. Repeat the same 24 assignments with the ranker's tie keys fixed at the corresponding original chunk keys. Return the actual transformed chunks and citations to the reader. This isolates the ranking effect of changed lexical content while holding the tie order fixed. The native and fixed-key zero shifts must have exactly the same outputs.
+3. With all original names and texts in place, sort the 42 original tie keys and rotate their assignment to the 42 chunks through all 42 cyclic shifts, including identity. Document IDs, metadata and references retain their meaning. This changes tie order inside both ranking arms and the final fusion. It emulates changes to the ranker's arbitrary ID ordering without changing the proposition a document makes. An arbitrary bijection of tie keys can change ranking only when numerical scores tie.
+
+Each transformed corpus retains a single chunk per original document. Identity outputs for both schedules must match the stored prior two-pass results on every case, including status, day count, agreement, query count, slots requested and distinct hits. Validate the bijections and the raw-slice offsets before interpreting the results.
+
+## Endpoints
+
+For each assignment, report agreement with the reference decision out of 48, number answered, wrong emitted answers, index queries and requested hits by arm. Report the targeted-minus-repeat agreement difference in cases and its range across the assignment set. Also count cases where either method's status or day count differs from the identity assignment. Count how often scores are exactly tied at the fused retrieval boundary (ranks 1 and 2 or ranks 4 and 5). This measure omits ties upstream that can affect fused ranks and is a secondary diagnostic. Keep assignment-level counts and paired per-case outputs for audit.
+
+The unit of perturbation is an entire 42-document corpus and its 48 turns. All 24 name assignments contain the same vocabulary and distribute names evenly across procedures. The 24 cyclic permutations are a structured subset of all possible bijections and reuse the same questions. The 42 rotations of tie keys are likewise a deterministic sensitivity check. Ranges are descriptive, with no confidence interval, p-value or extrapolation to Persian legal questions. Do not retune the reader or choose rotations based on outcomes.

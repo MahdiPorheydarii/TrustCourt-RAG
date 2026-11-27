@@ -1,0 +1,5 @@
+suite,arm,cases,correct_decisions,answers,correct_answers,wrong_answers,correct_abstentions,abstentions_on_answerable,guard_abstentions,index_searches,errors
+fixture,original,48,45,33,30,3,15,0,0,115,0
+fixture,guarded,48,45,30,30,0,15,3,3,115,0
+language,original,16,13,9,8,1,5,2,0,32,0
+language,guarded,16,13,9,8,1,5,2,0,32,0

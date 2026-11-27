@@ -1,0 +1,12 @@
+{
+  "n_cases": 48,
+  "repeat_correct": 45,
+  "repeat_only_correct": 0,
+  "repeat_searches": 138,
+  "same_outcomes": 48,
+  "same_stage_k_arm_every_case": true,
+  "setting": "exploratory control added after primary treatment inspection",
+  "targeted_correct": 45,
+  "targeted_only_correct": 0,
+  "targeted_searches": 138
+}

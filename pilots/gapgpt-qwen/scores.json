@@ -1,0 +1,50 @@
+[
+  {
+    "case_id": "p19-1",
+    "method": "B2",
+    "expected_days": 30,
+    "expected_document": "p19-a",
+    "status": "ERROR",
+    "reason": "truncated_completion",
+    "answer_days": null,
+    "day_count_matches": null,
+    "cited_documents": [],
+    "controlling_citation": null
+  },
+  {
+    "case_id": "p19-2",
+    "method": "B2",
+    "expected_days": 14,
+    "expected_document": "p19-b",
+    "status": "MISSING",
+    "reason": null,
+    "answer_days": null,
+    "day_count_matches": null,
+    "cited_documents": [],
+    "controlling_citation": null
+  },
+  {
+    "case_id": "p19-1",
+    "method": "P_open",
+    "expected_days": 30,
+    "expected_document": "p19-a",
+    "status": "ERROR",
+    "reason": "truncated_completion",
+    "answer_days": null,
+    "day_count_matches": null,
+    "cited_documents": [],
+    "controlling_citation": null
+  },
+  {
+    "case_id": "p19-2",
+    "method": "P_open",
+    "expected_days": 14,
+    "expected_document": "p19-b",
+    "status": "MISSING",
+    "reason": null,
+    "answer_days": null,
+    "day_count_matches": null,
+    "cited_documents": [],
+    "controlling_citation": null
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "scope": "post hoc, finite synthetic corpus",
+  "factorial_name_counts": [1, 2],
+  "vocabulary": {
+    "none": "",
+    "filing": "مهلت ثبت درخواست روز",
+    "exception": "تبصره استثنا اصلاحیه تعارض"
+  },
+  "first_k": 1,
+  "second_k": 4,
+  "single_k": 5,
+  "query_template": "طرح «{topic}» {repeat} {words} گروه {scope}",
+  "controls": ["repeat", "single_k5", "full_corpus"],
+  "reader": "original, graph enabled, temporal checks enabled",
+  "frozen_fixture_manifest_sha256": "67f71e2d824c443c5be3be2cfb74ba5fff69a270a89f4f211cf5f1050d48ebfc"
+}

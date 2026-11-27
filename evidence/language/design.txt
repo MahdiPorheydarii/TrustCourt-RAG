@@ -1,0 +1,11 @@
+Panel frozen before execution. Eight paired edits (16 documents), one invented
+procedure, one fixed question. Each document is indexed alone to hold retrieval
+recall constant. Exact response target: a single directly licensed, unqualified
+whole-number filing deadline in days for this applicant. A lower bound, a
+deadline for review, a rejected proposal, an unresolved applicant group, a
+negated duration, or hours alone does not supply the target. A correct refusal
+must be ABSTAIN. A runtime ERROR is incorrect. These labels are stipulations
+in an AI-assisted, author-constructed diagnostic; no human legal annotations.
+The two variants in a pair share most wording. They have equal weight for
+counts. No population estimates or significance tests are appropriate.
+Stipulated bare day counts require no calendar conversions. Purely fictional.

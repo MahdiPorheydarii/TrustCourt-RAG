@@ -1,0 +1,8 @@
+{
+  "scope": "protocol and query formulas fixed before follow-up execution",
+  "frozen_utc": "2026-11-25T13:23:34.288785+00:00",
+  "sha256": {
+    "design.json": "08332710376d01b3e265a24be146d6d366c10c37c2cce3bbf26cb2a05ec34fdf",
+    "protocol.md": "ce654ea4520e94f08bd7deeb2e35b0dadf6127ffb1a98590fdef0be5dcf67cbe"
+  }
+}

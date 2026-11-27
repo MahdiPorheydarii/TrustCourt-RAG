@@ -1,0 +1,3 @@
+run_id,case_id,provider,request_id,start_utc,latency_ms,input_tokens,output_tokens,status,retry,cache_hit
+run,p19-1,qwen3.8-flash,1,2026-11-27T10:32:07.521330+00:00,7630.989074707031,491,384,truncated_completion,0,NA
+run,p19-1,qwen3.8-flash,2,2026-11-27T10:32:15.155966+00:00,9497.351884841919,491,384,truncated_completion,0,NA

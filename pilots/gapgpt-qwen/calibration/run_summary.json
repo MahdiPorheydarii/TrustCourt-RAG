@@ -1,0 +1,35 @@
+{
+  "calls": 2,
+  "complete": true,
+  "expected_case_method_pairs": 2,
+  "n_errors": 1,
+  "quality_metrics": "requires independent adjudication",
+  "recorded_case_method_pairs": 2,
+  "cases": [
+    "p19-1",
+    "p19-2"
+  ],
+  "data_scope": "Separate authorized two-call calibration on the same two synthetic turns, direct retrieval arm B2.",
+  "completed_answers": 1,
+  "requested_model": "qwen3.8-flash",
+  "returned_models": [
+    "qwen3.8-flash"
+  ],
+  "input_tokens": 1008,
+  "output_tokens": 1536,
+  "reported_reasoning_tokens": 1405,
+  "endpoint": "https://api.gapgpt.app/v1/chat/completions",
+  "transport": "TLS; physical macOS Wi-Fi interface en0 bound and verified per socket.",
+  "status_by_attempt": [
+    "truncated_completion",
+    "ok"
+  ],
+  "http_status_by_attempt": [
+    200,
+    200
+  ],
+  "thinking_request": false,
+  "quality_scores": null,
+  "per_turn_evaluation": "Mechanical numeric and controlling-source checks on constructed cases only; see scores.json.",
+  "freeze_sha256": "950371df28b03ea74eb34edbf060e107f6fa052530ff3fec813fdf223ad379f9"
+}

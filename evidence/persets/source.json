@@ -1,0 +1,75 @@
+{
+  "repo": "PerSets/iran-legal-persian-qa",
+  "revision": "1ad57d1ed7d10a45f83d5ce09f9c64bd4f86dcd7",
+  "private": false,
+  "gated": false,
+  "card_metadata_license": "cc",
+  "card_prose_license": "CC0",
+  "shards": [
+    {
+      "name": "train_1.jsonl",
+      "bytes": 30155405,
+      "sha256": "705ac7d0c62fd15655e9cbef3caefbbdc9049414f8f1b90efac346b0ebd466e7"
+    },
+    {
+      "name": "train_2.jsonl",
+      "bytes": 64484475,
+      "sha256": "3f9983800f3b7887df862d0dd99b921cbf7cf3bb0510d852eeb1ff1fca7231ec"
+    },
+    {
+      "name": "train_3.jsonl",
+      "bytes": 58922128,
+      "sha256": "875b2bccac9d6a96ad0780774c01ad1309a94ff8490993bc1e5daca6499504f2"
+    },
+    {
+      "name": "train_4.jsonl",
+      "bytes": 56876003,
+      "sha256": "940eae5e27492e4bc6c1739ad659fab9b2d1c634cdded70348b05097848b44be"
+    },
+    {
+      "name": "train_5.jsonl",
+      "bytes": 64281583,
+      "sha256": "cc6bda20daf56f0ccf44136f5fc51527bc0242b5ee266b84d40258b8c8169d69"
+    },
+    {
+      "name": "train_6.jsonl",
+      "bytes": 63950493,
+      "sha256": "24c9a40e87b6f3928086bfa3418beedeb8951121cd4d1df1b848588ffc3a06d3"
+    },
+    {
+      "name": "train_7.jsonl",
+      "bytes": 67771034,
+      "sha256": "0b2f498d4420ca3c8a915a7d3769b51fba682f13bd0885a8edb1ad313eff5414"
+    },
+    {
+      "name": "train_8.jsonl",
+      "bytes": 70068464,
+      "sha256": "d42ed6fd1ead35f2710b705c1c3e8d6b9674b9464ad6692a890ca7158d7435e1"
+    },
+    {
+      "name": "train_9.jsonl",
+      "bytes": 59204161,
+      "sha256": "33985ccb852c89dfe0c507823eaedd0dc78ec66131b1f3758fa82c091201604f"
+    },
+    {
+      "name": "train_10.jsonl",
+      "bytes": 59056341,
+      "sha256": "4864cc64d7f1d50125d22c9999b926592227aa83c45f28077b159f0901f062cb"
+    },
+    {
+      "name": "train_11.jsonl",
+      "bytes": 62158742,
+      "sha256": "9e35c74ff231363beebf33032fc26d6beeb84a7759e281fd0de961619063a945"
+    },
+    {
+      "name": "train_12.jsonl",
+      "bytes": 52450334,
+      "sha256": "09186ce97a40bf98691dfe9cbc756258725931380683631c0f3954c07c32ac24"
+    },
+    {
+      "name": "train_13.jsonl",
+      "bytes": 51246450,
+      "sha256": "4b8f9997eccd073bd2169da9ba010a15c5c7ebf36867cb8635c5c332a29b07b7"
+    }
+  ]
+}

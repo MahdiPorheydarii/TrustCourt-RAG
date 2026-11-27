@@ -1,0 +1,338 @@
+[
+  {
+    "case_id": "p01-1",
+    "expected_days": 23,
+    "expected_status": "ANSWER",
+    "family": "p01",
+    "mechanism": "ordinary"
+  },
+  {
+    "case_id": "p01-2",
+    "expected_days": 23,
+    "expected_status": "ANSWER",
+    "family": "p01",
+    "mechanism": "ordinary"
+  },
+  {
+    "case_id": "p02-1",
+    "expected_days": 26,
+    "expected_status": "ANSWER",
+    "family": "p02",
+    "mechanism": "ordinary"
+  },
+  {
+    "case_id": "p02-2",
+    "expected_days": 26,
+    "expected_status": "ANSWER",
+    "family": "p02",
+    "mechanism": "ordinary"
+  },
+  {
+    "case_id": "p03-1",
+    "expected_days": 10,
+    "expected_status": "ANSWER",
+    "family": "p03",
+    "mechanism": "ordinary"
+  },
+  {
+    "case_id": "p03-2",
+    "expected_days": 10,
+    "expected_status": "ANSWER",
+    "family": "p03",
+    "mechanism": "ordinary"
+  },
+  {
+    "case_id": "p04-1",
+    "expected_days": 6,
+    "expected_status": "ANSWER",
+    "family": "p04",
+    "mechanism": "exception"
+  },
+  {
+    "case_id": "p04-2",
+    "expected_days": 24,
+    "expected_status": "ANSWER",
+    "family": "p04",
+    "mechanism": "exception"
+  },
+  {
+    "case_id": "p05-1",
+    "expected_days": 20,
+    "expected_status": "ANSWER",
+    "family": "p05",
+    "mechanism": "exception"
+  },
+  {
+    "case_id": "p05-2",
+    "expected_days": 5,
+    "expected_status": "ANSWER",
+    "family": "p05",
+    "mechanism": "exception"
+  },
+  {
+    "case_id": "p06-1",
+    "expected_days": 16,
+    "expected_status": "ANSWER",
+    "family": "p06",
+    "mechanism": "exception"
+  },
+  {
+    "case_id": "p06-2",
+    "expected_days": 4,
+    "expected_status": "ANSWER",
+    "family": "p06",
+    "mechanism": "exception"
+  },
+  {
+    "case_id": "p07-1",
+    "expected_days": 5,
+    "expected_status": "ANSWER",
+    "family": "p07",
+    "mechanism": "dated"
+  },
+  {
+    "case_id": "p07-2",
+    "expected_days": 9,
+    "expected_status": "ANSWER",
+    "family": "p07",
+    "mechanism": "dated"
+  },
+  {
+    "case_id": "p08-1",
+    "expected_days": 19,
+    "expected_status": "ANSWER",
+    "family": "p08",
+    "mechanism": "dated"
+  },
+  {
+    "case_id": "p08-2",
+    "expected_days": 22,
+    "expected_status": "ANSWER",
+    "family": "p08",
+    "mechanism": "dated"
+  },
+  {
+    "case_id": "p09-1",
+    "expected_days": 20,
+    "expected_status": "ANSWER",
+    "family": "p09",
+    "mechanism": "dated"
+  },
+  {
+    "case_id": "p09-2",
+    "expected_days": 9,
+    "expected_status": "ANSWER",
+    "family": "p09",
+    "mechanism": "dated"
+  },
+  {
+    "case_id": "p10-1",
+    "expected_days": 23,
+    "expected_status": "ANSWER",
+    "family": "p10",
+    "mechanism": "collision"
+  },
+  {
+    "case_id": "p10-2",
+    "expected_days": null,
+    "expected_status": "ABSTAIN",
+    "family": "p10",
+    "mechanism": "collision"
+  },
+  {
+    "case_id": "p11-1",
+    "expected_days": 16,
+    "expected_status": "ANSWER",
+    "family": "p11",
+    "mechanism": "collision"
+  },
+  {
+    "case_id": "p11-2",
+    "expected_days": null,
+    "expected_status": "ABSTAIN",
+    "family": "p11",
+    "mechanism": "collision"
+  },
+  {
+    "case_id": "p12-1",
+    "expected_days": 21,
+    "expected_status": "ANSWER",
+    "family": "p12",
+    "mechanism": "collision"
+  },
+  {
+    "case_id": "p12-2",
+    "expected_days": null,
+    "expected_status": "ABSTAIN",
+    "family": "p12",
+    "mechanism": "collision"
+  },
+  {
+    "case_id": "p13-1",
+    "expected_days": 30,
+    "expected_status": "ANSWER",
+    "family": "p13",
+    "mechanism": "unknown_end"
+  },
+  {
+    "case_id": "p13-2",
+    "expected_days": null,
+    "expected_status": "ABSTAIN",
+    "family": "p13",
+    "mechanism": "unknown_end"
+  },
+  {
+    "case_id": "p14-1",
+    "expected_days": 28,
+    "expected_status": "ANSWER",
+    "family": "p14",
+    "mechanism": "unknown_end"
+  },
+  {
+    "case_id": "p14-2",
+    "expected_days": null,
+    "expected_status": "ABSTAIN",
+    "family": "p14",
+    "mechanism": "unknown_end"
+  },
+  {
+    "case_id": "p15-1",
+    "expected_days": 16,
+    "expected_status": "ANSWER",
+    "family": "p15",
+    "mechanism": "unknown_end"
+  },
+  {
+    "case_id": "p15-2",
+    "expected_days": null,
+    "expected_status": "ABSTAIN",
+    "family": "p15",
+    "mechanism": "unknown_end"
+  },
+  {
+    "case_id": "p16-1",
+    "expected_days": null,
+    "expected_status": "ABSTAIN",
+    "family": "p16",
+    "mechanism": "missing_rule"
+  },
+  {
+    "case_id": "p16-2",
+    "expected_days": null,
+    "expected_status": "ABSTAIN",
+    "family": "p16",
+    "mechanism": "missing_rule"
+  },
+  {
+    "case_id": "p17-1",
+    "expected_days": null,
+    "expected_status": "ABSTAIN",
+    "family": "p17",
+    "mechanism": "missing_rule"
+  },
+  {
+    "case_id": "p17-2",
+    "expected_days": null,
+    "expected_status": "ABSTAIN",
+    "family": "p17",
+    "mechanism": "missing_rule"
+  },
+  {
+    "case_id": "p18-1",
+    "expected_days": null,
+    "expected_status": "ABSTAIN",
+    "family": "p18",
+    "mechanism": "missing_rule"
+  },
+  {
+    "case_id": "p18-2",
+    "expected_days": null,
+    "expected_status": "ABSTAIN",
+    "family": "p18",
+    "mechanism": "missing_rule"
+  },
+  {
+    "case_id": "p19-1",
+    "expected_days": 30,
+    "expected_status": "ANSWER",
+    "family": "p19",
+    "mechanism": "paraphrased_exception"
+  },
+  {
+    "case_id": "p19-2",
+    "expected_days": 14,
+    "expected_status": "ANSWER",
+    "family": "p19",
+    "mechanism": "paraphrased_exception"
+  },
+  {
+    "case_id": "p20-1",
+    "expected_days": 11,
+    "expected_status": "ANSWER",
+    "family": "p20",
+    "mechanism": "paraphrased_exception"
+  },
+  {
+    "case_id": "p20-2",
+    "expected_days": 28,
+    "expected_status": "ANSWER",
+    "family": "p20",
+    "mechanism": "paraphrased_exception"
+  },
+  {
+    "case_id": "p21-1",
+    "expected_days": 26,
+    "expected_status": "ANSWER",
+    "family": "p21",
+    "mechanism": "paraphrased_exception"
+  },
+  {
+    "case_id": "p21-2",
+    "expected_days": 17,
+    "expected_status": "ANSWER",
+    "family": "p21",
+    "mechanism": "paraphrased_exception"
+  },
+  {
+    "case_id": "p22-1",
+    "expected_days": null,
+    "expected_status": "ABSTAIN",
+    "family": "p22",
+    "mechanism": "scoped_only"
+  },
+  {
+    "case_id": "p22-2",
+    "expected_days": 15,
+    "expected_status": "ANSWER",
+    "family": "p22",
+    "mechanism": "scoped_only"
+  },
+  {
+    "case_id": "p23-1",
+    "expected_days": null,
+    "expected_status": "ABSTAIN",
+    "family": "p23",
+    "mechanism": "scoped_only"
+  },
+  {
+    "case_id": "p23-2",
+    "expected_days": 12,
+    "expected_status": "ANSWER",
+    "family": "p23",
+    "mechanism": "scoped_only"
+  },
+  {
+    "case_id": "p24-1",
+    "expected_days": null,
+    "expected_status": "ABSTAIN",
+    "family": "p24",
+    "mechanism": "scoped_only"
+  },
+  {
+    "case_id": "p24-2",
+    "expected_days": 22,
+    "expected_status": "ANSWER",
+    "family": "p24",
+    "mechanism": "scoped_only"
+  }
+]

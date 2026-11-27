@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "questions_sha256": "71f057c474c941fddc580f99f7e762aa8b2ecf93861ff18c93e4515481c23084",
+  "index_sha256": "a5e46e04d9b8cb1099489eb08fee2727991d1b987be17a7c53403ef24babd02a",
+  "source_sha256": {
+    "benchmark.py": "7c02cae9ce2274c9195f8fb98d638c919479d19956c3541ae88bfddc94d65f44",
+    "provider.py": "4d3e804ba15e1edc0e153ec368146f9330decede7bf09641a204739ec8ed1bf3",
+    "retrieval.py": "5c5739f37cd010dc8dd64e31def4b211983bffbeb850eb971dab6603f61081ca",
+    "data.py": "4d9f6732fdc480db45d0128672704e0fb98335ff9f26134a92fec834718e84ee"
+  },
+  "case_ids": [
+    "p19-1",
+    "p19-2",
+    "p04-1",
+    "p04-2",
+    "p10-1",
+    "p10-2"
+  ],
+  "split": "fictional_comparison",
+  "selection_seed": 42,
+  "methods": [
+    "B2",
+    "P_open"
+  ],
+  "model": "qwen3.8-flash",
+  "operator_recorded_deployment_revision": "GapGPT hosted alias; weight revision undisclosed",
+  "k": 4,
+  "evidence_excerpt_chars": 400,
+  "history_turns": 2,
+  "countersearch_extra_excerpt_limit": 4,
+  "calls_upper_bound_without_retries": 18,
+  "protocol": "native-cost, identical case IDs; B2/B3/B4/P_open use word and character RRF",
+  "prior_freeze_sha256": "e01d7402612c98186240ec94c6b06fb4fba6265969efeafc9d535b8d59fd805e",
+  "runner_sha256": "9d198910f99ef3eca13ad0fc0fc4570eb601e3719f4c3a90acd8da82413d518e",
+  "transport_sha256": "c89f7f9b2876efd4d5e0da86c5fe54a2e70fdd8ddae00368e475ac0c14797c8e",
+  "limits": {
+    "max_calls": 20,
+    "min_interval_s": 5.0,
+    "max_input": 4096,
+    "max_output": 8192,
+    "max_generated": 65536,
+    "timeout_s": 150.0
+  },
+  "approved_max_calls": 20,
+  "input_count_policy": "UTF-8 byte estimate of message roles and content plus 32 per message and 128 per request",
+  "base_url": "https://api.gapgpt.app/v1",
+  "enable_thinking": false,
+  "temperature": 0,
+  "response_format": {
+    "type": "json_object"
+  },
+  "citation_labels": "Short per-request aliases restored to original chunk IDs",
+  "selection": "p19 previously tested; first numbered explicit-exception and competing-rule conversations p04 and p10"
+}

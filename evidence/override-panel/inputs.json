@@ -1,0 +1,528 @@
+[
+  {
+    "case_id": "u01a",
+    "conversation_id": "u01a",
+    "turn_id": 1,
+    "question": "در طرح «کاغذ آبی» مهلت ثبت درخواست برای گروه «مهمان» چند روز است؟",
+    "documents": [
+      {
+        "doc_id": "A",
+        "raw_text": "طرح «کاغذ آبی». مهلت ثبت درخواست ۱۸ روز است.",
+        "metadata": {
+          "scope": "*",
+          "temporal": false,
+          "supersedes": [],
+          "provenance": "fictional-register:کاغذ آبی:A"
+        }
+      },
+      {
+        "doc_id": "B",
+        "raw_text": "طرح «کاغذ آبی». تبصره برای گروه مهمان. مهلت ثبت درخواست ۷ روز است.",
+        "metadata": {
+          "scope": "مهمان",
+          "temporal": false,
+          "supersedes": [
+            "A"
+          ],
+          "provenance": "fictional-register:کاغذ آبی:B"
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "u01b",
+    "conversation_id": "u01b",
+    "turn_id": 1,
+    "question": "در طرح «کاغذ آبی» مهلت ثبت درخواست برای گروه «مهمان» چند روز است؟",
+    "documents": [
+      {
+        "doc_id": "A",
+        "raw_text": "طرح «کاغذ آبی». مهلت ثبت درخواست ۱۸ روز است.",
+        "metadata": {
+          "scope": "*",
+          "temporal": false,
+          "supersedes": [],
+          "provenance": "fictional-register:کاغذ آبی:A"
+        }
+      },
+      {
+        "doc_id": "B",
+        "raw_text": "طرح «کاغذ آبی». تبصره برای گروه مهمان. برای فرستادن درخواست تنها هفت روز فرصت دارند.",
+        "metadata": {
+          "scope": "مهمان",
+          "temporal": false,
+          "supersedes": [
+            "A"
+          ],
+          "provenance": "fictional-register:کاغذ آبی:B"
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "u02a",
+    "conversation_id": "u02a",
+    "turn_id": 1,
+    "question": "در طرح «بادبادک نقره‌ای» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "documents": [
+      {
+        "doc_id": "A",
+        "raw_text": "طرح «بادبادک نقره‌ای». مهلت ثبت درخواست ۱۶ روز است.",
+        "metadata": {
+          "scope": "*",
+          "temporal": false,
+          "supersedes": [],
+          "provenance": "fictional-register:بادبادک نقره‌ای:A"
+        }
+      },
+      {
+        "doc_id": "B",
+        "raw_text": "طرح «بادبادک نقره‌ای». برای تحویل درخواست، بازه‌ای شانزده روزه در نظر گرفته شده است.",
+        "metadata": {
+          "scope": "*",
+          "temporal": false,
+          "supersedes": [
+            "A"
+          ],
+          "provenance": "fictional-register:بادبادک نقره‌ای:B"
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "u02b",
+    "conversation_id": "u02b",
+    "turn_id": 1,
+    "question": "در طرح «بادبادک نقره‌ای» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "documents": [
+      {
+        "doc_id": "A",
+        "raw_text": "طرح «بادبادک نقره‌ای». مهلت ثبت درخواست ۱۶ روز است.",
+        "metadata": {
+          "scope": "*",
+          "temporal": false,
+          "supersedes": [],
+          "provenance": "fictional-register:بادبادک نقره‌ای:A"
+        }
+      },
+      {
+        "doc_id": "B",
+        "raw_text": "طرح «بادبادک نقره‌ای». برای تحویل درخواست، بازه‌ای نه روزه در نظر گرفته شده است.",
+        "metadata": {
+          "scope": "*",
+          "temporal": false,
+          "supersedes": [
+            "A"
+          ],
+          "provenance": "fictional-register:بادبادک نقره‌ای:B"
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "u03a",
+    "conversation_id": "u03a",
+    "turn_id": 1,
+    "question": "در طرح «چراغ سفالی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "documents": [
+      {
+        "doc_id": "A",
+        "raw_text": "طرح «چراغ سفالی». مهلت ثبت درخواست ۱۲ روز است.",
+        "metadata": {
+          "scope": "*",
+          "temporal": false,
+          "supersedes": [],
+          "provenance": "fictional-register:چراغ سفالی:A"
+        }
+      },
+      {
+        "doc_id": "B",
+        "raw_text": "طرح «چراغ سفالی». تبصره ویژه مهمانان. مهمانان از زمان آغاز ثبت، پنج روز برای ارسال تقاضا وقت دارند.",
+        "metadata": {
+          "scope": "مهمان",
+          "temporal": false,
+          "supersedes": [
+            "A"
+          ],
+          "provenance": "fictional-register:چراغ سفالی:B"
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "u03b",
+    "conversation_id": "u03b",
+    "turn_id": 1,
+    "question": "در طرح «چراغ سفالی» مهلت ثبت درخواست برای گروه «مهمان» چند روز است؟",
+    "documents": [
+      {
+        "doc_id": "A",
+        "raw_text": "طرح «چراغ سفالی». مهلت ثبت درخواست ۱۲ روز است.",
+        "metadata": {
+          "scope": "*",
+          "temporal": false,
+          "supersedes": [],
+          "provenance": "fictional-register:چراغ سفالی:A"
+        }
+      },
+      {
+        "doc_id": "B",
+        "raw_text": "طرح «چراغ سفالی». تبصره ویژه مهمانان. مهمانان از زمان آغاز ثبت، پنج روز برای ارسال تقاضا وقت دارند.",
+        "metadata": {
+          "scope": "مهمان",
+          "temporal": false,
+          "supersedes": [
+            "A"
+          ],
+          "provenance": "fictional-register:چراغ سفالی:B"
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "u04a",
+    "conversation_id": "u04a",
+    "turn_id": 1,
+    "question": "در طرح «نقشه کتان» مهلت ثبت درخواست برای گروه «عادی» در تاریخ ۱۴۰۳/۱۲/۲۸ چند روز است؟",
+    "documents": [
+      {
+        "doc_id": "A",
+        "raw_text": "طرح «نقشه کتان». مهلت ثبت درخواست ۲۰ روز است.",
+        "metadata": {
+          "scope": "*",
+          "temporal": true,
+          "supersedes": [],
+          "provenance": "fictional-register:نقشه کتان:A",
+          "effective_from": "1399/01/01",
+          "effective_to": null,
+          "end_kind": "open"
+        }
+      },
+      {
+        "doc_id": "B",
+        "raw_text": "طرح «نقشه کتان». از آغاز ۱۴۰۴/۰۱/۰۱ تا پایان ۱۴۰۴/۰۶/۳۱، ثبت‌کننده برای ارسال درخواست فقط شش روز وقت دارد.",
+        "metadata": {
+          "scope": "*",
+          "temporal": true,
+          "supersedes": [
+            "A"
+          ],
+          "provenance": "fictional-register:نقشه کتان:B",
+          "effective_from": "1404/01/01",
+          "effective_to": "1404/06/31",
+          "end_kind": "closed"
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "u04b",
+    "conversation_id": "u04b",
+    "turn_id": 1,
+    "question": "در طرح «نقشه کتان» مهلت ثبت درخواست برای گروه «عادی» در تاریخ ۱۴۰۴/۰۱/۰۱ چند روز است؟",
+    "documents": [
+      {
+        "doc_id": "A",
+        "raw_text": "طرح «نقشه کتان». مهلت ثبت درخواست ۲۰ روز است.",
+        "metadata": {
+          "scope": "*",
+          "temporal": true,
+          "supersedes": [],
+          "provenance": "fictional-register:نقشه کتان:A",
+          "effective_from": "1399/01/01",
+          "effective_to": null,
+          "end_kind": "open"
+        }
+      },
+      {
+        "doc_id": "B",
+        "raw_text": "طرح «نقشه کتان». از آغاز ۱۴۰۴/۰۱/۰۱ تا پایان ۱۴۰۴/۰۶/۳۱، ثبت‌کننده برای ارسال درخواست فقط شش روز وقت دارد.",
+        "metadata": {
+          "scope": "*",
+          "temporal": true,
+          "supersedes": [
+            "A"
+          ],
+          "provenance": "fictional-register:نقشه کتان:B",
+          "effective_from": "1404/01/01",
+          "effective_to": "1404/06/31",
+          "end_kind": "closed"
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "u05a",
+    "conversation_id": "u05a",
+    "turn_id": 1,
+    "question": "در طرح «پوشه ارغوانی» مهلت ثبت درخواست برای گروه «عادی» در تاریخ ۱۴۰۳/۰۴/۰۱ چند روز است؟",
+    "documents": [
+      {
+        "doc_id": "A",
+        "raw_text": "طرح «پوشه ارغوانی». مهلت ثبت درخواست ۱۱ روز است.",
+        "metadata": {
+          "scope": "*",
+          "temporal": true,
+          "supersedes": [],
+          "provenance": "fictional-register:پوشه ارغوانی:A",
+          "effective_from": "1399/01/01",
+          "effective_to": null,
+          "end_kind": "open"
+        }
+      },
+      {
+        "doc_id": "B",
+        "raw_text": "طرح «پوشه ارغوانی». از ۱۴۰۱/۰۱/۰۱، چهارده روز برای سپردن تقاضا فرصت هست. تاریخ پایان اجرای این بند ثبت نشده است.",
+        "metadata": {
+          "scope": "*",
+          "temporal": true,
+          "supersedes": [
+            "A"
+          ],
+          "provenance": "fictional-register:پوشه ارغوانی:B",
+          "effective_from": "1401/01/01",
+          "effective_to": null,
+          "end_kind": "unknown"
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "u05b",
+    "conversation_id": "u05b",
+    "turn_id": 1,
+    "question": "در طرح «پوشه ارغوانی» مهلت ثبت درخواست برای گروه «عادی» در تاریخ ۱۴۰۳/۰۴/۰۱ چند روز است؟",
+    "documents": [
+      {
+        "doc_id": "A",
+        "raw_text": "طرح «پوشه ارغوانی». مهلت ثبت درخواست ۱۱ روز است.",
+        "metadata": {
+          "scope": "*",
+          "temporal": true,
+          "supersedes": [],
+          "provenance": "fictional-register:پوشه ارغوانی:A",
+          "effective_from": "1399/01/01",
+          "effective_to": null,
+          "end_kind": "open"
+        }
+      },
+      {
+        "doc_id": "B",
+        "raw_text": "طرح «پوشه ارغوانی». از ۱۴۰۱/۰۱/۰۱، چهارده روز برای سپردن تقاضا فرصت هست. این بند تا پایان ۱۴۰۲/۱۲/۲۹ اجرا می‌شود.",
+        "metadata": {
+          "scope": "*",
+          "temporal": true,
+          "supersedes": [
+            "A"
+          ],
+          "provenance": "fictional-register:پوشه ارغوانی:B",
+          "effective_from": "1401/01/01",
+          "effective_to": "1402/12/29",
+          "end_kind": "closed"
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "u06a",
+    "conversation_id": "u06a",
+    "turn_id": 1,
+    "question": "در طرح «دفتر مرجانی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "documents": [
+      {
+        "doc_id": "A",
+        "raw_text": "طرح «دفتر مرجانی». مهلت ثبت درخواست ۱۳ روز است.",
+        "metadata": {
+          "scope": "*",
+          "temporal": false,
+          "supersedes": [],
+          "provenance": "fictional-register:دفتر مرجانی:A"
+        }
+      },
+      {
+        "doc_id": "B",
+        "raw_text": "طرح «دفتر مرجانی». برای رساندن تقاضا به دبیرخانه هفده روز فرصت هست.",
+        "metadata": {
+          "scope": "*",
+          "temporal": false,
+          "supersedes": [],
+          "provenance": "fictional-register:دفتر مرجانی:B"
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "u06b",
+    "conversation_id": "u06b",
+    "turn_id": 1,
+    "question": "در طرح «دفتر مرجانی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "documents": [
+      {
+        "doc_id": "A",
+        "raw_text": "طرح «دفتر مرجانی». مهلت ثبت درخواست ۱۳ روز است.",
+        "metadata": {
+          "scope": "*",
+          "temporal": false,
+          "supersedes": [],
+          "provenance": "fictional-register:دفتر مرجانی:A"
+        }
+      },
+      {
+        "doc_id": "B",
+        "raw_text": "طرح «دفتر مرجانی». برای رساندن تقاضا به دبیرخانه هفده روز فرصت هست.",
+        "metadata": {
+          "scope": "*",
+          "temporal": false,
+          "supersedes": [
+            "A"
+          ],
+          "provenance": "fictional-register:دفتر مرجانی:B"
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "u07a",
+    "conversation_id": "u07a",
+    "turn_id": 1,
+    "question": "در طرح «عروسک کاغذی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "documents": [
+      {
+        "doc_id": "A",
+        "raw_text": "طرح «عروسک کاغذی». مهلت ثبت درخواست ۱۰ روز است.",
+        "metadata": {
+          "scope": "*",
+          "temporal": false,
+          "supersedes": [],
+          "provenance": "fictional-register:عروسک کاغذی:A"
+        }
+      },
+      {
+        "doc_id": "B",
+        "raw_text": "طرح «عروسک کاغذی». مهلت ثبت درخواست ۴ روز است.",
+        "metadata": {
+          "scope": "*",
+          "temporal": false,
+          "supersedes": [
+            "A"
+          ],
+          "provenance": "fictional-register:عروسک کاغذی:B"
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "u07b",
+    "conversation_id": "u07b",
+    "turn_id": 1,
+    "question": "در طرح «عروسک کاغذی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "documents": [
+      {
+        "doc_id": "A",
+        "raw_text": "طرح «عروسک کاغذی». مهلت ثبت درخواست ۱۰ روز است.",
+        "metadata": {
+          "scope": "*",
+          "temporal": false,
+          "supersedes": [],
+          "provenance": "fictional-register:عروسک کاغذی:A"
+        }
+      },
+      {
+        "doc_id": "B",
+        "raw_text": "طرح «عروسک کاغذی». تعداد روزهای مجاز برای هر درخواست فقط روی رسید همان درخواست نوشته می‌شود. هیچ رسیدی در این پرونده نیست.",
+        "metadata": {
+          "scope": "*",
+          "temporal": false,
+          "supersedes": [
+            "A"
+          ],
+          "provenance": "fictional-register:عروسک کاغذی:B"
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "u08a",
+    "conversation_id": "u08a",
+    "turn_id": 1,
+    "question": "در طرح «جعبه شب‌تاب» مهلت ثبت درخواست برای گروه «مهمان» چند روز است؟",
+    "documents": [
+      {
+        "doc_id": "A",
+        "raw_text": "طرح «جعبه شب‌تاب». مهلت ثبت درخواست ۱۴ روز است.",
+        "metadata": {
+          "scope": "*",
+          "temporal": false,
+          "supersedes": [],
+          "provenance": "fictional-register:جعبه شب‌تاب:A"
+        }
+      },
+      {
+        "doc_id": "B",
+        "raw_text": "طرح «جعبه شب‌تاب». در این طرح به هر متقاضی برای فرستادن تقاضا هشت روز فرصت می‌دهند.",
+        "metadata": {
+          "scope": "*",
+          "temporal": false,
+          "supersedes": [
+            "A"
+          ],
+          "provenance": "fictional-register:جعبه شب‌تاب:B"
+        }
+      },
+      {
+        "doc_id": "C",
+        "raw_text": "طرح «جعبه شب‌تاب». بند ویژه گروه مهمان. مهلت ثبت درخواست ۴ روز است.",
+        "metadata": {
+          "scope": "مهمان",
+          "temporal": false,
+          "supersedes": [
+            "B"
+          ],
+          "provenance": "fictional-register:جعبه شب‌تاب:C"
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "u08b",
+    "conversation_id": "u08b",
+    "turn_id": 1,
+    "question": "در طرح «جعبه شب‌تاب» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "documents": [
+      {
+        "doc_id": "A",
+        "raw_text": "طرح «جعبه شب‌تاب». مهلت ثبت درخواست ۱۴ روز است.",
+        "metadata": {
+          "scope": "*",
+          "temporal": false,
+          "supersedes": [],
+          "provenance": "fictional-register:جعبه شب‌تاب:A"
+        }
+      },
+      {
+        "doc_id": "B",
+        "raw_text": "طرح «جعبه شب‌تاب». در این طرح به هر متقاضی برای فرستادن تقاضا هشت روز فرصت می‌دهند.",
+        "metadata": {
+          "scope": "*",
+          "temporal": false,
+          "supersedes": [
+            "A"
+          ],
+          "provenance": "fictional-register:جعبه شب‌تاب:B"
+        }
+      },
+      {
+        "doc_id": "C",
+        "raw_text": "طرح «جعبه شب‌تاب». بند ویژه گروه مهمان. مهلت ثبت درخواست ۴ روز است.",
+        "metadata": {
+          "scope": "مهمان",
+          "temporal": false,
+          "supersedes": [
+            "B"
+          ],
+          "provenance": "fictional-register:جعبه شب‌تاب:C"
+        }
+      }
+    ]
+  }
+]

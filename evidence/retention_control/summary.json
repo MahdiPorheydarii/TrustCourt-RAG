@@ -1,0 +1,22 @@
+{
+  "scope": "Post hoc uniform selection from the original answers with the published guard's coverage",
+  "cases": 16,
+  "pairs": 8,
+  "original_answers": 15,
+  "retained": 6,
+  "guarded": {
+    "subsets": 1,
+    "mean_supported": "5",
+    "mean_wrong": "1"
+  },
+  "uniform": {
+    "subsets": 5005,
+    "mean_supported": "2",
+    "mean_wrong": "18/5"
+  },
+  "uniform_within_pairs": {
+    "subsets": 64,
+    "mean_supported": "5/2",
+    "mean_wrong": "7/2"
+  }
+}

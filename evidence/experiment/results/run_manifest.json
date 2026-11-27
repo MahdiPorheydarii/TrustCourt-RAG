@@ -1,0 +1,32 @@
+{
+  "frozen_inputs": {
+    "config.json": "090c923d345c98eedc4dd5b569c941581e6d26e11dcb4740317784740feac51d",
+    "documents.json": "036af506014b6a568d28d3627fbad198569f4aa7e853314c4c85439e45908ab6",
+    "inputs.json": "21064ac230c4cb0f02b6a04e1c5f0c4a463b8b1cd7fb6b43921d56980b03d1f2",
+    "labels.json": "8f38af2e33a410685fcecd5fdc7339e7f99e8c29ee95b03ef57258c6b7c0399c"
+  },
+  "generated_artifacts": {
+    "aggregate.csv": "7d4e95d6d6ed988a4f1a07d270df73ae48d4d47c982d94bcbe08fceb30f9f05b",
+    "by_mechanism.csv": "72106d0a89b34b94f549cf9f80df1fe8b732d2e103d48eeefc3e7457f2811301",
+    "conversation_trace.jsonl": "f68b2d80b9ee8aa9ea4bb202be20e8108346c39c52ed65529d8ac6b780a0c6ad",
+    "paired.csv": "74ba5d044e865811e461ff87948092aa469ed1a2f4c623a5d01df6856af15798",
+    "per_case.csv": "0e888bcbede7c44b1ddb733ab849c329c2dd3f9dfa79ea6492242335318de939",
+    "predictions.jsonl": "fa9120087b7f9e4b0a5cfedb199d2a032461715691b8ac0deb810ec8cceea6b8"
+  },
+  "kind": "fictional controlled-language diagnostic",
+  "n_cases": 48,
+  "n_documents": 42,
+  "n_methods": 8,
+  "n_predictions": 384,
+  "provider_calls": 0,
+  "source_hashes": {
+    "data.py": "4d9f6732fdc480db45d0128672704e0fb98335ff9f26134a92fec834718e84ee",
+    "pipeline.py": "e314f8449ee42b52dc7c3429c91c62d61c69368087c795ae0804b7b96e204524",
+    "retrieval.py": "5c5739f37cd010dc8dd64e31def4b211983bffbeb850eb971dab6603f61081ca",
+    "run_fixture.py": "747557abe11cbfd1cef68c3045d490d7022632d3f4cc06bfbd7f2c25a6aa037c"
+  },
+  "status_counts": {
+    "ABSTAIN": 140,
+    "ANSWER": 244
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "questions_sha256": "e523affd9081b760166be0cd96064bc7d39d36b500691f022bd6c152987f52b1",
+  "index_sha256": "a5e46e04d9b8cb1099489eb08fee2727991d1b987be17a7c53403ef24babd02a",
+  "source_sha256": {
+    "benchmark.py": "7c02cae9ce2274c9195f8fb98d638c919479d19956c3541ae88bfddc94d65f44",
+    "provider.py": "4d3e804ba15e1edc0e153ec368146f9330decede7bf09641a204739ec8ed1bf3",
+    "retrieval.py": "5c5739f37cd010dc8dd64e31def4b211983bffbeb850eb971dab6603f61081ca",
+    "data.py": "4d9f6732fdc480db45d0128672704e0fb98335ff9f26134a92fec834718e84ee"
+  },
+  "case_ids": [
+    "p19-1",
+    "p19-2"
+  ],
+  "split": "fictional_pilot",
+  "selection_seed": 42,
+  "methods": [
+    "B2"
+  ],
+  "model": "qwen3.8-flash",
+  "operator_recorded_deployment_revision": "GapGPT hosted model alias, weight revision undisclosed",
+  "k": 4,
+  "evidence_excerpt_chars": 400,
+  "history_turns": 2,
+  "countersearch_extra_excerpt_limit": 4,
+  "calls_upper_bound_without_retries": 2,
+  "protocol": "native-cost, identical case IDs; B2/B3/B4/P_open use word and character RRF",
+  "base_url": "https://api.gapgpt.app/v1",
+  "input_count_policy": "UTF-8 byte estimate of message roles and content plus 32 per message and 128 per request",
+  "limits": {
+    "max_calls": 2,
+    "min_interval_s": 5.0,
+    "max_input": 4096,
+    "max_output": 1024,
+    "max_generated": 2048,
+    "timeout_s": 45.0
+  },
+  "prior_freeze_sha256": "e01d7402612c98186240ec94c6b06fb4fba6265969efeafc9d535b8d59fd805e",
+  "runner_sha256": "8847e801cba95c73092a154fd60dbcfd1d5462a38d7ad4731d42f59caba43ab1",
+  "transport_sha256": "c89f7f9b2876efd4d5e0da86c5fe54a2e70fdd8ddae00368e475ac0c14797c8e",
+  "temperature": 0,
+  "enable_thinking": false,
+  "stream": false,
+  "approved_max_calls": 2,
+  "selection": "Same two turns in order, direct retrieval arm only. Calls include any retry."
+}

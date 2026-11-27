@@ -1,0 +1,22 @@
+{
+  "challenge_k": 4,
+  "design": "finite diagnostic; no development/test optimization",
+  "initial_k": 1,
+  "max_searches": 3,
+  "methods": [
+    "bm25_first",
+    "rrf_first",
+    "no_challenger",
+    "flat",
+    "no_temporal",
+    "fixed_depth",
+    "no_history",
+    "proposed"
+  ],
+  "paired_uncertainty": "descriptive paired percentile bootstrap over eight complete mechanisms; 2000 draws",
+  "primary_comparison": "proposed minus no_challenger on decision agreement",
+  "primary_endpoint": "correct decision over all turns; includes correct abstention",
+  "repair_k": 4,
+  "seed": 42,
+  "units": "8 authored mechanisms with three named instantiations, two consecutive turns each"
+}

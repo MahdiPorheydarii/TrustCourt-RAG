@@ -1,0 +1,59 @@
+{
+  "snapshot_access_date": "2026-11-27",
+  "article_manifest_sha256": "44adeac1ac7fd4fbbb5b42d0a84e102295430e3c9e25eec1003fc2ab55a0fbed",
+  "questions": 33,
+  "unique_cited_articles": 21,
+  "slots": 529,
+  "repealed_excluded": [
+    326,
+    411,
+    412,
+    524
+  ],
+  "indexed": 525,
+  "repealed_targets": 0,
+  "doc_date_min": "2024-09-19",
+  "doc_date_max": "2025-05-11",
+  "results": {
+    "wipo_repeals_only": {
+      "bm25": {
+        "questions": 33,
+        "hit_at_1": 2,
+        "hit_at_5": 9,
+        "mrr_at_10": 0.1367003367003367
+      },
+      "char": {
+        "questions": 33,
+        "hit_at_1": 5,
+        "hit_at_5": 9,
+        "mrr_at_10": 0.20505050505050504
+      },
+      "hybrid": {
+        "questions": 33,
+        "hit_at_1": 5,
+        "hit_at_5": 8,
+        "mrr_at_10": 0.20971620971620972
+      }
+    },
+    "consolidated": {
+      "bm25": {
+        "questions": 33,
+        "hit_at_1": 3,
+        "hit_at_5": 10,
+        "mrr_at_10": 0.16666666666666666
+      },
+      "char": {
+        "questions": 33,
+        "hit_at_1": 6,
+        "hit_at_5": 9,
+        "mrr_at_10": 0.2111111111111111
+      },
+      "hybrid": {
+        "questions": 33,
+        "hit_at_1": 5,
+        "hit_at_5": 10,
+        "mrr_at_10": 0.20808080808080806
+      }
+    }
+  }
+}

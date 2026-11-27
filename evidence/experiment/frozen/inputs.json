@@ -1,0 +1,290 @@
+[
+  {
+    "case_id": "p01-1",
+    "conversation_id": "p01",
+    "question": "در طرح «بلوط» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p01-2",
+    "conversation_id": "p01",
+    "question": "برای گروه «مهمان» چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p02-1",
+    "conversation_id": "p02",
+    "question": "در طرح «بید» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p02-2",
+    "conversation_id": "p02",
+    "question": "برای گروه «مهمان» چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p03-1",
+    "conversation_id": "p03",
+    "question": "در طرح «کاج» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p03-2",
+    "conversation_id": "p03",
+    "question": "برای گروه «مهمان» چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p04-1",
+    "conversation_id": "p04",
+    "question": "در طرح «شمشاد» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p04-2",
+    "conversation_id": "p04",
+    "question": "برای گروه «مهمان» چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p05-1",
+    "conversation_id": "p05",
+    "question": "در طرح «اقاقیا» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p05-2",
+    "conversation_id": "p05",
+    "question": "برای گروه «مهمان» چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p06-1",
+    "conversation_id": "p06",
+    "question": "در طرح «نارون» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p06-2",
+    "conversation_id": "p06",
+    "question": "برای گروه «مهمان» چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p07-1",
+    "conversation_id": "p07",
+    "question": "در طرح «خرزهره» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p07-2",
+    "conversation_id": "p07",
+    "question": "در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p08-1",
+    "conversation_id": "p08",
+    "question": "در طرح «یاس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p08-2",
+    "conversation_id": "p08",
+    "question": "در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p09-1",
+    "conversation_id": "p09",
+    "question": "در طرح «آویشن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p09-2",
+    "conversation_id": "p09",
+    "question": "در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p10-1",
+    "conversation_id": "p10",
+    "question": "در طرح «سنبل» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p10-2",
+    "conversation_id": "p10",
+    "question": "برای گروه «مهمان» چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p11-1",
+    "conversation_id": "p11",
+    "question": "در طرح «صنوبر» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p11-2",
+    "conversation_id": "p11",
+    "question": "برای گروه «مهمان» چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p12-1",
+    "conversation_id": "p12",
+    "question": "در طرح «ارغوان» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p12-2",
+    "conversation_id": "p12",
+    "question": "برای گروه «مهمان» چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p13-1",
+    "conversation_id": "p13",
+    "question": "در طرح «نسترن» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p13-2",
+    "conversation_id": "p13",
+    "question": "در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p14-1",
+    "conversation_id": "p14",
+    "question": "در طرح «نرگس» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p14-2",
+    "conversation_id": "p14",
+    "question": "در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p15-1",
+    "conversation_id": "p15",
+    "question": "در طرح «گلپر» مهلت ثبت درخواست در تاریخ ۱۴۰۱/۰۶/۰۱ چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p15-2",
+    "conversation_id": "p15",
+    "question": "در تاریخ ۱۴۰۲/۰۶/۰۱ چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p16-1",
+    "conversation_id": "p16",
+    "question": "در طرح «اطلسی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p16-2",
+    "conversation_id": "p16",
+    "question": "برای گروه «مهمان» چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p17-1",
+    "conversation_id": "p17",
+    "question": "در طرح «مینا» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p17-2",
+    "conversation_id": "p17",
+    "question": "برای گروه «مهمان» چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p18-1",
+    "conversation_id": "p18",
+    "question": "در طرح «رازقی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p18-2",
+    "conversation_id": "p18",
+    "question": "برای گروه «مهمان» چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p19-1",
+    "conversation_id": "p19",
+    "question": "در طرح «نسرین» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p19-2",
+    "conversation_id": "p19",
+    "question": "برای گروه «مهمان» چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p20-1",
+    "conversation_id": "p20",
+    "question": "در طرح «سوسن» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p20-2",
+    "conversation_id": "p20",
+    "question": "برای گروه «مهمان» چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p21-1",
+    "conversation_id": "p21",
+    "question": "در طرح «لاله» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p21-2",
+    "conversation_id": "p21",
+    "question": "برای گروه «مهمان» چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p22-1",
+    "conversation_id": "p22",
+    "question": "در طرح «پونه» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p22-2",
+    "conversation_id": "p22",
+    "question": "برای گروه «مهمان» چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p23-1",
+    "conversation_id": "p23",
+    "question": "در طرح «زرشک» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p23-2",
+    "conversation_id": "p23",
+    "question": "برای گروه «مهمان» چطور؟",
+    "turn_id": 2
+  },
+  {
+    "case_id": "p24-1",
+    "conversation_id": "p24",
+    "question": "در طرح «ختمی» مهلت ثبت درخواست برای گروه «عادی» چند روز است؟",
+    "turn_id": 1
+  },
+  {
+    "case_id": "p24-2",
+    "conversation_id": "p24",
+    "question": "برای گروه «مهمان» چطور؟",
+    "turn_id": 2
+  }
+]
